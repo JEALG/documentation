@@ -16,6 +16,12 @@
 
 ## 2026
 
+### 12/12/2026
+
+- Behebung eines Fehlers bei Sprachnachrichten
+- Verbesserung der Fehlermeldungen
+- Verbesserung der Download-Funktion
+
 ### 15/11/2026
 
 - Änderung der Token-Aktualisierung
