@@ -16,6 +16,12 @@
 
 ## 2026
 
+### 12/12/2026
+
+- Bug Fix for Voice Messages
+- Improvements to error messages
+- Download feature improvement
+
 ### 15/11/2026
 
 - Changing the token refresh interval
