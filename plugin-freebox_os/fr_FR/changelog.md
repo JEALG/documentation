@@ -16,6 +16,12 @@
 
 ## 2026
 
+### 12/12/2026
+
+- Correction Bug sur les messages vocaux
+- Amélioration des messages d'erreur
+- Amélioration fonction download
+
 ### 15/11/2026
 
 - Modification du refresh du token
