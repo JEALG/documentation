@@ -1261,6 +1261,7 @@
     "Support de PHP 7.3": "Compatibilidad con PHP 7.3",
     "Suppression CRON GLOBAL titles": "Eliminación de los títulos de CRON GLOBAL",
     "Suppression Cron jour": "Eliminación de la tarea programada diaria",
+    "Suppression code pour Core 3.x": "Eliminación de código para Core 3.x",
     "Suppression commande tendance": "Eliminación de la orden de tendencia",
     "Suppression contrôle \"type horoscope dans le Pré-save": "Eliminación del control «tipo horóscopo» en el «Pre-save»",
     "Suppression de certains calculs intermédiaires": "Eliminación de algunos cálculos intermedios",

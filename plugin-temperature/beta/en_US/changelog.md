@@ -15,7 +15,7 @@
 - API Key Configuration: Deactivation and Restricted Access
 - Core mini: 4.6
 - Debian Mini: 12
-
+- Code removal for Core 3.x
 
 ### 28/08/2026
 
