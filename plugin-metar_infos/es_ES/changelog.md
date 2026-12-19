@@ -14,6 +14,10 @@
 
 ## 2026
 
+### 19/12/2026
+
+- Configuración de la clave API: desactivación y acceso restringido
+
 ### 30/08/2026
 
 - Traslado de la documentación beta y la traducción

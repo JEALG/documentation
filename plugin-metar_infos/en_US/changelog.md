@@ -14,6 +14,10 @@
 
 ## 2026
 
+### 19/12/2026
+
+- API Key Configuration: Deactivation and Restricted Access
+
 ### 30/08/2026
 
 - Moving beta documentation and translations

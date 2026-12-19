@@ -10,6 +10,12 @@
 
 ## 2026
 
+### 19/12/2026
+
+- API-Schlüssel-Konfiguration: Deaktivierung und eingeschränkter Zugriff
+- Core mini: 4,6
+- Debian Mini: 12
+
 ### 21/11/2026
 
 - Verbesserung der Sortierung nach „Berechnungsart“
