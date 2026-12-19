@@ -10,6 +10,12 @@
 
 ## 2026
 
+### 19/12/2026
+
+- Configuration Clef API : Désactivation et accès restreint
+- Core mini : 4.6
+- Debian Mini : 12
+
 ### 29/08/2026
 
 - Déplacement documentation beta

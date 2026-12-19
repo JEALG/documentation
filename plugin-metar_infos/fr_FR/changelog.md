@@ -14,6 +14,10 @@
 
 ## 2026
 
+### 19/12/2026
+
+- Configuration Clef API : Désactivation et accès restreint
+
 ### 30/08/2026
 
 - Déplacement documentation beta et traduction

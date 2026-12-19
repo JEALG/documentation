@@ -10,6 +10,12 @@
 
 ## 2026
 
+### 19/12/2026
+
+- Configuration Clef API : Désactivation et accès restreint
+- Core mini : 4.6
+- Debian Mini : 12
+
 ### 21/11/2026
 
 - Suppression contrôle "type horoscope dans le Pré-save
