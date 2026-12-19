@@ -17,6 +17,9 @@
 ### 19/12/2026
 
 - Configuration Clef API : Désactivation et accès restreint
+- Core mini : 4.6
+- Debian Mini : 12
+- Suppression code pour Core 3.x
 
 ### 30/08/2026
 
