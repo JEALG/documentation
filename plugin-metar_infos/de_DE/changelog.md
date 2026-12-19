@@ -14,6 +14,10 @@
 
 ## 2026
 
+### 19/12/2026
+
+- API-Schlüssel-Konfiguration: Deaktivierung und eingeschränkter Zugriff
+
 ### 30/08/2026
 
 - Verschiebung der Beta-Dokumentation und Übersetzung

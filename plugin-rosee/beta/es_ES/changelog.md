@@ -10,6 +10,12 @@
 
 ## 2026
 
+### 19/12/2026
+
+- Configuración de la clave API: desactivación y acceso restringido
+- Core mini: 4,6
+- Debian Mini: 12
+
 ### 21/11/2026
 
 - Mejora en la clasificación «Tipo de cálculo»

@@ -10,6 +10,12 @@
 
 ## 2026
 
+### 19/12/2026
+
+- API Key Configuration: Deactivation and Restricted Access
+- Core mini: 4.6
+- Debian Mini: 12
+
 ### 29/08/2026
 
 - Beta documentation move
