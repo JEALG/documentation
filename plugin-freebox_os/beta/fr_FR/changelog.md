@@ -20,6 +20,10 @@
 
 EN COURS
 
+- **Info importante**
+  - Core mini : 4.6
+  - Debian Mini : 12
+
 - **Nouveautés**
   - **Gestion des ports (fenêtre « Outils réseau » d'un appareil) :**
     - Ajout d'une redirection de port directement depuis Jeedom : IP source, ports de début et de fin, protocole TCP/UDP, IP de destination, port de destination et commentaire. Si tu laisses un champ vide, une valeur par défaut est utilisée : toutes les IP sources, le port de début, ou l'IP de l'appareil.
