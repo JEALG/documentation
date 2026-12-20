@@ -19,30 +19,46 @@
 ### xx/12/2026
 
 IN PROGRESS
+> **NOTE: YOU MUST RUN A NEW SEARCH FOR STANDARD DEVICES**
+
+- **Important Information**
+  - Core mini: 4.6
+  - Debian Mini: 12
 
 - **What's New**
   - **Port management (a device's "Network Tools" window):**
-    - Add a port forwarding rule directly from Jeedom: source IP, start and end ports, TCP/UDP protocol, destination IP, destination port, and comment. If you leave a field blank, a default value is used: all source IPs, the start port, or the device's IP.
+    - Add a port forwarding rule directly from Jeedom: source IP, start and end ports, TCP/UDP protocol, destination IP, destination port, and comment. If a field is left blank, a default value is used: all source IPs, the start port, or the device's IP.
     - Modify all fields of an existing redirect, except for the ID.
     - The message "No port forwarding configured" appears when the device has none configured.
     - A device's redirects are identified by its MAC address (case-insensitive) or by its IP address.
   - **Types of devices:**
-    - The list of "Network Management" device types is now retrieved directly from the Freebox; translation is handled by the Freebox
+    - The list of "Network Management" device types is now retrieved directly from the Freebox; translations are managed by the Freebox
+    - Update to the Connected Devices Widget
   - **Network devices:**
     - The category of each device, provided by the Freebox, is stored in its command.
+    - The new order of the commands was only visible after refreshing the widget.
   - Upgrade to the Freebox v16 API.
   - **WebSocket addition:**
     - A new scheduled task, Freebox_WebSocket, launched with the daemon for the network and VM components;
     - Network devices (router mode): connected/disconnected, IPv4, and type updated immediately
-    - VM: status updated immediately, and completion of disk operations indicated in the logs
+    - **VM:** status updated immediately, and completion of disk operations indicated in the logs
     - A log entry if a new device or VM needs to be added based on a search
     - WebSocket is enabled only on a compatible box, which is verified during the update and when scanning standard devices
+  - **Authentication:**
+    - The assistant opens much faster.
+    - Moving to the "Permissions" step no longer restarts the daemon unnecessarily.
+    - The rights check might fail
+    - The Jeedom logo is now legible in dark mode, and the progress bar is no longer continuously animated.
+    - The Authentication and Health windows have been migrated to the new core window (jeeDialog).
+  - **Health:**
+    - A "N/A" battery was displayed in green.
+    - The page was slow when there were a lot of devices.
 
 - **Corrections**
   - **Port Management:**
     - The protocol (TCP/UDP) for each redirect was not displayed correctly;
-    - The "Update" button stopped working after the dashboard was reloaded;
-    - Redirects might appear twice when the table was reloaded;
+    - The "Update" button stopped working after the table was reloaded
+    - Redirects might appear twice when the table was reloaded
     - An error message now appears if the Freebox rejects a modification or deletion. Previously, the plugin always displayed “success.”
     - Enhanced controls over interface actions: verification of commands, ports, IP addresses, protocol, and the Freebox address (which can no longer be empty).
   - **Wake on LAN:**
@@ -54,6 +70,8 @@ IN PROGRESS
     - Several interface texts and messages were not translated.
     - Searching for device commands no longer freezes the page during processing.
     - The Freebox API update message has now been translated.
+  - **Demon:**
+    - Resolving "kill: No such process" errors when stopping scheduled tasks.
   - Code cleanup for the Jeedom 4.6 and later interface.
 
 ### 01/11/2026
