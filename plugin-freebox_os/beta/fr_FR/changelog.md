@@ -16,6 +16,46 @@
 
 ## 2026
 
+### xx/12/2026
+
+EN COURS
+
+- **Nouveautés**
+  - **Gestion des ports (fenêtre « Outils réseau » d'un appareil) :**
+    - Ajout d'une redirection de port directement depuis Jeedom : IP source, ports de début et de fin, protocole TCP/UDP, IP de destination, port de destination et commentaire. Si tu laisses un champ vide, une valeur par défaut est utilisée : toutes les IP sources, le port de début, ou l'IP de l'appareil.
+    - Modification de tous les champs d'une redirection existante, l'ID excepté.
+    - Le message "Aucune redirection de port configurée" s'affiche quand l'appareil n'en a aucune.
+    - Les redirections d'un appareil sont retrouvées par son adresse MAC (sans tenir compte des majuscules et minuscules) ou par son adresse IP.
+  - **Types de périphériques :**
+    - La liste des types de l'équipement "Gestion réseau" est maintenant récupérée directement depuis la Freebox, la traduction est géré depuis la freebox
+  - **Appareils du réseau :**
+    - la catégorie de chaque appareil, fournie par la Freebox, est enregistrée dans sa commande.
+  - Passage à l'API Freebox v16.
+  - **Ajout WebSocket :**
+    - Une nouvelle tâche planifiée Freebox_WebSocket, lancée avec le démon pour la partie réseau et VM;
+    - Appareils du réseau (mode routeur) : connecté / déconnecté, IPv4 et type mis à jour immédiatement
+    - VM : état mis à jour immédiatement, et fin des tâches disque indiquée dans les logs
+    - Un message dans les logs si un nouvel appareil ou une nouvelle VM doit être ajouté par une recherche
+    - Le WebSocket n'est activé que sur une box compatible, vérifiée à la mise à jour et lors du Scan des équipements standards
+
+- **Corrections**
+  - **Gestion des ports :**
+    - Le protocole (TCP/UDP) de chaque redirection ne s'affichait pas correctement ;
+    - Le bouton "Mise à jour" ne fonctionnait plus après un rechargement du tableau ;
+    - Les redirections pouvaient apparaître en double quand on rechargeait le tableau ;
+    - Un message d'erreur s'affiche maintenant si la Freebox refuse une modification ou une suppression. Avant, le plugin affichait toujours « succès ».
+    - Contrôles renforcés sur les actions de l'interface : vérification des commandes, des ports, des adresses IP, du protocole et de l'adresse de la Freebox (qui ne peut plus être vide).
+  - **Wake on LAN  :**
+    - Le message de retour affichait "undefined" au lieu de la réponse de la Freebox.
+  - **Authentification :**
+    - Plusieurs messages d'erreur ou de réussite ne s'affichaient pas, ou s'affichaient de façon incorrecte.
+    - La clé API du plugin n'est plus régénérée à chaque mise à jour.
+    - L'ancienne tâche planifiée RefreshToken, qui ne sert plus, est supprimée. Elle n'est plus créée à l'installation et est retirée à la mise à jour.
+    - Plusieurs textes de l'interface et des messages n'étaient pas traduits.
+    - La recherche des commandes d'un équipement ne bloque plus la page pendant le traitement.
+    - Le message de mise à jour de l'API Freebox est maintenant traduit.
+  - Nettoyage du code de l'interface pour Jeedom 4.6 et plus.
+
 ### 01/11/2026
 
 - Amélioration log et Demon
