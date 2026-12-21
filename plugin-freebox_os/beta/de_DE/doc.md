@@ -39,7 +39,7 @@ Sobald das Plugin installiert und aktiviert ist, ist keine weitere Konfiguration
 
 Gehen Sie auf die Hauptseite des Plugins und klicken Sie auf
 
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage.png" alt="Modales Fenster zum Koppeln" width="60" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage.png" alt="Modales Fenster „Kopplung“" width="60" /></p>
 
 Befolgen Sie anschließend die Anweisungen auf den verschiedenen Bildschirmen, um die Kopplung zu bestätigen
 
@@ -140,7 +140,7 @@ Hier ein Beispiel
 0018|[2024-10-11 18:53:59] INFO  ──────────▶︎ Étape : end
 ```
 
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/debug_log.png" alt="Aktivierung des Debug-Protokolls" width="300" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/debug_log.png" alt="Debug-Protokoll aktivieren" width="300" /></p>
 
 
 ## Zugriffsrechte
@@ -169,7 +169,7 @@ Für die Nutzung des Plugins sind bestimmte zusätzliche Zugriffsrechte erforder
 
 Klicken Sie auf die Schaltfläche **_Standardgeräte scannen_**. Das Plugin erstellt daraufhin die verschiedenen Standardgeräte der Freebox.
 
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/recherche_systeme.png" alt="Suche nach Systemkomponenten" width="60" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/recherche_systeme.png" alt="Suche nach Systemgeräten" width="60" /></p>
 
 Die folgenden Geräte und Steuerungen werden angelegt:
 
@@ -257,7 +257,7 @@ Klicken Sie auf die Schaltfläche **_Kindersicherung scannen_**. Das Plugin erst
 
 > Diese Steuerungsfunktionen wurden mit Version 4.2 der Freebox eingeführt.
 
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/recherche_parental.png" alt="Suche nach Kindersicherungen" width="60" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/recherche_parental.png" alt="Suche nach Kindersicherung" width="60" /></p>
 
 - Die folgenden Geräte und Steuerungen werden angelegt:
   
@@ -280,84 +280,76 @@ Diese vier Geräte sind bei ihrer Erstellung standardmäßig leer, mit Ausnahme 
 
 ## Netzwerkverwaltung
 
-Mit dieser Anlage können Sie:
+Mit dieser Anlage ist es für jedes Gerät im Netzwerk möglich, Folgendes zu tun:
 
-> - Eine feste IP-Adresse zuweisen
-> - Verwaltung der MAC-Adressfilterung
-> - Wake-on-LAN-Funktion
-> - Gerätetyp ändern
+> - Eine feste IP-Adresse zuweisen, ändern oder löschen
+> - MAC-Filterliste (WLAN) hinzufügen, entfernen oder ändern
+> - Elternkontrollprofil hinzufügen, entfernen oder ändern
+> - Gerätenamen und -typ ändern
+> - Gerät aktivieren (Wake on LAN)
+> - DHCP-Optionen aktivieren oder deaktivieren
 
-### IP-Adresse zuweisen
+> Starten Sie nach einem Update des Plugins die Suche unter „Netzwerkverwaltung“ erneut, um die neuen Befehle zu erstellen und die Liste der Aktionen zu aktualisieren.
+
+### Das Widget
+
+Ein spezielles Widget ist auf dem Dashboard und auf dem Smartphone verfügbar. Es ist standardmäßig aktiviert und kann über die Option **„Spezielles Widget“** auf der Geräteseite deaktiviert werden.
+
+- **Gerät**: Suchen Sie das Gerät anhand seines Namens, seiner MAC-Adresse oder seiner IP-Adresse und wählen Sie es anschließend aus der Liste aus.
+  > Die Geräteinformationen werden in Echtzeit angezeigt: Verbindung, MAC-Adresse, IP-Adresse, feste IP-Adresse, Kindersicherungsprofil und MAC-Filterliste
+- **Aktion**: Wählen Sie die Aktion aus. Die relevanten Felder werden angezeigt und sind bereits mit den aktuellen Werten des Geräts vorbelegt.
+- **Übernehmen**: Sendet die Änderung an die Freebox
+  > Vor dem Ändern des Elternprofils, der MAC-Filterliste oder dem Ersetzen einer festen IP-Adresse wird eine Bestätigung angefordert
+- **DHCP-Optionen**: je Option ein Schalter
+
+Der Gerätetyp kann gleichzeitig mit jeder beliebigen Aktion geändert werden.
+
+### Die Maßnahmen
+
+Alle Aktionen werden auf die gleiche Weise ausgeführt (Szenarien oder Gerätesteuerung):
+
+1. **Auswahl eines vernetzten Geräts**: Gerät auswählen
+2. **Gerät auswählen/bearbeiten**: Aktion auswählen
+3. Geben Sie die für die Aktion erforderlichen Befehle ein (siehe unten)
+4. **Gerät bearbeiten**: Sendet die Änderung an die Freebox
+
+> Die Auswahlmöglichkeiten werden nach **Gerät bearbeiten** gelöscht: Bei jeder Ausführung müssen alle relevanten Auswahlmöglichkeiten zurückgegeben werden.
+
+| Aktion | Eingabefelder |
+| --- | --- |
+| **Feste IP-Adresse: Hinzufügen / Löschen / Bearbeiten** | **IP-Auswahl**: IP-Adresse des Geräts oder `none`, um die feste IP-Adresse zu löschen<br>**Kommentar** (optional) |
+| **MAC-Filterung: Liste hinzufügen / löschen / ändern** | **Auswahl der MAC-Filterung**: Whitelist, Blacklist oder Keine Liste<br>**Kommentar** (optional) |
+| **Elternprofil: Profil hinzufügen / löschen / ändern** | **Auswahl der Kindersicherung**: das Profil oder Kein Profil |
+| **Gerätenamen/-typ ändern** | **Gerätename**: leer lassen, um den aktuellen Namen beizubehalten<br>**Gerätetyp auswählen** |
+| **Wake on LAN** | **Anmerkung**: Passwort (optional) |
+
+- **Auswahl „Gerätetyp“** kann zu allen Aktionen hinzugefügt werden: Der Typ wird dabei gleichzeitig geändert.
+- Bei der Aktion **Feste IP-Adresse**: Wenn Sie das Feld **IP-Auswahl** leer lassen und einen Typ auswählen, wird nur der Typ geändert.
+- Ein Gerät kann nur zu **einer einzigen Liste** der MAC-Filterung und zu **einem einzigen Profil** der Kindersicherung gehören: Wird es einer anderen Liste oder einem anderen Profil hinzugefügt, wird es automatisch aus der vorherigen Liste bzw. dem vorherigen Profil entfernt.
 
 <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/modif_equip_ip_fixe.png" alt="IP-Änderung" width="800" /></p>
 
-Die folgenden Felder müssen ausgefüllt sein
-
-- Verbundenes Gerät auswählen
-- Auswahl ändern Gerät mit dem nächsten Wert
-
-  > - **Feste IP-Adresse hinzufügen**
-  > - **Feste IP-Adresse löschen**
-  > - **IP-Adresse des Geräts ändern**
-
-Das geht auch mit dem Befehl
-   > - **Gerätetyp / IP ändern**
-
-- IP-Auswahl: Geben Sie die IP-Adresse des Geräts an
-- Gerätenamen auswählen: Geben Sie den Namen des Geräts ein
-
-  > Wenn das Feld „Name“ leer ist, übernimmt das Plugin den in der Freebox hinterlegten Gerätenamen.
-
-- Kommentare: Hier können Sie einen Kommentar eingeben (optional)
-
-### Gerätetyp ändern
-
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/modif_equip_type.png" alt="Änderung der Geräte" width="800" /></p>
-
-Die folgenden Felder müssen ausgefüllt sein
-
-- Verbundenes Gerät auswählen
-- Auswahl ändern Gerät mit dem nächsten Wert
-
-  > - **Gerätetyp / IP ändern**
-
-- Auswahl „Gerätetyp“: Wählen Sie den Gerätetyp aus
-
-  > Wenn das Feld „Name“ leer ist, übernimmt das Plugin den in der Freebox hinterlegten Gerätenamen.
-  
-- Kommentare: Hier können Sie einen Kommentar eingeben
-- Gerät bearbeiten: Ermöglicht es, die Änderung an die Freebox zu senden
-
-### Verwaltung der MAC-Adressfilterung (WLAN)
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/modif_equip_type.png" alt="Geräte bearbeiten" width="800" /></p>
 
 <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/modif_equip_filtrage.png" alt="Änderung der Geräte" width="800" /></p>
 
-Dies ist über Befehle von den angeschlossenen Geräten oder über WLAN möglich.
-Die folgenden Felder müssen ausgefüllt sein
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/modif_equip_wol.png" alt="Geräte bearbeiten" width="800" /></p>
 
-- Verbundenes Gerät auswählen
-- Auswahl ändern Gerät mit dem nächsten Wert
+### DHCP-Optionen
 
-  > - **Blacklist hinzufügen/bearbeiten**
-  > - **Whitelist hinzufügen/bearbeiten**
-  > - **Schwarze/Weiße Liste löschen**
+Jede DHCP-Option verfügt über einen Info-Befehl (**Status …**) und einen Aktionsbefehl **… Umschalten**, der den aktuellen Status umkehrt:
 
-- Kommentare: Hier können Sie einen Kommentar oder ein Passwort eingeben
-- Gerät bearbeiten: Ermöglicht es, die Änderung an die Freebox zu senden
+> - DHCP – Zuweisung einer festen IP-Adresse pro Gerät
+> - DHCP: Broadcast-Antwort erzwingen
+> - DHCP: Anfragen außerhalb des Bereichs ignorieren
 
-### Wake-on-LAN-Funktion
+Das Gerät zeigt außerdem den DHCP-Adressbereich (**Anfang des IP-Adressbereichs**, **Ende des IP-Adressbereichs**), das Gateway (**Gateway-IP**) und die Anzahl der festen IP-Adressen (**Statische Zuweisungen**) an.
 
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/modif_equip_wol.png" alt="Änderung der Geräte" width="800" /></p>
+Der Befehl **Aktualisieren** aktualisiert die Geräte: Listen, feste IP-Adressen, Profile und DHCP-Optionen.
 
-- Verbundenes Gerät auswählen
-- Auswahl ändern Gerät mit dem nächsten Wert
+### Das Fenster „Netzwerk-Tools“
 
-  > - **Wake-on-LAN**
-
-- Anmerkungen: Ermöglicht die Eingabe eines Passworts
-- Gerät bearbeiten: Ermöglicht es, die Änderung an die Freebox zu senden
-
-Die Steuerung erfolgt über das Modul „Verbundene Geräte“ oder über ein Szenario.
+Über das Widget eines verbundenen Geräts können Sie im Fenster „Netzwerk-Tools“ außerdem den Typ, die feste IP-Adresse, die Whitelist und Blacklist sowie das Kindersicherungsprofil ändern und das Gerät aus dem Ruhezustand aktivieren. Diese Änderungen erfolgen über die Funktion „Netzwerkverwaltung“: Es gelten dieselben Regeln und Bestätigungen wie beim Widget.
 
 ## Freebox Delta
 
@@ -445,7 +437,7 @@ Eröffnen Sie ein Thema (sofern noch kein Thema diese Anfrage behandelt) in der 
 
 - Einen Screenshot der Steuerelemente des Geräts erstellen
 
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/tiles2.png" alt="Ausstattung Tiles 2" width="800" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/tiles2.png" alt="Tiles 2-Ausstattung" width="800" /></p>
 
 - Bitte reichen Sie die Protokolle im Textformat ein und nicht als Screenshot.
   > [Siehe Absatz **11**: Richtig formatieren](https://community.jeedom.com/t/comment-nous-aider-a-vous-aider-ou-comment-poser-une-bonne-question/34932)

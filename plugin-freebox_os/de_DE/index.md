@@ -39,7 +39,7 @@ Sobald das Plugin installiert und aktiviert ist, ist keine weitere Konfiguration
 
 Gehen Sie auf die Hauptseite des Plugins und klicken Sie auf
 
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage.png" alt="Modales Fenster zum Koppeln" width="60" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage.png" alt="Modales Fenster „Kopplung“" width="60" /></p>
 
 Befolgen Sie anschließend die Anweisungen auf den verschiedenen Bildschirmen, um die Kopplung zu bestätigen
 
@@ -140,7 +140,7 @@ Hier ein Beispiel
 0018|[2024-10-11 18:53:59] INFO  ──────────▶︎ Étape : end
 ```
 
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/debug_log.png" alt="Aktivierung des Debug-Protokolls" width="300" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/debug_log.png" alt="Debug-Protokoll aktivieren" width="300" /></p>
 
 
 ## Zugriffsrechte
@@ -169,7 +169,7 @@ Für die Nutzung des Plugins sind bestimmte zusätzliche Zugriffsrechte erforder
 
 Klicken Sie auf die Schaltfläche **_Standardgeräte scannen_**. Das Plugin erstellt daraufhin die verschiedenen Standardgeräte der Freebox.
 
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/recherche_systeme.png" alt="Suche nach Systemkomponenten" width="60" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/recherche_systeme.png" alt="Suche nach Systemgeräten" width="60" /></p>
 
 Die folgenden Geräte und Steuerungen werden angelegt:
 
@@ -257,7 +257,7 @@ Klicken Sie auf die Schaltfläche **_Kindersicherung scannen_**. Das Plugin erst
 
 > Diese Steuerungsfunktionen wurden mit Version 4.2 der Freebox eingeführt.
 
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/recherche_parental.png" alt="Suche nach Kindersicherungen" width="60" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/recherche_parental.png" alt="Suche nach Kindersicherung" width="60" /></p>
 
 - Die folgenden Geräte und Steuerungen werden angelegt:
   
@@ -312,7 +312,7 @@ Das geht auch mit dem Befehl
 
 ### Gerätetyp ändern
 
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/modif_equip_type.png" alt="Änderung der Geräte" width="800" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/modif_equip_type.png" alt="Geräte bearbeiten" width="800" /></p>
 
 Die folgenden Felder müssen ausgefüllt sein
 
@@ -347,7 +347,7 @@ Die folgenden Felder müssen ausgefüllt sein
 
 ### Wake-on-LAN-Funktion
 
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/modif_equip_wol.png" alt="Änderung der Geräte" width="800" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/modif_equip_wol.png" alt="Geräte bearbeiten" width="800" /></p>
 
 - Verbundenes Gerät auswählen
 - Auswahl ändern Gerät mit dem nächsten Wert
@@ -445,7 +445,7 @@ Eröffnen Sie ein Thema (sofern noch kein Thema diese Anfrage behandelt) in der 
 
 - Einen Screenshot der Steuerelemente des Geräts erstellen
 
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/tiles2.png" alt="Ausstattung Tiles 2" width="800" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/tiles2.png" alt="Tiles 2-Ausstattung" width="800" /></p>
 
 - Bitte reichen Sie die Protokolle im Textformat ein und nicht als Screenshot.
   > [Siehe Absatz **11**: Richtig formatieren](https://community.jeedom.com/t/comment-nous-aider-a-vous-aider-ou-comment-poser-une-bonne-question/34932)
