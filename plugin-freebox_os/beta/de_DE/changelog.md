@@ -44,6 +44,7 @@ IN ARBEIT
     - **VM:** Status sofort aktualisiert, und das Ende der Festplattenvorgänge wird in den Protokollen vermerkt
     - Eine Meldung in den Protokollen, wenn ein neues Gerät oder eine neue VM durch eine Suche hinzugefügt werden soll
     - WebSocket ist nur auf einer kompatiblen Box aktiviert, die beim Update und beim Scan der Standardgeräte überprüft wurde.
+    - Wenn das WebSocket verfügbar ist, erfolgt die regelmäßige Aktualisierung der Geräte „Vernetzte Geräte“ und „Gäste-WLAN“ zweimal pro Stunde (Statusänderungen werden bereits in Echtzeit übertragen). Bei jeder Verbindung über das WebSocket wird eine vollständige Aktualisierung durchgeführt.
   - **Authentifizierung:**
     - Der Assistent wird deutlich schneller geöffnet.
     - Beim Wechsel zum Schritt „Rechte“ wird der Daemon nicht mehr unnötigerweise neu gestartet.
@@ -70,9 +71,15 @@ IN ARBEIT
     - Einige Texte der Benutzeroberfläche und Meldungen waren nicht übersetzt.
     - Die Suche nach Befehlen für ein Gerät blockiert die Seite während der Verarbeitung nicht mehr.
     - Die Update-Meldung der Freebox-API wurde nun übersetzt.
+  - **Gesundheit:**
+    - Die Befehle „Downloads starten/beenden“ und „Download-Modus“ funktionierten nicht.
   - **Dämon:**
     - Behebung des Fehlers „kill: No such process“ beim Beenden geplanter Aufgaben.
-  - Bereinigung des Codes der Schnittstelle für Jeedom 4.6 und höher.
+  - **Geräte im Netzwerk:**
+    - Das Kontrollkästchen „Jeedom-Namen beibehalten“ (früher „Namensaktualisierung: Deaktivieren“) wird nun bei der Aktualisierung und über den WebSocket berücksichtigt. Ist es nicht aktiviert, werden die Befehlsnamen denen der Freebox angepasst. Aktivieren Sie es, um Ihre benutzerdefinierten Namen beizubehalten.
+  - **Reinigung:**
+    - Bereinigung des Codes der Schnittstelle für Jeedom 4.6 und höher.
+    - Bereinigung des Codes für die Anfragen an die Freebox.
 
 ### 01/11/2026
 

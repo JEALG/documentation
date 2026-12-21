@@ -44,6 +44,7 @@ EN CURSO
     - **VM:** estado actualizado inmediatamente, y finalización de las tareas de disco indicada en los registros
     - Un mensaje en los registros si hay que añadir un nuevo dispositivo o una nueva máquina virtual mediante una búsqueda
     - WebSocket solo está activado en un router compatible, lo cual se comprueba al actualizar y al escanear los dispositivos estándar.
+    - Si el WebSocket está disponible, la actualización periódica de los equipos «Dispositivos conectados» y «Wifi para invitados» pasa a realizarse dos veces por hora (los cambios de estado ya se reciben en tiempo real). Se realiza una actualización completa cada vez que se conecta el WebSocket.
   - **Autenticación:**
     - El asistente se abre mucho más rápido.
     - Al pasar a la etapa «Derechos», el demonio ya no se reinicia innecesariamente.
@@ -70,9 +71,15 @@ EN CURSO
     - Varios textos de la interfaz y de los mensajes no estaban traducidos.
     - La búsqueda de los comandos de un equipo ya no bloquea la página durante el procesamiento.
     - El mensaje de actualización de la API de Freebox ya está traducido.
+  - **Salud:**
+    - Los comandos «Iniciar/Detener descargas» y «Modo de descarga» no funcionaban.
   - **Demonio:**
     - Solución de los errores «kill: No such process» al detener las tareas programadas.
-  - Limpieza del código de la interfaz para Jeedom 4.6 y versiones posteriores.
+  - **Dispositivos de la red:**
+    - La casilla «Conservar los nombres de Jeedom» (antes «Actualización de nombres: Desactivar») ahora se respeta tanto en la actualización como en el WebSocket. Si no está marcada, los nombres de los comandos siguen los de la Freebox. Márcala para conservar tus nombres personalizados.
+  - **Limpieza:**
+    - Limpieza del código de la interfaz para Jeedom 4.6 y versiones posteriores.
+    - Limpieza del código de las solicitudes enviadas a la Freebox.
 
 ### 01/11/2026
 
