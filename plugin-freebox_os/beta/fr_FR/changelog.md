@@ -19,15 +19,19 @@
 ### xx/12/2026
 
 EN COURS
-> **ATTENTION : IL FAUT RELANCER UNE RECHERCHE DES EQUIPEMENTS STANDARDS**
+> **ATTENTION : IL FAUT RELANCER UNE RECHERCHE DES EQUIPEMENTS STANDARDS ET DU CONTRÔLE PARENTAL**
 
 - **Info importante**
   - Core mini : 4.6
   - Debian Mini : 12
 
 - **Nouveautés**
+  - **Widgets dédiés (Dashboard et mobile) :**
+    - Nouveau widget pour les équipements Gestion réseau, Partages réseau, Système, Freebox débits, Wifi, Téléphone, Téléchargements, Afficheur LCD, Disques et Contrôle parental
+    - Option "Widget dédié" sur la page de l'équipement, activée par défaut. La décocher pour revenir au widget standard de Jeedom
+    - Actions réservées aux administrateurs, widget en lecture seule pour les autres
+    - Une commande masquée n'est pas affichée dans le widget
   - **Gestion réseau :**
-    - <span style="color:red"><b>Relancer la recherche sur l'équipement "Gestion réseau"</b> pour créer les nouvelles commandes et mettre à jour la liste des actions.</span>
     - <span style="color:red"><b>Commandes info supprimées</b> : les choix (appareil, type, méthode, IP, nom, commentaire, profil) ne sont plus enregistrés dans des commandes info. Les scénarios qui lisaient ces commandes sont à adapter.</span>
     - <span style="color:red"><b>Options DHCP</b> : les commandes "On" deviennent les commandes "Basculer" (même ID, mais elles inversent l'état au lieu de l'activer). Les commandes "Off" sont supprimées. Les scénarios qui les utilisaient sont à vérifier.</span>
     - <span style="color:red"><b>Actions regroupées</b> : "Ajouter / Modifier Liste Blanche", "Ajouter / Modifier Liste Noire" et "Supprimer Liste Noire / Blanche" sont remplacées par "Filtrage MAC : Ajouter / Supprimer / Changer de liste", avec la nouvelle commande "Sélection du filtrage MAC". Les scénarios qui les utilisaient sont à adapter.</span>
@@ -35,11 +39,12 @@ EN COURS
     - <span style="color:red"><b>Type de périphérique</b> : "Modifier le type de Périphérique" devient "Modifier le nom / type de l'appareil" et "Modifier le type de Périphérique / IP" est supprimée : le type se choisit avec chaque action. Les anciennes valeurs restent acceptées dans les scénarios.</span>
     - <span style="color:red"><b>Contrôle parental</b> : un appareil n'appartient qu'à un seul profil. L'ajouter à un profil le retire automatiquement de son profil actuel (sans confirmation depuis un scénario).</span>
     - <span style="color:red"><b>Scénarios</b> : les choix sont effacés après "Modifier Appareil". Chaque exécution doit renvoyer tous les choix utiles avant "Modifier Appareil".</span>
-    - Nouveau widget Dashboard et mobile (option "Widget dédié", activée par défaut) : recherche d'appareil, informations en direct, options DHCP en interrupteurs
     - Actions regroupées "Profil Parental", "Filtrage MAC" et "IP fixe" : ajouter / supprimer / changer
     - Le type de périphérique peut être modifié en même temps qu'une autre action
     - Listes triées par ordre alphabétique et mises à jour à chaque actualisation
     - Fenêtre "Outils réseau" : modifications faites par Gestion réseau (mêmes règles et confirmations que le widget), et choix du profil du contrôle parental
+  - **Partages réseau :**
+    - Nouvelles commandes : serveur TFTP, icône finder, utilisateur Mac
   - **Gestion des ports (fenêtre "Outils réseau" d'un appareil) :**
     - Nouvelle présentation
     - Ajout d'une redirection de port directement depuis Jeedom : IP source, ports de début et de fin, protocole TCP/UDP, IP de destination, port de destination et commentaire. Si un champ est laissé vide, une valeur par défaut est utilisée : toutes les IP sources, le port de début, ou l'IP de l'appareil.
@@ -80,6 +85,8 @@ EN COURS
     - Recherches d'équipements et modifications réservées aux administrateurs
   - **Système :**
     - La langue de la Freebox s'affichait en code ("ita") au lieu de son nom
+  - **Afficheur LCD :**
+    - L'orientation 180 degrés s'affichait "280 degrés"
   - **Contrôle parental :**
     - Avec plusieurs zones de vacances, seule la dernière s'affichait, avec un libellé erroné
     - L'enregistrement de l'équipement d'un profil lançait plusieurs actualisations à la suite
@@ -87,13 +94,10 @@ EN COURS
     - Le premier choix d'une liste ne pouvait pas être sélectionné : une autre méthode était envoyée (par exemple "Liste blanche" au lieu du profil parental)
     - La recherche du Wifi Invité remplaçait la liste des appareils par ses seuls appareils
     - Les valeurs "faux" des options DHCP s'affichaient vides au lieu de 0
-  - **Équipements :**
-    - Enregistrer un équipement depuis sa page ne lance plus qu'une seule actualisation
   - **Téléchargements :**
     - Les statistiques ne se mettaient plus à jour
   - **Gestion des ports :**
     - Le protocole (TCP/UDP) de chaque redirection ne s'affichait pas correctement
-    - Le bouton "Mise à jour" ne fonctionnait plus après un rechargement du tableau
     - Les redirections pouvaient apparaître en double quand on rechargeait le tableau
     - Un message d'erreur s'affiche maintenant si la Freebox refuse une modification ou une suppression. Avant, le plugin affichait toujours "succès".
     - Contrôles renforcés sur les actions de l'interface : vérification des commandes, des ports, des adresses IP, du protocole et de l'adresse de la Freebox (qui ne peut plus être vide).
@@ -102,11 +106,7 @@ EN COURS
   - **Authentification :**
     - La vérification des droits pouvait échouer
     - Plusieurs messages d'erreur ou de réussite ne s'affichaient pas, ou s'affichaient de façon incorrecte.
-    - La clé API du plugin n'est plus régénérée à chaque mise à jour.
     - L'ancienne tâche planifiée RefreshToken, qui ne sert plus, est supprimée. Elle n'est plus créée à l'installation et est retirée à la mise à jour.
-    - Plusieurs textes de l'interface et des messages n'étaient pas traduits.
-    - La recherche des commandes d'un équipement ne bloque plus la page pendant le traitement.
-    - Le message de mise à jour de l'API Freebox est maintenant traduit.
   - **Santé :**
     - Une batterie "N/A" s'affichait en vert
     - La page était lente avec beaucoup d'équipements
@@ -114,7 +114,6 @@ EN COURS
   - **Démon :**
     - Les erreurs "kill: No such process" n'apparaissent plus à l'arrêt des tâches planifiées.
   - **Appareils du réseau :**
-    - Le nouvel ordre des commandes n'était visible qu'après un rafraîchissement du widget
     - La case "Conserver les noms Jeedom" (anciennement "Mise à jour des noms : Désactiver") est maintenant respectée par le rafraîchissement et le WebSocket. Si elle n'est pas cochée, les noms des commandes suivent ceux de la Freebox. Cochez-la pour garder vos noms personnalisés.
   - **Nettoyage :**
     - Nettoyage du code de l'interface pour Jeedom 4.6 et plus.
