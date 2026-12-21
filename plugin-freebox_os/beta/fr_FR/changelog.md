@@ -44,6 +44,7 @@ EN COURS
     - **VM :** état mis à jour immédiatement, et fin des tâches disque indiquée dans les logs
     - Un message dans les logs si un nouvel appareil ou une nouvelle VM doit être ajouté par une recherche
     - Le WebSocket n'est activé que sur une box compatible, vérifiée à la mise à jour et lors du Scan des équipements standards
+    - Si le WebSocket est disponible, l'actualisation périodique des équipements "Appareils connectés" et "Wifi Invité" passe à 2 fois par heure (les changements d'état arrivent déjà en temps réel). Un rafraîchissement complet est fait à chaque connexion du WebSocket.
   - **Authentification :**
     - Ouverture de l'assistant beaucoup plus rapide.
     - Le passage à l'étape "Droits" ne redémarre plus le démon inutilement.
@@ -70,9 +71,15 @@ EN COURS
     - Plusieurs textes de l'interface et des messages n'étaient pas traduits.
     - La recherche des commandes d'un équipement ne bloque plus la page pendant le traitement.
     - Le message de mise à jour de l'API Freebox est maintenant traduit.
+  - **Santé :**
+    - Les commandes Démarrer / Arrêter les téléchargements et Mode de téléchargement ne fonctionnaient pas.
   - **Démon :**
     - Résolution Erreurs "kill: No such process" à l'arrêt des tâches planifiées.
-  - Nettoyage du code de l'interface pour Jeedom 4.6 et plus.
+  - **Appareils du réseau :**
+    - La case "Conserver les noms Jeedom" (anciennement "Mise à jour des noms : Désactiver") est maintenant respectée par le rafraîchissement et le WebSocket. Si elle n'est pas cochée, les noms des commandes suivent ceux de la Freebox. Cochez-la pour garder vos noms personnalisés.
+  - **Nettoyage :**
+    - Nettoyage du code de l'interface pour Jeedom 4.6 et plus.
+    - Nettoyage du code des requêtes vers la Freebox.
 
 ### 01/11/2026
 
