@@ -44,6 +44,7 @@ IN PROGRESS
     - **VM:** status updated immediately, and completion of disk operations indicated in the logs
     - A log entry if a new device or VM needs to be added based on a search
     - WebSocket is enabled only on a compatible box, which is verified during the update and when scanning standard devices
+    - If WebSocket is available, the periodic refresh of the "Connected Devices" and "Guest Wi-Fi" devices occurs twice per hour (status changes are already received in real time). A full refresh is performed each time the WebSocket connects.
   - **Authentication:**
     - The assistant opens much faster.
     - Moving to the "Permissions" step no longer restarts the daemon unnecessarily.
@@ -70,9 +71,15 @@ IN PROGRESS
     - Several interface texts and messages were not translated.
     - Searching for device commands no longer freezes the page during processing.
     - The Freebox API update message has now been translated.
+  - **Health:**
+    - The "Start/Stop Downloads" and "Download Mode" commands were not working.
   - **Demon:**
     - Resolving "kill: No such process" errors when stopping scheduled tasks.
-  - Code cleanup for the Jeedom 4.6 and later interface.
+  - **Network devices:**
+    - The "Keep Jeedom names" checkbox (formerly "Name Update: Disable") is now supported by the refresh and WebSocket features. If it is not checked, command names will follow those of the Freebox. Check it to keep your custom names.
+  - **Cleaning:**
+    - Code cleanup for the Jeedom 4.6 and later interface.
+    - Cleaning up the code for requests to the Freebox.
 
 ### 01/11/2026
 
