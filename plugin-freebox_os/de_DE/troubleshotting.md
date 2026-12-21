@@ -8,7 +8,7 @@
 
   > Überprüfen Sie in den Einstellungen des Freebox-Betriebssystems, ob die Option **Neue Verbindungsanfragen zulassen** aktiviert ist _(Freebox-Einstellungen -> Zugriffsverwaltung -> Registerkarte „Einstellungen“)_
   >
-  > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/freebox_association.png" alt="Verein" width="500" /></p>
+  > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/freebox_association.png" alt="Verknüpfung" width="500" /></p>
 
 - **Der Akkustand wird beim Präsenzsensor der Freebox und/oder bei der Fernbedienung nicht angezeigt**
 
@@ -56,7 +56,7 @@
   >
   > Führen Sie anschließend die Authentifizierung erneut durch und vergessen Sie dabei nicht, die Konfiguration zurückzusetzen
   >
-  > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/nom_jeedom_1.png" alt="Fehlender Gerätename" width="800" /></p>
+  > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/nom_jeedom_1.png" alt="Missing device_name" width="800" /></p>
   >
   > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/nom_jeedom_2.png" alt="Jeedom-Name" width="800" /></p>
 

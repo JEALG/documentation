@@ -39,7 +39,7 @@ Una vez instalado y activado el complemento, no es necesario realizar ninguna co
 
 Hay que ir a la página principal del complemento y hacer clic en
 
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage.png" alt="Ventana modal de emparejamiento" width="60" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage.png" alt="Ventana emergente de emparejamiento" width="60" /></p>
 
 A continuación, hay que seguir las distintas pantallas para confirmar el emparejamiento
 
@@ -154,12 +154,12 @@ Para utilizar el complemento se necesitan algunos derechos de acceso adicionales
 
 - Acceder a la gestión de accesos de la Freebox _(esta configuración se encuentra en el modo avanzado)_
 
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/freebox_gestion_acces_1.png" alt="Configuración de gestión de accesos de la Freebox" width="600" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/freebox_gestion_acces_1.png" alt="Configuración de la gestión de accesos de la Freebox" width="600" /></p>
 
 - Haz clic en la pestaña **Aplicaciones**
 - En la lista, selecciona la aplicación indicada durante la instalación del complemento _(por defecto: Complemento Freebox OS)_
 
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/freebox_gestion_acces_2.png" alt="Configuración de la gestión de accesos del Freebox" width="500" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/freebox_gestion_acces_2.png" alt="Configuración de la gestión de accesos de la Freebox" width="500" /></p>
 
 - **Conceder todos los derechos de acceso**
 
@@ -274,7 +274,7 @@ Abre cada dispositivo y haz clic en el botón «Buscar»
 
 > El complemento buscará y creará los distintos comandos asociados
 
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/recherche_commandes.png" alt="Búsqueda de equipos específicos" width="800" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/recherche_commandes.png" alt="Búsqueda de dispositivos específicos" width="800" /></p>
 
 > Una tarea programada diaria permite buscar automáticamente los nuevos dispositivos
 
@@ -347,7 +347,7 @@ Es necesario rellenar los siguientes campos
 
 ### Función Wake on LAN
 
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/modif_equip_wol.png" alt="Modificación de los equipos" width="800" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/modif_equip_wol.png" alt="Modificación de los dispositivos" width="800" /></p>
 
 - Seleccionar el dispositivo conectado
 - Seleccionar y modificar el dispositivo con el siguiente valor
@@ -435,7 +435,7 @@ Los valores posibles son:
   > Reiniciar el demonio
   > Crear **_Debug Tiles_**
 
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/debug.png" alt="Mosaicos de depuración" width="60" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/debug.png" alt="Debug Tiles" width="60" /></p>
 
 Abre un tema (si aún no hay ninguno que trate esta consulta) en la comunidad y facilita la siguiente información:
 
@@ -445,7 +445,7 @@ Abre un tema (si aún no hay ninguno que trate esta consulta) en la comunidad y 
 
 - Hacer una captura de pantalla de los controles del equipo
 
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/tiles2.png" alt="Equipamiento tiles 2" width="800" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/tiles2.png" alt="Equipo tiles 2" width="800" /></p>
 
 - Proporciona los registros en formato de texto y no una captura de pantalla
   > [Ver el apartado **11**. Formatear correctamente](https://community.jeedom.com/t/comment-nous-aider-a-vous-aider-ou-comment-poser-une-bonne-question/34932)

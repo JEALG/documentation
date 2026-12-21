@@ -140,7 +140,7 @@ Here is an example
 0018|[2024-10-11 18:53:59] INFO  ──────────▶︎ Étape : end
 ```
 
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/debug_log.png" alt="Enable debug log" width="300" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/debug_log.png" alt="Enabling debug log" width="300" /></p>
 
 
 ## Access Rights
@@ -150,7 +150,7 @@ Certain additional access rights are required to use the plugin; they **must be 
 - Log in to the Freebox interface (http://maFreebox.Freebox.fr)
 - Open the Freebox settings
 
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/freebox_para.png" alt="Freebox settings" width="100" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/freebox_para.png" alt="Freebox Settings" width="100" /></p>
 
 - Open the Freebox access management settings _(this setting is located in Advanced Mode)_
 
@@ -257,7 +257,7 @@ Click the **_Parental Control Scan_** button; the plugin will create the various
 
 > These controls were introduced with version 4.2 of the Freebox.
 
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/recherche_parental.png" alt="Search for parental controls" width="60" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/parental-controls.png" alt="Search for parental controls" width="60" /></p>
 
 - The following devices and commands will be created:
   
@@ -280,84 +280,76 @@ Open each device and click the "Search" button
 
 ## Network management
 
-This equipment allows you to:
+This equipment allows you to do the following for each device on the network:
 
-> - Assign a static IP address
-> - Manage MAC address filtering
-> - Wake-on-LAN feature
-> - Change the device type
+> - Assign, change, or delete a static IP address
+> - Add, remove, or change the MAC filtering list (Wi-Fi)
+> - Add, remove, or change a parental control profile
+> - Change the device name and type
+> - Wake up the device (Wake on LAN)
+> - Enable or Disable DHCP Options
 
-### Assign an IP address
+> After updating the plugin, run the search again on the "Network Management" device to create the new commands and update the list of actions.
+
+### The widget
+
+A dedicated widget is available on the Dashboard and on mobile devices. It is enabled by default and can be disabled using the **"Dedicated Widget"** option on the device page.
+
+- **Device**: Search for the device by name, MAC address, or IP address, then select it from the list
+  > Device information is displayed in real time: connection status, MAC address, IP address, static IP address, parental control profile, and MAC filtering list
+- **Action**: Select the action; the relevant fields will appear, pre-filled with the device's current values
+- **Apply**: Sends the change to the Freebox
+  > Confirmation is required before changing a parental control profile, modifying the MAC filtering list, or replacing a static IP address
+- **DHCP Options**: one switch per option
+
+The device type can be changed at the same time as any action.
+
+### Actions
+
+All actions are performed in the same way (scenarios or device commands):
+
+1. **Select a smart device**: Choose the device
+2. **Device Selection/Modification**: Select the action
+3. Enter the commands required for the action (see below)
+4. **Edit Device**: sends the change to the Freebox
+
+> Selections are cleared after **Edit Device**: each execution must return all applicable selections.
+
+| Action | Required commands |
+| --- | --- |
+| **Static IP: Add / Remove / Edit** | **IP Selection**: the device's IP address, or `none` to remove the static IP<br>**Comment** (optional) |
+| **MAC Filtering: Add / Remove / Change List** | **MAC Filtering Selection**: Whitelist, Blacklist, or No List<br>**Comment** (optional) |
+| **Parental Profile: Add / Delete / Change Profile** | **Parental Control Selection**: Profile, or No Profile |
+| **Change Device Name / Type** | **Device Name**: Leave blank to keep the current name<BR>**Select Device Type** |
+| **Wake on LAN** | **Comment**: password (optional) |
+
+- **Device Type Selection** can be added to all actions: the type is changed at the same time.
+- With the **Fixed IP** action, leaving **IP Selection** blank and choosing a type only changes the type.
+- A device can belong to only **one list** in MAC filtering and only **one profile** in parental controls: adding it to another list or profile automatically removes it from the previous one.
 
 <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/modif_equip_ip_fixe.png" alt="Change IP" width="800" /></p>
 
-The following fields must be filled in
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/modif_equip_type.png" alt="Editing devices" width="800" /></p>
 
-- Select the connected device
-- Select and modify device with the next value
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/modif_equip_filtrage.png" alt="Editing devices" width="800" /></p>
 
-  > - **Add a static IP address**
-  > - **Remove Static IP**
-  > - **Change the device's IP address**
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/modif_equip_wol.png" alt="Editing devices" width="800" /></p>
 
-It's also possible to do this using the command
-   > - **Change Device Type / IP**
+### DHCP Options
 
-- IP Selection: Enter the device's IP address
-- Device Name Selection: Enter the device name
+Each DHCP option has an info command (**Status …**) and an action command **… Toggle**, which reverses the current status:
 
-  > If the name field is empty, the plugin will retrieve the device name stored in the Freebox
+> - DHCP: Assigning a Static IP Address to Each Device
+> - DHCP: Force a broadcast response
+> - DHCP: Ignore Requests Outside the Range
 
-- Comments: Allows you to enter a comment (Optional)
+The device also displays the DHCP address range (**Start of IP address range**, **End of IP address range**), the gateway (**Gateway IP**), and the number of static IP addresses (**Static leases**).
 
-### Change the device type
+The **Refresh** command updates the device settings: lists, static IP addresses, profiles, and DHCP options.
 
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/modif_equip_type.png" alt="Editing equipment" width="800" /></p>
+### The "Network Tools" window
 
-The following fields must be filled in
-
-- Select the connected device
-- Select and modify device with the next value
-
-  > - **Change Device Type / IP**
-
-- Device Type Selection: Select the device type
-
-  > If the name field is empty, the plugin will retrieve the device name stored in the Freebox
-  
-- Comments: allows you to enter a comment
-- Edit device: Sends the changes to the Freebox
-
-### Manage MAC Address Filtering (Wi-Fi)
-
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/modif_equip_filtrage.png" alt="Editing Equipment" width="800" /></p>
-
-This can be done using commands from connected devices or Wi-Fi-enabled devices.
-The following fields must be filled in
-
-- Select the connected device
-- Select and modify device with the next value
-
-  > - **Add/Edit Block List**
-  > - **Add/Edit Whitelist**
-  > - **Delete Blacklist/Whitelist**
-
-- Comments: Allows you to enter a comment or a password
-- Edit device: Sends the changes to the Freebox
-
-### Wake-on-LAN feature
-
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/modif_equip_wol.png" alt="Modifying equipment" width="800" /></p>
-
-- Select the connected device
-- Select and modify device with the next value
-
-  > - **Wake on LAN**
-
-- Comments: Allows you to enter a password
-- Edit device: Sends the changes to the Freebox
-
-This is managed via the app from the connected devices widget or from a scenario.
+From the widget on a connected device, the "Network Tools" window also lets you change the device type, static IP address, whitelists and blacklists, and parental control profile, as well as wake up the device. These changes are made through the "Network Management" feature: the same rules and confirmations apply as with the widget.
 
 ## Freebox Delta
 
@@ -389,7 +381,7 @@ Possible values are:
 > - **Active** = Binary Information (1 = Alarm Activated)
 > - **Status** = Binary Info (1 = Siren active)
 
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/alarme_dashboard.png" alt="Alarm Status" width="250" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/alarme_dashboard.png" alt="Alarm status" width="250" /></p>
 
 ### Remote Control Status
 
@@ -441,11 +433,11 @@ Start a thread (if there isn't already one covering this request) on the communi
 
 - Take a screenshot of the equipment
 
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/tiles1.png" alt="Tiles 1 equipment" width="800" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/tiles1.png" alt="Tiles 1 Equipment" width="800" /></p>
 
 - Take a screenshot of the device commands
 
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/tiles2.png" alt="Tiles 2 Equipment" width="800" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/tiles2.png" alt="Tiles 2 equipment" width="800" /></p>
 
 - Please provide the logs as text, not as a screenshot
   > [See paragraph **11**: Format correctly](https://community.jeedom.com/t/comment-nous-aider-a-vous-aider-ou-comment-poser-une-bonne-question/34932)

@@ -29,7 +29,7 @@
   > - Se puede iniciar directamente desde la pantalla de emparejamiento
   > - Actualmente es obligatorio restablecer la clave API cada vez que se realiza una actualización
   >
-  > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/reset_api1.png" alt="Restablecer API Freebox" width="500" /></p>
+  > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/reset_api1.png" alt="Restablecer API de Freebox" width="500" /></p>
   >
   > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/reset_api2.png" alt="Restablecer API de Freebox" width="500" /></p>
 
@@ -116,5 +116,5 @@
 - **El registro de cambios indica: Atención: es necesario tener la Freebox servidor en la versión x.x.x para que el complemento funcione.**
 
  > Para que el complemento funcione, es necesario disponer de una versión mínima de firmware.
- > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/firmware.png" alt="Firmware Freebox" width="800" /></p>
+ > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/firmware.png" alt="Firmware de Freebox" width="800" /></p>
  > La versión mínima del firmware se indica en el registro de cambios, al principio y al inicio de esta documentación.
