@@ -8,7 +8,7 @@
 
   > Überprüfen Sie in den Einstellungen des Freebox-Betriebssystems, ob die Option **Neue Verbindungsanfragen zulassen** aktiviert ist _(Freebox-Einstellungen -> Zugriffsverwaltung -> Registerkarte „Einstellungen“)_
   >
-  > <p><img src="../images/freebox_association.png" alt="Verein" width="500" /></p>
+  > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/freebox_association.png" alt="Verein" width="500" /></p>
 
 - **Der Akkustand wird beim Präsenzsensor der Freebox und/oder bei der Fernbedienung nicht angezeigt**
 
@@ -29,9 +29,9 @@
   > - Man kann es direkt über den Pairing-Bildschirm starten.
   > - Derzeit ist es erforderlich, den API-Schlüssel bei jedem Update zurückzusetzen.
   >
-  > <p><img src="../images/reset_api1.png" alt="Freebox-API zurücksetzen" width="500" /></p>
+  > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/reset_api1.png" alt="Freebox-API zurücksetzen" width="500" /></p>
   >
-  > <p><img src="../images/reset_api2.png" alt="Freebox-API zurücksetzen" width="500" /></p>
+  > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/reset_api2.png" alt="Freebox-API zurücksetzen" width="500" /></p>
 
 - **Ich erhalte die Meldung „Unbekannter Host, IP-Adresse oder maFreebox.Freebox.fr verwenden“ und der Daemon funktioniert nicht**
 
@@ -56,9 +56,9 @@
   >
   > Führen Sie anschließend die Authentifizierung erneut durch und vergessen Sie dabei nicht, die Konfiguration zurückzusetzen
   >
-  > <p><img src="../images/nom_jeedom_1.png" alt="Fehlender Gerätename" width="800" /></p>
+  > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/nom_jeedom_1.png" alt="Fehlender Gerätename" width="800" /></p>
   >
-  > <p><img src="../images/nom_jeedom_2.png" alt="Jeedom-Name" width="800" /></p>
+  > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/nom_jeedom_2.png" alt="Jeedom-Name" width="800" /></p>
 
 - **CronDaily-Fehler bei Gerätenamen mit Symbolen**
 
@@ -99,7 +99,7 @@
 - **Der Status des Players wird nicht gemeldet**
 
   > Es muss überprüft werden, ob der Typ für den Befehl „Status“ der Untertyp **Sonstiges** ist.
-  > <p><img src="../images/player.png" alt="Player" width="800" /></p>
+  > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/player.png" alt="Player" width="800" /></p>
   
 - **Der Status des Players ist nicht verfügbar**
 
@@ -116,5 +116,5 @@
 - **Im Changelog heißt es: Achtung: Damit das Plugin funktioniert, muss die Freebox-Server-Version x.x.x installiert sein.**
 
  > Damit das Plugin funktioniert, ist eine bestimmte Mindestversion der Firmware erforderlich.
- > <p><img src="../images/firmware.png" alt="Freebox-Firmware" width="800" /></p>
+ > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/firmware.png" alt="Freebox-Firmware" width="800" /></p>
  > Die erforderliche Firmware-Version ist im Changelog am Anfang sowie am Anfang dieser Dokumentation angegeben.

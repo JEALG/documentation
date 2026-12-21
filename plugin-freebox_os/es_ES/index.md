@@ -39,11 +39,11 @@ Una vez instalado y activado el complemento, no es necesario realizar ninguna co
 
 Hay que ir a la página principal del complemento y hacer clic en
 
-<p><img src="../images/appairage.png" alt="Ventana modal de emparejamiento" width="60" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage.png" alt="Ventana modal de emparejamiento" width="60" /></p>
 
 A continuación, hay que seguir las distintas pantallas para confirmar el emparejamiento
 
-<p><img src="../images/freebox_os_screenshot2.png" alt="Autenticación 1" width="300" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/freebox_os_screenshot2.png" alt="Autenticación 1" width="300" /></p>
 
 ### Configuración
 
@@ -63,7 +63,7 @@ En la ventana que aparece a continuación, es posible modificar
 
 > Es imprescindible que tu Jeedom tenga un nombre para poder continuar con el emparejamiento del complemento con tu Freebox.
 
-<p><img src="../images/freebox_os_screenshot3.png" alt="Autenticación 2" width="300" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/freebox_os_screenshot3.png" alt="Autenticación 2" width="300" /></p>
 
 ### Autenticación
 
@@ -79,7 +79,7 @@ En la ventana que aparece a continuación se llevará a cabo el proceso de auten
 - Haz clic en el botón **Iniciar autenticación**
 - Sigue tanto las identificaciones que aparecen en esta pantalla como las de la Freebox
 
-<p><img src="../images/freebox_os_screenshot4.png" alt="Autenticación 3" width="300" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/freebox_os_screenshot4.png" alt="Autenticación 3" width="300" /></p>
 
 ### Verificación de derechos
 
@@ -90,7 +90,7 @@ En la ventana que aparece a continuación, el sistema comprobará los permisos a
   > Si los permisos son correctos, aparecerá el botón **Siguiente**
   > Los derechos obligatorios aparecen en negrita
 
-<p><img src="../images/freebox_os_screenshot5.png" alt="Autenticación 4" width="300" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/freebox_os_screenshot5.png" alt="Autenticación 4" width="300" /></p>
 
 ### Conectar los dispositivos Freebox con los dispositivos Jeedom
 
@@ -100,19 +100,19 @@ En la ventana que aparece a continuación, el sistema comprobará los permisos a
 >
 > <b>No olvides</b> hacer clic en «Guardar» para que se apliquen los cambios
 
-<p><img src="../images/freebox_os_screenshot6.png" alt="Autenticación 4" width="300" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/freebox_os_screenshot6.png" alt="Autenticación 4" width="300" /></p>
 
 ### Escanear
 
 En la ventana que aparece a continuación, es posible iniciar el escaneo de los distintos dispositivos.
 
-<p><img src="../images/freebox_os_screenshot7.png" alt="Autenticación 5" width="300" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/freebox_os_screenshot7.png" alt="Autenticación 5" width="300" /></p>
 
 ### Autenticación completada
 
 La autenticación se ha realizado correctamente.
 
-<p><img src="../images/freebox_os_screenshot8.png" alt="Autenticación 6" width="300" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/freebox_os_screenshot8.png" alt="Autenticación 6" width="300" /></p>
 
 ### Problema de autenticación resuelto
 
@@ -140,7 +140,7 @@ He aquí un ejemplo
 0018|[2024-10-11 18:53:59] INFO  ──────────▶︎ Étape : end
 ```
 
-<p><img src="../images/debug_log.png" alt="Registro de activación en modo de depuración" width="300" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/debug_log.png" alt="Registro de activación en modo de depuración" width="300" /></p>
 
 
 ## Derechos de acceso
@@ -150,26 +150,26 @@ Para utilizar el complemento se necesitan algunos derechos de acceso adicionales
 - Iniciar sesión en la interfaz de Freebox (http://maFreebox.Freebox.fr)
 - Abrir la configuración de la Freebox
 
-<p><img src="../images/freebox_para.png" alt="Configuración de la Freebox" width="100" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/freebox_para.png" alt="Configuración de la Freebox" width="100" /></p>
 
 - Acceder a la gestión de accesos de la Freebox _(esta configuración se encuentra en el modo avanzado)_
 
-<p><img src="../images/freebox_gestion_acces_1.png" alt="Configuración de gestión de accesos de la Freebox" width="600" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/freebox_gestion_acces_1.png" alt="Configuración de gestión de accesos de la Freebox" width="600" /></p>
 
 - Haz clic en la pestaña **Aplicaciones**
 - En la lista, selecciona la aplicación indicada durante la instalación del complemento _(por defecto: Complemento Freebox OS)_
 
-<p><img src="../images/freebox_gestion_acces_2.png" alt="Configuración de la gestión de accesos del Freebox" width="500" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/freebox_gestion_acces_2.png" alt="Configuración de la gestión de accesos del Freebox" width="500" /></p>
 
 - **Conceder todos los derechos de acceso**
 
-<p><img src="../images/modification_droit.png" alt="Modificación de los derechos de acceso específicos" width="500" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/modification_droit.png" alt="Modificación de los derechos de acceso específicos" width="500" /></p>
 
 # Equipos estándar
 
 Haz clic en el botón **_Escanear equipos estándar_**; el complemento creará los distintos equipos estándar de la Freebox.
 
-<p><img src="../images/recherche_systeme.png" alt="Búsqueda de equipos del sistema" width="60" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/recherche_systeme.png" alt="Búsqueda de equipos del sistema" width="60" /></p>
 
 Se van a crear los siguientes dispositivos y controles:
 
@@ -257,7 +257,7 @@ Haz clic en el botón **_Escanear control parental_**; el complemento creará lo
 
 > Estos controles se han implementado con la versión 4.2 de la Freebox.
 
-<p><img src="../images/recherche_parental.png" alt="Búsqueda de controles parentales" width="60" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/recherche_parental.png" alt="Búsqueda de controles parentales" width="60" /></p>
 
 - Se van a crear los siguientes dispositivos y controles:
   
@@ -274,7 +274,7 @@ Abre cada dispositivo y haz clic en el botón «Buscar»
 
 > El complemento buscará y creará los distintos comandos asociados
 
-<p><img src="../images/recherche_commandes.png" alt="Búsqueda de equipos específicos" width="800" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/recherche_commandes.png" alt="Búsqueda de equipos específicos" width="800" /></p>
 
 > Una tarea programada diaria permite buscar automáticamente los nuevos dispositivos
 
@@ -289,7 +289,7 @@ Este equipo permite:
 
 ### Asignar una dirección IP
 
-<p><img src="../images/modif__equip_ip_fixe.png" alt="Modificación de la IP" width="800" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/modif_equip_ip_fixe.png" alt="Modificación de la IP" width="800" /></p>
 
 Es necesario rellenar los siguientes campos
 
@@ -312,7 +312,7 @@ También se puede hacer con el comando
 
 ### Cambiar el tipo de dispositivo
 
-<p><img src="../images/modif__equip_type.png" alt="Modificación de los equipos" width="800" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/modif_equip_type.png" alt="Modificación de los equipos" width="800" /></p>
 
 Es necesario rellenar los siguientes campos
 
@@ -330,7 +330,7 @@ Es necesario rellenar los siguientes campos
 
 ### Gestionar el filtrado de direcciones MAC (Wi-Fi)
 
-<p><img src="../images/modif__equip_filtrage.png" alt="Modificación de los equipos" width="800" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/modif_equip_filtrage.png" alt="Modificación de los equipos" width="800" /></p>
 
 Esto se puede hacer mediante los controles de los dispositivos conectados o con wifi.
 Es necesario rellenar los siguientes campos
@@ -347,7 +347,7 @@ Es necesario rellenar los siguientes campos
 
 ### Función Wake on LAN
 
-<p><img src="../images/modif__equip_wol.png" alt="Modificación de los equipos" width="800" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/modif_equip_wol.png" alt="Modificación de los equipos" width="800" /></p>
 
 - Seleccionar el dispositivo conectado
 - Seleccionar y modificar el dispositivo con el siguiente valor
@@ -365,13 +365,13 @@ Esta gestión se realiza a través de la interfaz desde el widget de dispositivo
 
 Haz clic en el botón **_Scan Tiles_**; se crearán los dispositivos y los controles de los distintos dispositivos conectados.
 
-<p><img src="../images/recherche_tiles.png" alt="Búsqueda de equipos específicos de Freebox Delta" width="60" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/recherche_tiles.png" alt="Búsqueda de equipos específicos de Freebox Delta" width="60" /></p>
 
 ### Estado de la alarma
 
 > El complemento muestra el estado de la alarma mediante el comando «Estado de la alarma».
 
-![Estado de la alarma](../images/alarme_statut.png)
+![Estado de la alarma]({{site.baseurl}}/plugin-freebox_os/{{site.img}}/alarme_statut.png)
 Los valores posibles son:
 
 > **inactivo** = Alarma desactivada
@@ -389,7 +389,7 @@ Los valores posibles son:
 > - **Activo** = Información binaria (1 = Alarma activada)
 > - **Estado** = Información binaria (1 = Sirena activa)
 
-<p><img src="../images/alarme_dashboard.png" alt="Estado de la alarma" width="250" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/alarme_dashboard.png" alt="Estado de la alarma" width="250" /></p>
 
 ### Estado del mando a distancia
 
@@ -421,7 +421,7 @@ Los valores posibles son:
 - Desde la versión 20210507 del complemento, para la **sección de domótica**
   > Por defecto, hay una tarea Cron de actualización global activada
   >
-  > <p><img src="../images/cron_tiles.png" alt="Tiempo de actualización" width="800" /></p>
+  > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/cron_tiles.png" alt="Tiempo de actualización" width="800" /></p>
   >
   > Si esta opción está desactivada, el **Cron se configurará en 1 minuto**
 
@@ -435,17 +435,17 @@ Los valores posibles son:
   > Reiniciar el demonio
   > Crear **_Debug Tiles_**
 
-<p><img src="../images/debug.png" alt="Mosaicos de depuración" width="60" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/debug.png" alt="Mosaicos de depuración" width="60" /></p>
 
 Abre un tema (si aún no hay ninguno que trate esta consulta) en la comunidad y facilita la siguiente información:
 
 - Hacer una captura de pantalla del equipo
 
-<p><img src="../images/tiles1.png" alt="Equipamiento tiles 1" width="800" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/tiles1.png" alt="Equipamiento tiles 1" width="800" /></p>
 
 - Hacer una captura de pantalla de los controles del equipo
 
-<p><img src="../images/tiles2.png" alt="Equipamiento tiles 2" width="800" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/tiles2.png" alt="Equipamiento tiles 2" width="800" /></p>
 
 - Proporciona los registros en formato de texto y no una captura de pantalla
   > [Ver el apartado **11**. Formatear correctamente](https://community.jeedom.com/t/comment-nous-aider-a-vous-aider-ou-comment-poser-une-bonne-question/34932)

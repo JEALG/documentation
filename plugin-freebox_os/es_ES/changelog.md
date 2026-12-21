@@ -962,7 +962,7 @@
 
   > **Atención: es necesario modificar la configuración de cada dispositivo**
 
-<p><img src="../images/changelog_disque.png" alt="Disco" width="450" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/changelog_disque.png" alt="Disco" width="450" /></p>
 
 - **Optimización**
 

@@ -8,7 +8,7 @@
 
   > Check the Freebox OS settings to make sure the **Allow new pairing requests** option is checked _(Freebox Settings -> Access Management -> Settings tab)_
   >
-  > <p><img src="../images/freebox_association.png" alt="Association" width="500" /></p>
+  > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/freebox_association.png" alt="Association" width="500" /></p>
 
 - **I can't see the battery level on the Freebox motion sensor and/or the remote control**
 
@@ -29,9 +29,9 @@
   > - You can launch it directly from the Pairing screen
   > - It is currently mandatory to reset the API key with every update
   >
-  > <p><img src="../images/reset_api1.png" alt="Reset Freebox API" width="500" /></p>
+  > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/reset_api1.png" alt="Reset Freebox API" width="500" /></p>
   >
-  > <p><img src="../images/reset_api2.png" alt="Freebox API Reset" width="500" /></p>
+  > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/reset_api2.png" alt="Freebox API Reset" width="500" /></p>
 
 - **I'm getting the message "unknown host, use IP address or maFreebox.Freebox.fr" and the Demon is not working**
 
@@ -56,9 +56,9 @@
   >
   > Then repeat the authentication process, making sure to reset the configuration
   >
-  > <p><img src="../images/jeedom_name_1.png" alt="Missing device_name" width="800" /></p>
+  > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/nom_jeedom_1.png" alt="Missing device_name" width="800" /></p>
   >
-  > <p><img src="../images/jeedom_name_2.png" alt="Jeedom Name" width="800" /></p>
+  > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/nom_jeedom_2.png" alt="Jeedom Name" width="800" /></p>
 
 - **CronDaily error with device names that include icons**
 
@@ -99,7 +99,7 @@
 - **The player's status is not being reported**
 
   > You must verify that the type for the "Status" command is the **Other** subtype.
-  > <p><img src="../images/player.png" alt="Player" width="800" /></p>
+  > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/player.png" alt="Player" width="800" /></p>
   
 - **The Player's status is unavailable**
 
@@ -116,5 +116,5 @@
 - **The changelog states: Note: You must have Freebox Server version x.x.x for the plugin to work.**
 
  > The plugin requires a minimum firmware version to function.
- > <p><img src="../images/firmware.png" alt="Freebox Firmware" width="800" /></p>
+ > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/firmware.png" alt="Freebox Firmware" width="800" /></p>
  > The minimum firmware version is listed in the changelog at the beginning and at the start of this documentation

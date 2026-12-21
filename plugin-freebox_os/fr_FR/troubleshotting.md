@@ -8,7 +8,7 @@
 
   > Vérifier dans les réglages de l'OS de la Freebox que le paramètre **Permettre les nouvelles demandes d'associations** est coché _(Paramètres de la Freebox -> Gestion des accès -> Onglet paramètres)_
   >
-  > <p><img src="../images/freebox_association.png" alt="Association" width="500" /></p>
+  > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/freebox_association.png" alt="Association" width="500" /></p>
 
 - **Je n'ai pas le niveau de batterie sur le capteur de présence de la Freebox et/ou sur la télécommande**
 
@@ -29,9 +29,9 @@
   > - Il est possible de le lancer directement depuis l'écran d'Appairage
   > - Il est actuellement obligatoire de faire le reset de la clef API à chaque mise à jour
   >
-  > <p><img src="../images/reset_api1.png" alt="Reset API Freebox" width="500" /></p>
+  > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/reset_api1.png" alt="Reset API Freebox" width="500" /></p>
   >
-  > <p><img src="../images/reset_api2.png" alt="Reset API Freebox" width="500" /></p>
+  > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/reset_api2.png" alt="Reset API Freebox" width="500" /></p>
 
 - **J'ai le message "unknown host, use IP address or maFreebox.Freebox.fr" et le Demon NOK**
 
@@ -56,9 +56,9 @@
   >
   > Recommencer ensuite l'authentification en n'oubliant pas de faire un reset de la configuration
   >
-  > <p><img src="../images/nom_jeedom_1.png" alt="Missing device_name" width="800" /></p>
+  > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/nom_jeedom_1.png" alt="Missing device_name" width="800" /></p>
   >
-  > <p><img src="../images/nom_jeedom_2.png" alt="Nom Jeedom" width="800" /></p>
+  > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/nom_jeedom_2.png" alt="Nom Jeedom" width="800" /></p>
 
 - **Erreur CronDaily avec des noms d'appareils avec des icônes**
 
@@ -99,7 +99,7 @@
 - **L'état du Player ne remonte pas**
 
   > Il faut vérifier que le type pour la commande "Etat" est le sous type **Autre**
-  > <p><img src="../images/player.png" alt="Player" width="800" /></p>
+  > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/player.png" alt="Player" width="800" /></p>
   
 - **Le statut du Player n'est pas disponible**
 
@@ -116,5 +116,5 @@
 - **Le changelog indique : Attention : Il est nécessaire d’avoir la Freebox serveur en version x.x.x pour que le plugin fonctionne.**
 
  > Le plugin pour fonctionner nécessite d'avoir un firmware minimum.
- > <p><img src="../images/firmware.png" alt="Firmware Freebox" width="800" /></p> 
+ > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/firmware.png" alt="Firmware Freebox" width="800" /></p> 
  > Le firmware minimum est indiqué sur le changelog au début et au début de cette documentation

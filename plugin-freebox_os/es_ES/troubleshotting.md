@@ -8,7 +8,7 @@
 
   > Comprueba en la configuración del sistema operativo de la Freebox que la opción **Permitir nuevas solicitudes de asociación** esté marcada _(Configuración de la Freebox -> Gestión de accesos -> Pestaña «Parámetros»)_
   >
-  > <p><img src="../images/freebox_association.png" alt="Asociación" width="500" /></p>
+  > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/freebox_association.png" alt="Asociación" width="500" /></p>
 
 - **No veo el nivel de batería en el sensor de presencia de la Freebox ni en el mando a distancia**
 
@@ -29,9 +29,9 @@
   > - Se puede iniciar directamente desde la pantalla de emparejamiento
   > - Actualmente es obligatorio restablecer la clave API cada vez que se realiza una actualización
   >
-  > <p><img src="../images/reset_api1.png" alt="Restablecer API Freebox" width="500" /></p>
+  > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/reset_api1.png" alt="Restablecer API Freebox" width="500" /></p>
   >
-  > <p><img src="../images/reset_api2.png" alt="Restablecer API de Freebox" width="500" /></p>
+  > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/reset_api2.png" alt="Restablecer API de Freebox" width="500" /></p>
 
 - **Me aparece el mensaje «host desconocido, utiliza la dirección IP o maFreebox.Freebox.fr» y el demonio no funciona**
 
@@ -56,9 +56,9 @@
   >
   > A continuación, vuelve a iniciar el proceso de autenticación sin olvidar restablecer la configuración.
   >
-  > <p><img src="../images/nom_jeedom_1.png" alt="Falta el nombre del dispositivo" width="800" /></p>
+  > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/nom_jeedom_1.png" alt="Falta el nombre del dispositivo" width="800" /></p>
   >
-  > <p><img src="../images/nom_jeedom_2.png" alt="Nombre de Jeedom" width="800" /></p>
+  > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/nom_jeedom_2.png" alt="Nombre de Jeedom" width="800" /></p>
 
 - **Error de CronDaily con nombres de dispositivos que incluyen iconos**
 
@@ -99,7 +99,7 @@
 - **El estado del reproductor no se actualiza**
 
   > Hay que comprobar que el tipo del comando «Estado» sea el subtipo **Otro**
-  > <p><img src="../images/player.png" alt="Reproductor" width="800" /></p>
+  > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/player.png" alt="Reproductor" width="800" /></p>
   
 - **El estado del reproductor no está disponible**
 
@@ -116,5 +116,5 @@
 - **El registro de cambios indica: Atención: es necesario tener la Freebox servidor en la versión x.x.x para que el complemento funcione.**
 
  > Para que el complemento funcione, es necesario disponer de una versión mínima de firmware.
- > <p><img src="../images/firmware.png" alt="Firmware Freebox" width="800" /></p>
+ > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/firmware.png" alt="Firmware Freebox" width="800" /></p>
  > La versión mínima del firmware se indica en el registro de cambios, al principio y al inicio de esta documentación.

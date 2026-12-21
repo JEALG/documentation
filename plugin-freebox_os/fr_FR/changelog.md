@@ -962,7 +962,7 @@
 
   > **Attention Il est nécessaire de modifier la configuration de chaque équipement**
 
-  <p><img src="../images/changelog_disque.png" alt="Disque" width="450" /></p>
+  <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/changelog_disque.png" alt="Disque" width="450" /></p>
 
 - **Optimisation**
 

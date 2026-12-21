@@ -39,11 +39,11 @@ Once the plugin is installed and active, no configuration is required.
 
 Go to the plugin's main page and click
 
-<p><img src="../images/appairage.png" alt="Pairing Modal" width="60" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage.png" alt="Pairing Modal" width="60" /></p>
 
 Next, follow the on-screen prompts to confirm the pairing
 
-<p><img src="../images/freebox_os_screenshot2.png" alt="Authentication 1" width="300" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/freebox_os_screenshot2.png" alt="Authentication 1" width="300" /></p>
 
 ### Settings
 
@@ -63,7 +63,7 @@ In the window below, you can modify
 
 > It is essential that your Jeedom be named in order to continue pairing the plugin with your Freebox
 
-<p><img src="../images/freebox_os_screenshot3.png" alt="Authentication 2" width="300" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/freebox_os_screenshot3.png" alt="Authentication 2" width="300" /></p>
 
 ### Authentication
 
@@ -79,7 +79,7 @@ In the window below, you will be prompted to authenticate on the Freebox
 - Click the **Start Authentication** button
 - Monitor the login information on both this screen and the Freebox
 
-<p><img src="../images/freebox_os_screenshot4.png" alt="Authentication 3" width="300" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/freebox_os_screenshot4.png" alt="Authentication 3" width="300" /></p>
 
 ### Permissions Check
 
@@ -90,7 +90,7 @@ In the window below, the system will check the permissions assigned to the appli
   > If permissions are OK, the **Next** button will become visible
   > Mandatory rights are in bold
 
-<p><img src="../images/freebox_os_screenshot5.png" alt="Authentication 4" width="300" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/freebox_os_screenshot5.png" alt="Authentication 4" width="300" /></p>
 
 ### Link Freebox rooms with Jeedom devices
 
@@ -100,19 +100,19 @@ In the window below, the system will check the permissions assigned to the appli
 >
 > <b>Don't forget</b> to click "Save" to apply the changes
 
-<p><img src="../images/freebox_os_screenshot6.png" alt="Authentication 4" width="300" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/freebox_os_screenshot6.png" alt="Authentication 4" width="300" /></p>
 
 ### Scan
 
 In the window below, you can start scanning the various devices.
 
-<p><img src="../images/freebox_os_screenshot7.png" alt="Authentication 5" width="300" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/freebox_os_screenshot7.png" alt="Authentication 5" width="300" /></p>
 
 ### Authentication complete
 
 Authentication was successful.
 
-<p><img src="../images/freebox_os_screenshot8.png" alt="Authentication 6" width="300" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/freebox_os_screenshot8.png" alt="Authentication 6" width="300" /></p>
 
 ### Authentication issue resolved
 
@@ -140,7 +140,7 @@ Here is an example
 0018|[2024-10-11 18:53:59] INFO  ──────────▶︎ Étape : end
 ```
 
-<p><img src="../images/debug_log.png" alt="Enable debug log" width="300" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/debug_log.png" alt="Enable debug log" width="300" /></p>
 
 
 ## Access Rights
@@ -150,26 +150,26 @@ Certain additional access rights are required to use the plugin; they **must be 
 - Log in to the Freebox interface (http://maFreebox.Freebox.fr)
 - Open the Freebox settings
 
-<p><img src="../images/freebox_para.png" alt="Freebox settings" width="100" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/freebox_para.png" alt="Freebox settings" width="100" /></p>
 
 - Open the Freebox access management settings _(this setting is located in Advanced Mode)_
 
-<p><img src="../images/freebox_gestion_acces_1.png" alt="Freebox access management settings" width="600" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/freebox_gestion_acces_1.png" alt="Freebox access management settings" width="600" /></p>
 
 - Click the **Applications** tab
 - From the list, select the application specified during plugin installation _(default: Freebox OS plugin)_
 
-<p><img src="../images/freebox_access_management_2.png" alt="Freebox access management settings" width="500" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/freebox_gestion_acces_2.png" alt="Freebox access management settings" width="500" /></p>
 
 - **Grant all access rights**
 
-<p><img src="../images/modification_droit.png" alt="Modifying specific access rights" width="500" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/modification_droit.png" alt="Modifying specific access rights" width="500" /></p>
 
 # Standard Equipment
 
 Click the **_Scan Standard Devices_** button; the plugin will create the various standard Freebox devices.
 
-<p><img src="../images/recherche_systeme.png" alt="Search for system devices" width="60" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/recherche_systeme.png" alt="Search for system devices" width="60" /></p>
 
 The following devices and commands will be created:
 
@@ -257,7 +257,7 @@ Click the **_Parental Control Scan_** button; the plugin will create the various
 
 > These controls were introduced with version 4.2 of the Freebox.
 
-<p><img src="../images/parental_controls.png" alt="Search for parental controls" width="60" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/recherche_parental.png" alt="Search for parental controls" width="60" /></p>
 
 - The following devices and commands will be created:
   
@@ -274,7 +274,7 @@ Open each device and click the "Search" button
 
 > The plugin will search for and create the various associated commands
 
-<p><img src="../images/recherche_commandes.png" alt="Search for specific devices" width="800" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/recherche_commandes.png" alt="Search for specific devices" width="800" /></p>
 
 > A daily Cron job automatically checks for new devices
 
@@ -289,7 +289,7 @@ This equipment allows you to:
 
 ### Assign an IP address
 
-<p><img src="../images/modif__equip_ip_fixe.png" alt="Change IP" width="800" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/modif_equip_ip_fixe.png" alt="Change IP" width="800" /></p>
 
 The following fields must be filled in
 
@@ -312,7 +312,7 @@ It's also possible to do this using the command
 
 ### Change the device type
 
-<p><img src="../images/modif__equip_type.png" alt="Editing equipment" width="800" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/modif_equip_type.png" alt="Editing equipment" width="800" /></p>
 
 The following fields must be filled in
 
@@ -330,7 +330,7 @@ The following fields must be filled in
 
 ### Manage MAC Address Filtering (Wi-Fi)
 
-<p><img src="../images/modif__equip_filtrage.png" alt="Editing Equipment" width="800" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/modif_equip_filtrage.png" alt="Editing Equipment" width="800" /></p>
 
 This can be done using commands from connected devices or Wi-Fi-enabled devices.
 The following fields must be filled in
@@ -347,7 +347,7 @@ The following fields must be filled in
 
 ### Wake-on-LAN feature
 
-<p><img src="../images/modif__equip_wol.png" alt="Modifying equipment" width="800" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/modif_equip_wol.png" alt="Modifying equipment" width="800" /></p>
 
 - Select the connected device
 - Select and modify device with the next value
@@ -365,13 +365,13 @@ This is managed via the app from the connected devices widget or from a scenario
 
 Click the **_Scan Tiles_** button, and the devices and commands for the various connected devices will be created
 
-<p><img src="../images/recherche_tiles.png" alt="Search for specific Freebox Delta devices" width="60" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/recherche_tiles.png" alt="Search for specific Freebox Delta devices" width="60" /></p>
 
 ### Alarm Status
 
 > The plugin reports the alarm status via the "Alarm Status" command
 
-![Alarm status](../images/alarme_statut.png)
+![Alarm status]({{site.baseurl}}/plugin-freebox_os/{{site.img}}/alarme_statut.png)
 Possible values are:
 
 > **idle** = Alarm disabled
@@ -389,7 +389,7 @@ Possible values are:
 > - **Active** = Binary Information (1 = Alarm Activated)
 > - **Status** = Binary Info (1 = Siren active)
 
-<p><img src="../images/alarme_dashboard.png" alt="Alarm Status" width="250" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/alarme_dashboard.png" alt="Alarm Status" width="250" /></p>
 
 ### Remote Control Status
 
@@ -421,7 +421,7 @@ Possible values are:
 - Starting with plugin version 20210507, for the **home automation section**
   > A global update Cron job is enabled by default
   >
-  > <p><img src="../images/cron_tiles.png" alt="Refresh rate" width="800" /></p>
+  > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/cron_tiles.png" alt="Refresh rate" width="800" /></p>
   >
   > If this option is disabled, **Cron will be set to 1 minute**
 
@@ -435,17 +435,17 @@ Possible values are:
   > Restart the Daemon
   > Create **_Debug Tiles_**
 
-<p><img src="../images/debug.png" alt="Debug Tiles" width="60" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/debug.png" alt="Debug Tiles" width="60" /></p>
 
 Start a thread (if there isn't already one covering this request) on the community and provide the following information
 
 - Take a screenshot of the equipment
 
-<p><img src="../images/tiles1.png" alt="Tiles 1 equipment" width="800" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/tiles1.png" alt="Tiles 1 equipment" width="800" /></p>
 
 - Take a screenshot of the device commands
 
-<p><img src="../images/tiles2.png" alt="Tiles 2 Equipment" width="800" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/tiles2.png" alt="Tiles 2 Equipment" width="800" /></p>
 
 - Please provide the logs as text, not as a screenshot
   > [See paragraph **11**: Format correctly](https://community.jeedom.com/t/comment-nous-aider-a-vous-aider-ou-comment-poser-une-bonne-question/34932)

@@ -962,7 +962,7 @@
 
   > **Achtung: Die Konfiguration jedes Geräts muss geändert werden**
 
-<p><img src="../images/changelog_disque.png" alt="Festplatte" width="450" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/changelog_disque.png" alt="Festplatte" width="450" /></p>
 
 - **Optimierung**
 

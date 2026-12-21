@@ -39,11 +39,11 @@ Une fois le plugin installé et actif, aucune configuration n'est nécessaire.
 
 Il faut se rendre dans la page principale du plugin et cliquer
 
-<p><img src="../images/appairage.png" alt="Modale Appairage" width="60" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage.png" alt="Modale Appairage" width="60" /></p>
 
 Il faut ensuite suivre les différents écrans pour valider l'appairage
 
-<p><img src="../images/freebox_os_screenshot2.png" alt="Authentification 1" width="300" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/freebox_os_screenshot2.png" alt="Authentification 1" width="300" /></p>
 
 ### Réglages
 
@@ -63,7 +63,7 @@ Dans la fenêtre ci-dessous, il est possible de modifier
 
 > Il est impératif que votre Jeedom soit nommé pour continuer l'appairage du plugin avec votre Freebox
 
-<p><img src="../images/freebox_os_screenshot3.png" alt="Authentification 2" width="300" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/freebox_os_screenshot3.png" alt="Authentification 2" width="300" /></p>
 
 ### Authentification
 
@@ -79,7 +79,7 @@ Dans la fenêtre ci-dessous, il va être réalisée l'authentification sur la Fr
 - Cliquer sur le bouton **Lancement de l'Authentification**
 - Suivre à la fois les identifications sur cet écran ainsi que sur la Freebox
 
-<p><img src="../images/freebox_os_screenshot4.png" alt="Authentification 3" width="300" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/freebox_os_screenshot4.png" alt="Authentification 3" width="300" /></p>
 
 ### Vérification des droits
 
@@ -90,7 +90,7 @@ Dans la fenêtre ci-dessous, Le système va contrôler les droits qui sont attri
   > Si les droits sont OK, le bouton **suivant** deviendra visible
   > Les droits obligatoires sont en gras
 
-<p><img src="../images/freebox_os_screenshot5.png" alt="Authentification 4" width="300" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/freebox_os_screenshot5.png" alt="Authentification 4" width="300" /></p>
 
 ### Lier les pièces Freebox avec les Objets Jeedom
 
@@ -100,19 +100,19 @@ Dans la fenêtre ci-dessous, Le système va contrôler les droits qui sont attri
 >
 > <b>Ne pas oublier</b> de cliquer sur sauvegarder pour prendre en compte les changements
 
-<p><img src="../images/freebox_os_screenshot6.png" alt="Authentification 4" width="300" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/freebox_os_screenshot6.png" alt="Authentification 4" width="300" /></p>
 
 ### Scan
 
 Dans la fenêtre ci-dessous, Il est possible de lancer le scan des différents équipements.
 
-<p><img src="../images/freebox_os_screenshot7.png" alt="Authentification 5" width="300" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/freebox_os_screenshot7.png" alt="Authentification 5" width="300" /></p>
 
 ### Authentification terminée
 
 L'authentification est réussie.
 
-<p><img src="../images/freebox_os_screenshot8.png" alt="Authentification 6" width="300" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/freebox_os_screenshot8.png" alt="Authentification 6" width="300" /></p>
 
 ### Problème d'Authentification terminée
 
@@ -140,7 +140,7 @@ Voici un exemple
 0018|[2024-10-11 18:53:59] INFO  ──────────▶︎ Étape : end
 ```
 
-<p><img src="../images/debug_log.png" alt="Activation log en debug" width="300" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/debug_log.png" alt="Activation log en debug" width="300" /></p>
 
 
 ## Droits d'accès
@@ -150,26 +150,26 @@ Certains droits d'accès supplémentaires sont nécessaires pour l'utilisation d
 - Se connecter à l'interface de la Freebox (http://maFreebox.Freebox.fr)
 - Ouvrir les paramètres de la Freebox
 
-<p><img src="../images/freebox_para.png" alt="Paramètres de la Freebox" width="100" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/freebox_para.png" alt="Paramètres de la Freebox" width="100" /></p>
 
 - Ouvrir la gestion des accès de la Freebox _(ce réglage se trouve dans le mode avancé)_
 
-<p><img src="../images/freebox_gestion_acces_1.png" alt="Paramètres de gestion des accès de la Freebox" width="600" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/freebox_gestion_acces_1.png" alt="Paramètres de gestion des accès de la Freebox" width="600" /></p>
 
 - Cliquer sur l'onglet **Applications**
 - Dans la liste, choisir l'Application déclarée lors de l'installation du Plugin _(par défaut : Plugin Freebox OS)_
 
-<p><img src="../images/freebox_gestion_acces_2.png" alt="Paramètres de gestion des accès de la Freebox" width="500" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/freebox_gestion_acces_2.png" alt="Paramètres de gestion des accès de la Freebox" width="500" /></p>
 
 - **Autoriser tous les droits d'accès**
 
-<p><img src="../images/modification_droit.png" alt="Modification des droits d'accès spécifiques" width="500" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/modification_droit.png" alt="Modification des droits d'accès spécifiques" width="500" /></p>
 
 # Les équipements standards
 
 Cliquer sur le bouton **_Scan équipements standards_**, le plugin va créer les différents équipements standards de la Freebox.
 
-<p><img src="../images/recherche_systeme.png" alt="Recherche des équipements systèmes" width="60" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/recherche_systeme.png" alt="Recherche des équipements systèmes" width="60" /></p>
 
 Les équipements et les commandes suivants vont être créés :
 
@@ -257,7 +257,7 @@ Cliquer sur le bouton **_Scan Contrôle parental_**, le plugin va créer les dif
 
 > Ces contrôles ont été implantés avec la version 4.2 de la Freebox.
 
-<p><img src="../images/recherche_parental.png" alt="Recherche des contrôles parentaux" width="60" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/recherche_parental.png" alt="Recherche des contrôles parentaux" width="60" /></p>
 
 - Les équipements et les commandes suivants vont être créés :
   
@@ -274,90 +274,82 @@ Ouvrir chaque équipement et cliquer sur le bouton "Rechercher"
 
 > Le plugin recherchera et créera les différentes commandes associées
 
-<p><img src="../images/recherche_commandes.png" alt="Recherche des équipements spécifiques" width="800" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/recherche_commandes.png" alt="Recherche des équipements spécifiques" width="800" /></p>
 
 > Un Cron Journalier permet automatiquement de chercher les nouveaux équipements
 
 ## Gestion réseau
 
-Cet équipement permet de :
+Cet équipement permet, pour chaque appareil du réseau, de :
 
-> - Attribuer une adresse IP fixe
-> - Gérer le filtrage des adresses MAC
-> - Fonction Wake on LAN
-> - Modifier le type de périphérique
+> - Attribuer, modifier ou supprimer une adresse IP fixe
+> - Ajouter, retirer ou changer de liste du filtrage MAC (Wifi)
+> - Ajouter, retirer ou changer de profil du contrôle parental
+> - Modifier le nom et le type de périphérique
+> - Réveiller l'appareil (Wake on LAN)
+> - Activer ou désactiver les options DHCP
 
-### Attribuer une adresse IP
+> Après une mise à jour du plugin, relancer la recherche sur l'équipement "Gestion réseau" pour créer les nouvelles commandes et mettre à jour la liste des actions.
 
-<p><img src="../images/modif__equip_ip_fixe.png" alt="Modification IP" width="800" /></p>
+### Le widget
 
-Il faut avoir les valeurs les champs suivants renseignés
+Un widget dédié est disponible sur le Dashboard et sur le mobile. Il est activé par défaut et peut être désactivé avec l'option **"Widget dédié"** de la page de l'équipement.
 
-- Sélectionner l'appareil connecté
-- Sélection modification Appareil avec une valeur suivante
+- **Appareil** : rechercher l'appareil par son nom, son adresse MAC ou son adresse IP, puis le choisir dans la liste
+  > Les informations de l'appareil sont lues en direct : connexion, adresse MAC, IP, IP fixe, profil du contrôle parental et liste du filtrage MAC
+- **Action** : choisir l'action, les champs utiles s'affichent, préremplis avec les valeurs actuelles de l'appareil
+- **Appliquer** : envoie la modification à la Freebox
+  > Une confirmation est demandée avant de changer de profil parental, de liste du filtrage MAC ou de remplacer une IP fixe
+- **Options DHCP** : un interrupteur par option
 
-  > - **Ajouter IP fixe**
-  > - **Supprimer IP fixe**
-  > - **Modifier IP l'équipement**
+Le type de périphérique peut être modifié en même temps que n'importe quelle action.
 
-  il est possible aussi de le faire avec la commmande 
-   > - **Modifier le type de périphérique / IP**
+### Les actions
 
-- Choix IP : Indiquer l'adresse IP de l'appareil
-- Sélection Nom Appareil : Indiquer le nom de l'appareil
+Toutes les actions se font de la même façon (scénario ou commandes de l'équipement) :
 
-  > Si le nom est vide, le plugin récupérera le nom de l'appareil renseigné dans la Freebox
+1. **Sélection appareil connecté** : choisir l'appareil
+2. **Sélection modification Appareil** : choisir l'action
+3. Renseigner les commandes utiles à l'action (voir ci-dessous)
+4. **Modifier Appareil** : envoie la modification à la Freebox
 
-- Commentaires : permet de saisir un commentaire (Option)
+> Les choix sont effacés après **Modifier Appareil** : chaque exécution doit renvoyer tous les choix utiles.
 
-### Changer le type de périphérique
+| Action | Commandes à renseigner |
+| --- | --- |
+| **IP fixe : Ajouter / Supprimer / Modifier** | **Choix IP** : adresse IP de l'appareil, ou `none` pour supprimer l'IP fixe<br>**Commentaire** (facultatif) |
+| **Filtrage MAC : Ajouter / Supprimer / Changer de liste** | **Sélection du filtrage MAC** : Liste blanche, Liste noire ou Aucune liste<br>**Commentaire** (facultatif) |
+| **Profil Parental : Ajouter / Supprimer / Changer de profil** | **Sélection du contrôle parental** : le profil, ou Aucun profil |
+| **Modifier le nom / type de l'appareil** | **Nom Appareil** : vide pour garder le nom actuel<br>**Sélection Type de périphérique** |
+| **Wake on LAN** | **Commentaire** : mot de passe (facultatif) |
 
-<p><img src="../images/modif__equip_type.png" alt="Modification des équipements" width="800" /></p>
+- **Sélection Type de périphérique** peut être ajoutée à toutes les actions : le type est modifié en même temps.
+- Avec l'action **IP fixe**, laisser **Choix IP** vide et choisir un type modifie seulement le type.
+- Un appareil n'appartient qu'à **une seule liste** du filtrage MAC et qu'à **un seul profil** du contrôle parental : l'ajouter à une autre liste ou à un autre profil le retire automatiquement du précédent.
 
-Il faut avoir les valeurs les champs suivants renseignés
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/modif_equip_ip_fixe.png" alt="Modification IP" width="800" /></p>
 
-- Sélectionner l'appareil connecté
-- Sélection modification Appareil avec une valeur suivante
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/modif_equip_type.png" alt="Modification des équipements" width="800" /></p>
 
-  > - **Modifier le type de périphérique / IP**
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/modif_equip_filtrage.png" alt="Modification des équipements" width="800" /></p>
 
-- Sélection Type de périphérique : Sélectionner le type de périphérique
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/modif_equip_wol.png" alt="Modification des équipements" width="800" /></p>
 
-  > Si le nom est vide, le plugin récupérera le nom de l'appareil renseigné dans la Freebox
-  
-- Commentaires : permet de saisir un commentaire
-- Modifier l'appareil : Permet d'envoyer la modification sur la Freebox
+### Les options DHCP
 
-### Gérer le filtrage des adresses MAC (WIFI)
+Chaque option DHCP a une commande info (**Etat …**) et une commande action **… Basculer**, qui inverse l'état actuel :
 
-<p><img src="../images/modif__equip_filtrage.png" alt="Modification des équipements" width="800" /></p>
+> - DHCP Assignation IP fixe par machine
+> - DHCP Forcer la réponse en brodcast
+> - DHCP Ignorer les requêtes hors de la plage
 
-Il est possible de faire cela avec les commandes depuis les équipements appareils connectés ou wifi
-Il faut avoir les valeurs les champs suivants renseignés
+L'équipement affiche aussi la plage d'adresses du DHCP (**Début plage adresse IP**, **Fin plage adresse IP**), la passerelle (**Gateway IP**) et le nombre d'IP fixes (**Baux statiques**).
 
-- Sélectionner l'appareil connecté
-- Sélection modification Appareil avec une valeur suivante
+La commande **Rafraîchir** met à jour l'équipement : listes, IP fixes, profils et options DHCP.
 
-  > - **Ajouter/Modifier Liste noire**
-  > - **Ajouter/Modifier Liste blanche**
-  > - **Supprimer Liste noire/Blanche** 
+### La fenêtre "Outils réseau"
 
-- Commentaires : permet de saisir un commentaire ou un mot de passe
-- Modifier l'appareil : Permet d'envoyer la modification sur la Freebox
-
-### Fonction Wake on LAN
-
-<p><img src="../images/modif__equip_wol.png" alt="Modification des équipements" width="800" /></p>
-
-- Sélectionner l'appareil connecté
-- Sélection modification Appareil avec une valeur suivante
-
-  > - **Wake on LAN**
-
-- Commentaires : permet de saisir un mot de passe
-- Modifier l'appareil : Permet d'envoyer la modification sur la Freebox
-
-Cette gestion se fait par la modale depuis le widget des appareils connectés ou depuis un scénario.
+Depuis le widget d'un appareil connecté, la fenêtre "Outils réseau" permet aussi de modifier le type, l'IP fixe, les listes blanche et noire, le profil du contrôle parental et de réveiller l'appareil. Ces modifications passent par l'équipement "Gestion réseau" : mêmes règles et mêmes confirmations que le widget.
 
 ## Freebox Delta
 
@@ -365,13 +357,13 @@ Cette gestion se fait par la modale depuis le widget des appareils connectés ou
 
 Cliquer sur le bouton **_Scan Tiles_**,les équipements et les commandes des différents équipements connectés vont être créés
 
-<p><img src="../images/recherche_tiles.png" alt="Recherche des équipements spécifiques Freebox delta" width="60" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/recherche_tiles.png" alt="Recherche des équipements spécifiques Freebox delta" width="60" /></p>
 
 ### Statut Alarme
 
 > Le plugin remonte l'état de l'alarme par la commande "État de l’alarme"
 
-![État de l'alarme](../images/alarme_statut.png)
+![État de l'alarme]({{site.baseurl}}/plugin-freebox_os/{{site.img}}/alarme_statut.png)
 Les valeurs possibles sont :
 
 > **idle** = Alarme désactivée
@@ -389,7 +381,7 @@ Les valeurs possibles sont :
 > - **Actif** = Info Binaire (1 = Alarme Activée)
 > - **Statut** = Info Binaire (1 = Sirène active)
 
-<p><img src="../images/alarme_dashboard.png" alt="Statut de l'alarme" width="250" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/alarme_dashboard.png" alt="Statut de l'alarme" width="250" /></p>
 
 ### Statut de la télécommande
 
@@ -421,7 +413,7 @@ Les valeurs possibles sont :
 - Depuis la version du plugin 20210507, pour la **partie domotique**
   > Un Cron d'actualisation global est activé par défaut
   >
-  > <p><img src="../images/cron_tiles.png" alt="Temps de rafraichissement" width="800" /></p>
+  > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/cron_tiles.png" alt="Temps de rafraichissement" width="800" /></p>
   >
   > si cette option est désactivé, le **Cron sera réglé à 1 minute**
 
@@ -435,17 +427,17 @@ Les valeurs possibles sont :
   > Redémarrer le Démon
   > Faire **_Debug Tiles_**
 
-<p><img src="../images/debug.png" alt="Debug Tiles" width="60" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/debug.png" alt="Debug Tiles" width="60" /></p>
 
 Ouvrir un sujet (si aucun sujet ne traite pas déjà cette demande) sur le community et fournir les infos suivantes
 
 - Faire une copie d'écran de l'équipement
 
-<p><img src="../images/tiles1.png" alt="Équipement tiles 1" width="800" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/tiles1.png" alt="Équipement tiles 1" width="800" /></p>
 
 - Faire une copie d'écran des commandes de l'équipement
 
-<p><img src="../images/tiles2.png" alt="Équipement tiles 2" width="800" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/tiles2.png" alt="Équipement tiles 2" width="800" /></p>
 
 - Fournir les logs sous forme de texte et non une copie d'écran
   > [Voir le paragraphe **11** Formatez correctement](https://community.jeedom.com/t/comment-nous-aider-a-vous-aider-ou-comment-poser-une-bonne-question/34932)
