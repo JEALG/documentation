@@ -74,7 +74,7 @@ Le widget est construit à partir de la classe **`fbx-widget`** (et **`fbx-mobil
 
 | Élément | Classe | Description |
 | --- | --- | --- |
-| Tuile | `fbxNet-tile` | Un appareil ; `fbxNet-on` = connecté, `fbxNet-off` = déconnecté |
+| Tuile | `fbxNet-tile` | Un appareil ; `fbxNet-on` = connecté (bordure verte), `fbxNet-off` = déconnecté (icône estompée) |
 | Carte | `fbxNet-card` | Carré arrondi contenant l'icône, le nom et l'adresse IP |
 | Icône | `fbxNet-iconBox` | Image de la Freebox, ou `fbxNet-fallback` si la box n'en a pas pour ce type |
 | Nom | `fbxNet-name` | Deux lignes au plus |
@@ -243,7 +243,7 @@ Le core de Jeedom applique ses propres styles aux widgets. Le plugin en remplace
 | Règle du core | Effet | Ce que fait le plugin |
 | --- | --- | --- |
 | `.eqLogic-widget .btn:not(.btn-circle)` | Texte des boutons en gras | Remis en normal : `.fbx-widget .btn { font-weight: normal !important; }` |
-| `#div_displayObject .btn` (thème) | Texte des boutons à la couleur des liens, sur le Dashboard | Boutons "Arrêter" et "Bloquer" : règle doublée avec `#div_displayObject` pour garder le texte blanc |
+| `#div_displayObject .btn` (thème) | Texte des boutons à la couleur des liens, sur le Dashboard | Tous les boutons du plugin (`fbx-start`, `fbx-apply`, `fbx-danger`, `fbx-block`, `fbx-warning`, `fbxNet-search`) : règles doublées avec `#div_displayObject` pour garder leur fond et la couleur de leur texte, en thème clair comme en thème sombre |
 | `.eqLogic.eqLogic-widget .btn` (thème) | Texte des boutons à la couleur des liens, dans les autres pages | Couleurs des boutons du plugin avec `!important` |
 | `.eqLogic-widget .btn` (thème) | Fond gris des boutons | Fonds des boutons du plugin (`fbx-start`, `fbx-apply`, `fbx-danger`, `fbx-block`, `fbx-warning`) avec `!important` |
 
