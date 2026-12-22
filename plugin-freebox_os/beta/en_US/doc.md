@@ -169,7 +169,7 @@ Certain additional access rights are required to use the plugin; they **must be 
 
 Click the **_Scan Standard Devices_** button; the plugin will create the various standard Freebox devices.
 
-> A dedicated widget is available for each device (the **"Dedicated Widget"** option on the device page). To change its colors or layout: [CSS Documentation]({{site.baseurl}}/plugin-freebox_os/fr_FR/css)
+> A dedicated widget is available for each device (see the **"Widget Template"** field in the device's advanced settings). To change its colors or layout: [CSS Documentation]({{site.baseurl}}/plugin-freebox_os/fr_FR/css)
 
 <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/recherche_systeme.png" alt="Search for system devices" width="60" /></p>
 
@@ -275,7 +275,7 @@ Click the **_Parental Control Scan_** button; the plugin will create the various
 
 ### The Connected Devices Widget
 
-The "Connected Devices" and "Guest Wi-Fi Connected Devices" devices have a dedicated widget on the Dashboard and on the mobile app. It is enabled by default and can be disabled using the **"Dedicated Widget"** option on the device's page.
+The "Connected Devices" and "Guest Wi-Fi Connected Devices" devices have a dedicated widget on the Dashboard and on the mobile app. It is enabled by default and can be disabled using the **"Widget Template"** checkbox in the device's advanced settings.
 
 > - Devices are grouped by category (Computers and Mobile Devices, Network, Multimedia, Home, Others), along with the number of connected devices
 > - Only devices whose commands are displayed appear. With the **"Show only connected devices"** option, disconnected devices are hidden but are still counted in their category's total.
@@ -296,7 +296,7 @@ This equipment allows you to do the following for each device on the network:
 
 ### The widget
 
-A dedicated widget is available on the Dashboard and on mobile devices. It is enabled by default and can be disabled using the **"Dedicated Widget"** option on the device page.
+A dedicated widget is available on the Dashboard and on mobile devices. It is enabled by default and can be disabled using the **"Widget Template"** checkbox in the device's advanced settings.
 
 > To change the colors or layout of the widget, device tiles, and windows: [CSS Documentation]({{site.baseurl}}/plugin-freebox_os/fr_FR/css)
 

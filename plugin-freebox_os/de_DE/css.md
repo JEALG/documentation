@@ -8,7 +8,7 @@ Alle Stile des Plugins sind in einer einzigen Datei zusammengefasst: **`plugins/
 
 Diese Datei wird verwendet von:
 
-- das **spezielle Widget** für Geräte (Dashboard und Mobilgeräte), wenn die Option **Spezielles Widget** für das Gerät aktiviert ist;
+- das **spezielle Widget** für Geräte (Dashboard und Mobilgeräte), wenn das Kontrollkästchen **Widget-Vorlage** in den erweiterten Einstellungen des Geräts aktiviert ist;
 - die **Kachel eines Netzwerkgeräts** (Geräte unter „Netzwerkverwaltung“ / „Gast-WLAN“);
 - die Fenster **Netzwerk-Tool**, **Zeitplan** (WLAN, Downloads) und **Geplante Pausen** (Kindersicherung).
 
@@ -74,7 +74,7 @@ Das Widget basiert auf der Klasse **`fbx-widget`** (und zusätzlich auf **`fbx-m
 
 | Element | Klasse | Beschreibung |
 | --- | --- | --- |
-| Kachel | `fbxNet-tile` | Ein Gerät; `fbxNet-on` = verbunden, `fbxNet-off` = getrennt |
+| Kachel | `fbxNet-tile` | Ein Gerät; `fbxNet-on` = verbunden (grüner Rand), `fbxNet-off` = nicht verbunden (Symbol ausgegraut) |
 | Karte | `fbxNet-card` | Abgerundetes Quadrat mit Symbol, Name und IP-Adresse |
 | Symbol | `fbxNet-iconBox` | Bild der Freebox oder `fbxNet-fallback`, falls die Box kein Bild für diesen Typ hat |
 | Name | `fbxNet-name` | Maximal zwei Zeilen |
@@ -96,7 +96,7 @@ Jede Kachel enthält eine Klasse mit der Gerätekategorie:
 
 ### Das spezielle Widget für vernetzte Geräte
 
-Mit der Option **„Spezielles Widget“** gruppieren die Bereiche „Vernetzte Geräte“ und „Vernetzte Geräte (Gast-WLAN)“ die Kacheln nach Kategorien. Die Kacheln behalten die oben genannten Klassen bei.
+Mit dem entsprechenden Widget gruppieren die Bereiche „Vernetzte Geräte“ und „Vernetzte Geräte (Gast-WLAN)“ die Kacheln nach Kategorien. Die Kacheln behalten die oben genannten Kategorien bei.
 
 | Element | Klasse | Beschreibung |
 | --- | --- | --- |
@@ -243,7 +243,7 @@ Der Jeedom-Kern wendet eigene Stile auf die Widgets an. Das Plugin ersetzt einig
 | Core-Regel | Effekt | Was das Plugin tut |
 | --- | --- | --- |
 | `.eqLogic-widget .btn:not(.btn-circle)` | Fettgedruckter Text auf den Schaltflächen | Zurück auf normale Schrift: `.fbx-widget .btn { font-weight: normal !important; }` |
-| `#div_displayObject .btn` (Design) | Text der Schaltflächen in der Farbe der Links auf dem Dashboard | Schaltflächen „Beenden“ und „Sperren“: Regel mit `#div_displayObject` kombiniert, um den Text weiß zu halten |
+| `#div_displayObject .btn` (Design) | Text der Schaltflächen in der Farbe der Links auf dem Dashboard | Alle Schaltflächen des Plugins (`fbx-start`, `fbx-apply`, `fbx-danger`, `fbx-block`, `fbx-warning`, `fbxNet-search`): Regeln mit `#div_displayObject` kombiniert, um ihren Hintergrund und ihre Textfarbe beizubehalten, sowohl im hellen als auch im dunklen Design |
 | `.eqLogic.eqLogic-widget .btn` (Design) | Text der Schaltflächen in der Farbe der Links auf den anderen Seiten | Farben der Schaltflächen des Plugins mit `!important` |
 | `.eqLogic-widget .btn` (Design) | Grauer Hintergrund der Schaltflächen | Hintergründe der Schaltflächen des Plugins (`fbx-start`, `fbx-apply`, `fbx-danger`, `fbx-block`, `fbx-warning`) mit `!important` |
 

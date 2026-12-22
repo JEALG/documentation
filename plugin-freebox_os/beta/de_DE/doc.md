@@ -169,7 +169,7 @@ Für die Nutzung des Plugins sind bestimmte zusätzliche Zugriffsrechte erforder
 
 Klicken Sie auf die Schaltfläche **_Standardgeräte scannen_**. Das Plugin erstellt daraufhin die verschiedenen Standardgeräte der Freebox.
 
-> Für jedes Gerät steht ein eigenes Widget zur Verfügung (Option **„Eigenes Widget“** auf der Geräteseite). So ändern Sie die Farben oder das Layout: [CSS-Dokumentation]({{site.baseurl}}/plugin-freebox_os/fr_FR/css)
+> Für jedes Gerät steht ein eigenes Widget zur Verfügung (Feld **„Widget-Vorlage“** in den erweiterten Einstellungen des Geräts). So ändern Sie die Farben oder das Layout: [CSS-Dokumentation]({{site.baseurl}}/plugin-freebox_os/fr_FR/css)
 
 <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/recherche_systeme.png" alt="Suche nach Systemgeräten" width="60" /></p>
 
@@ -275,7 +275,7 @@ Klicken Sie auf die Schaltfläche **_Kindersicherung scannen_**. Das Plugin erst
 
 ### Das Widget für vernetzte Geräte
 
-Die Geräte „Vernetzte Geräte“ und „Vernetzte Geräte (Gast-WLAN)“ verfügen über ein eigenes Widget auf dem Dashboard und auf dem Smartphone. Es ist standardmäßig aktiviert und kann über die Option **„Eigenes Widget“** auf der Geräteseite deaktiviert werden.
+Die Geräte „Vernetzte Geräte“ und „Vernetzte Geräte (Gast-WLAN)“ verfügen über ein eigenes Widget auf dem Dashboard und auf dem Smartphone. Es ist standardmäßig aktiviert und kann über das Kontrollkästchen **„Widget-Vorlage“** in den erweiterten Einstellungen des Geräts deaktiviert werden.
 
 > - Die Geräte sind nach Kategorien geordnet (Computer und Mobilgeräte, Netzwerk, Multimedia, Haus, Sonstiges), mit Angabe der Anzahl der verbundenen Geräte
 > - Es werden nur die Geräte angezeigt, deren Steuerung angezeigt wird. Mit der Option **„Nur verbundene Geräte anzeigen“** werden nicht verbundene Geräte ausgeblendet, zählen aber weiterhin zur Gesamtzahl ihrer Kategorie.
@@ -296,7 +296,7 @@ Mit dieser Anlage ist es für jedes Gerät im Netzwerk möglich, Folgendes zu tu
 
 ### Das Widget
 
-Ein spezielles Widget ist auf dem Dashboard und auf dem Smartphone verfügbar. Es ist standardmäßig aktiviert und kann über die Option **„Spezielles Widget“** auf der Geräteseite deaktiviert werden.
+Ein spezielles Widget ist auf dem Dashboard und auf dem Smartphone verfügbar. Es ist standardmäßig aktiviert und kann über das Kontrollkästchen **„Widget-Vorlage“** in den erweiterten Einstellungen des Geräts deaktiviert werden.
 
 > So ändern Sie die Farben oder das Erscheinungsbild des Widgets, der Geräte-Kacheln und der Fenster: [CSS-Dokumentation]({{site.baseurl}}/plugin-freebox_os/fr_FR/css)
 
