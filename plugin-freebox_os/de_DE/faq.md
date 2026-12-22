@@ -4,4 +4,6 @@
 
 ## Häufig gestellte Fragen
 
-> Derzeit liegen keine Informationen vor: Es gibt noch keine häufig gestellten Fragen zu diesem Plugin.
+- Wie kann man die Farben oder das Layout der Widgets ändern?
+
+> So ändern Sie die Farben oder das Erscheinungsbild des Widgets, der Geräte-Kacheln und der Fenster: [CSS-Dokumentation]({{site.baseurl}}/plugin-freebox_os/fr_FR/css)

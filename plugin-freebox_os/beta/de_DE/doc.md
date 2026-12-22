@@ -268,17 +268,20 @@ Klicken Sie auf die Schaltfläche **_Kindersicherung scannen_**. Das Plugin erst
   > - Zulassen
   > - 30 Min./1 Std./2 Std. sperren
 
-## Besonderheiten von Home Adapters (nur Freebox Delta), vernetzte Geräte, Festplatte und System
-
-Diese vier Geräte sind bei ihrer Erstellung standardmäßig leer, mit Ausnahme des Systems, das die für alle Freebox-Geräte gemeinsamen Informationen enthält.
-
-Öffnen Sie jedes Gerät und klicken Sie auf die Schaltfläche „Suchen“
-
-> Das Plugin sucht nach den verschiedenen zugehörigen Befehlen und erstellt diese.
 
 <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/recherche_commandes.png" alt="Suche nach bestimmten Geräten" width="800" /></p>
 
 > Ein täglicher Cron-Job sorgt dafür, dass automatisch nach neuen Geräten gesucht wird
+
+### Das Widget für vernetzte Geräte
+
+Die Geräte „Vernetzte Geräte“ und „Vernetzte Geräte (Gast-WLAN)“ verfügen über ein eigenes Widget auf dem Dashboard und auf dem Smartphone. Es ist standardmäßig aktiviert und kann über die Option **„Eigenes Widget“** auf der Geräteseite deaktiviert werden.
+
+> - Die Geräte sind nach Kategorien geordnet (Computer und Mobilgeräte, Netzwerk, Multimedia, Haus, Sonstiges), mit Angabe der Anzahl der verbundenen Geräte
+> - Es werden nur die Geräte angezeigt, deren Steuerung angezeigt wird. Mit der Option **„Nur verbundene Geräte anzeigen“** werden nicht verbundene Geräte ausgeblendet, zählen aber weiterhin zur Gesamtzahl ihrer Kategorie.
+> - Auf dem Dashboard öffnet sich durch einen Klick auf ein Gerät das Fenster „Netzwerk-Tools“
+
+> So ändern Sie die Farben oder das Erscheinungsbild des Widgets: [CSS-Dokumentation]({{site.baseurl}}/plugin-freebox_os/fr_FR/css)
 
 ## Netzwerkverwaltung
 
@@ -290,8 +293,6 @@ Mit dieser Anlage ist es für jedes Gerät im Netzwerk möglich, Folgendes zu tu
 > - Gerätenamen und -typ ändern
 > - Gerät aktivieren (Wake on LAN)
 > - DHCP-Optionen aktivieren oder deaktivieren
-
-> Starten Sie nach einem Update des Plugins die Suche unter „Netzwerkverwaltung“ erneut, um die neuen Befehle zu erstellen und die Liste der Aktionen zu aktualisieren.
 
 ### Das Widget
 
@@ -355,13 +356,22 @@ Der Befehl **Aktualisieren** aktualisiert die Geräte: Listen, feste IP-Adressen
 
 Über das Widget eines verbundenen Geräts können Sie im Fenster „Netzwerk-Tools“ außerdem den Typ, die feste IP-Adresse, die Whitelist und Blacklist sowie das Kindersicherungsprofil ändern und das Gerät aus dem Ruhezustand aktivieren. Diese Änderungen erfolgen über die Funktion „Netzwerkverwaltung“: Es gelten dieselben Regeln und Bestätigungen wie beim Widget.
 
-## Freebox Delta
+## Freebox Delta „Hausautomation“
 
 > Die Freebox Delta bietet ein Sicherheitspaket sowie die Anbindung an bestimmte Geräte.
 
 Klicken Sie auf die Schaltfläche **_Scan Tiles_**. Daraufhin werden die Geräte und die Steuerelemente der verschiedenen angeschlossenen Geräte angelegt.
 
 <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/recherche_tiles.png" alt="Suche nach spezifischen Freebox-Delta-Geräten" width="60" /></p>
+
+### Besonderheiten von Home Adapters (nur Freebox Delta), vernetzte Geräte, Festplatte und System
+
+Diese vier Geräte sind bei ihrer Erstellung standardmäßig leer, mit Ausnahme des Systems, das die für alle Freebox-Geräte gemeinsamen Informationen enthält.
+
+Öffnen Sie jedes Gerät und klicken Sie auf die Schaltfläche „Suchen“
+
+> Das Plugin sucht nach den verschiedenen zugehörigen Befehlen und erstellt diese.
+
 
 ### Alarmstatus
 

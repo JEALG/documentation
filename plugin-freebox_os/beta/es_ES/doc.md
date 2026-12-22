@@ -268,17 +268,20 @@ Haz clic en el botón **_Escanear control parental_**; el complemento creará lo
   > - Autorizar
   > - Bloquear 30 min/1 h/2 h
 
-## Características específicas de los adaptadores domésticos (solo Freebox Delta), dispositivos conectados, disco duro y sistema
-
-Estos cuatro dispositivos están vacíos por defecto al crearlos, salvo el sistema, que incluye la información común a todas las Freebox.
-
-Abre cada dispositivo y haz clic en el botón «Buscar»
-
-> El complemento buscará y creará los distintos comandos asociados
 
 <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/recherche_commandes.png" alt="Búsqueda de dispositivos específicos" width="800" /></p>
 
 > Una tarea programada diaria permite buscar automáticamente los nuevos dispositivos
+
+### El widget de dispositivos conectados
+
+Los dispositivos «Dispositivos conectados» y «Dispositivos conectados a la red Wi-Fi de invitados» cuentan con un widget específico en el panel de control y en el móvil. Está activado por defecto y se puede desactivar mediante la opción **«Widget específico»** de la página del dispositivo.
+
+> - Los dispositivos se agrupan por categorías (Ordenadores y dispositivos móviles, Red, Multimedia, Hogar, Otros), junto con el número de dispositivos conectados
+> - Solo aparecen los dispositivos cuyo control se muestra. Con la opción **«Mostrar solo los conectados»**, los dispositivos desconectados se ocultan, pero se siguen contabilizando en el total de su categoría.
+> - En el panel de control, al hacer clic en un dispositivo se abre la ventana «Herramientas de red».
+
+> Para cambiar los colores o el diseño del widget: [Documentación CSS]({{site.baseurl}}/plugin-freebox_os/fr_FR/css)
 
 ## Gestión de redes
 
@@ -290,8 +293,6 @@ Este equipo permite, para cada dispositivo de la red:
 > - Modificar el nombre y el tipo de dispositivo
 > - Activar el dispositivo (Wake on LAN)
 > - Activar o desactivar las opciones de DHCP
-
-> Tras actualizar el complemento, vuelve a buscar el equipo «Gestión de red» para crear los nuevos comandos y actualizar la lista de acciones.
 
 ### El widget
 
@@ -355,13 +356,22 @@ El comando **Actualizar** actualiza el equipo: listas, direcciones IP fijas, per
 
 Desde el widget de un dispositivo conectado, la ventana «Herramientas de red» también permite modificar el tipo, la IP fija, las listas blancas y negras, el perfil de control parental y activar el dispositivo. Estos cambios se realizan a través de la sección «Gestión de red»: se aplican las mismas reglas y se requieren las mismas confirmaciones que en el widget.
 
-## Freebox Delta
+## Freebox Delta «Domótica»
 
 > La Freebox Delta ofrece un paquete de seguridad y permite conectarse a determinados dispositivos.
 
 Haz clic en el botón **_Scan Tiles_**; se crearán los dispositivos y los controles de los distintos dispositivos conectados.
 
 <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/recherche_tiles.png" alt="Búsqueda de equipos específicos de Freebox Delta" width="60" /></p>
+
+### Características específicas de los adaptadores domésticos (solo Freebox Delta), dispositivos conectados, disco duro y sistema
+
+Estos cuatro dispositivos están vacíos por defecto al crearlos, salvo el sistema, que incluye la información común a todas las Freebox.
+
+Abre cada dispositivo y haz clic en el botón «Buscar»
+
+> El complemento buscará y creará los distintos comandos asociados
+
 
 ### Estado de la alarma
 

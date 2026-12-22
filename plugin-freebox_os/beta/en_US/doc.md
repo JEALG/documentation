@@ -268,17 +268,20 @@ Click the **_Parental Control Scan_** button; the plugin will create the various
   > - Allow
   > - Block 30 min/1 hr/2 hrs
 
-## Features of Home Adapters (Freebox Delta only), Connected Devices, Hard Drive, and System
-
-These four devices are empty by default when they are created, except for the system, which includes information common to all Freeboxes.
-
-Open each device and click the "Search" button
-
-> The plugin will search for and create the various associated commands
 
 <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/recherche_commandes.png" alt="Search for specific devices" width="800" /></p>
 
 > A daily Cron job automatically checks for new devices
+
+### The Connected Devices Widget
+
+The "Connected Devices" and "Guest Wi-Fi Connected Devices" devices have a dedicated widget on the Dashboard and on the mobile app. It is enabled by default and can be disabled using the **"Dedicated Widget"** option on the device's page.
+
+> - Devices are grouped by category (Computers and Mobile Devices, Network, Multimedia, Home, Others), along with the number of connected devices
+> - Only devices whose commands are displayed appear. With the **"Show only connected devices"** option, disconnected devices are hidden but are still counted in their category's total.
+> - On the Dashboard, clicking on a device opens the "Network Tools" window
+
+> To change the colors or layout of the widget: [CSS Documentation]({{site.baseurl}}/plugin-freebox_os/fr_FR/css)
 
 ## Network management
 
@@ -290,8 +293,6 @@ This equipment allows you to do the following for each device on the network:
 > - Change the device name and type
 > - Wake up the device (Wake on LAN)
 > - Enable or Disable DHCP Options
-
-> After updating the plugin, run the search again on the "Network Management" device to create the new commands and update the list of actions.
 
 ### The widget
 
@@ -355,13 +356,22 @@ The **Refresh** command updates the device settings: lists, static IP addresses,
 
 From the widget on a connected device, the "Network Tools" window also lets you change the device type, static IP address, whitelists and blacklists, and parental control profile, as well as wake up the device. These changes are made through the "Network Management" feature: the same rules and confirmations apply as with the widget.
 
-## Freebox Delta
+## Freebox Delta "Home Automation"
 
 > The Freebox Delta offers a security package and the ability to connect to certain devices.
 
 Click the **_Scan Tiles_** button, and the devices and commands for the various connected devices will be created
 
 <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/recherche_tiles.png" alt="Search for specific Freebox Delta devices" width="60" /></p>
+
+### Features of Home Adapters (Freebox Delta only), Connected Devices, Hard Drive, and System
+
+These four devices are empty by default when they are created, except for the system, which includes information common to all Freeboxes.
+
+Open each device and click the "Search" button
+
+> The plugin will search for and create the various associated commands
+
 
 ### Alarm Status
 
