@@ -268,13 +268,6 @@ Cliquer sur le bouton **_Scan Contrôle parental_**, le plugin va créer les dif
   > - Autoriser
   > - Bloquer 30min/1h/2h
 
-## Spécificité de Home Adapters (Uniquement Freebox Delta), Appareils connectés, Disque Dur et système
-
-Ces quatre équipements sont vides par défaut lors de leur création sauf pour le système qui intègre les infos communes à toutes les Freebox.
-
-Ouvrir chaque équipement et cliquer sur le bouton "Rechercher"
-
-> Le plugin recherchera et créera les différentes commandes associées
 
 <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/recherche_commandes.png" alt="Recherche des équipements spécifiques" width="800" /></p>
 
@@ -300,8 +293,6 @@ Cet équipement permet, pour chaque appareil du réseau, de :
 > - Modifier le nom et le type de périphérique
 > - Réveiller l'appareil (Wake on LAN)
 > - Activer ou désactiver les options DHCP
-
-> Après une mise à jour du plugin, relancer la recherche sur l'équipement "Gestion réseau" pour créer les nouvelles commandes et mettre à jour la liste des actions.
 
 ### Le widget
 
@@ -372,6 +363,15 @@ Depuis le widget d'un appareil connecté, la fenêtre "Outils réseau" permet au
 Cliquer sur le bouton **_Scan Tiles_**,les équipements et les commandes des différents équipements connectés vont être créés
 
 <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/recherche_tiles.png" alt="Recherche des équipements spécifiques Freebox delta" width="60" /></p>
+
+### Spécificité de Home Adapters (Uniquement Freebox Delta), Appareils connectés, Disque Dur et système
+
+Ces quatre équipements sont vides par défaut lors de leur création sauf pour le système qui intègre les infos communes à toutes les Freebox.
+
+Ouvrir chaque équipement et cliquer sur le bouton "Rechercher"
+
+> Le plugin recherchera et créera les différentes commandes associées
+
 
 ### Statut Alarme
 
