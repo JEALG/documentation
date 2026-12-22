@@ -28,7 +28,7 @@ EN CURSO
 - **Novedades**
   - **Widgets específicos (panel de control y móvil):**
     - Nuevo widget para los equipos de gestión de red, recursos compartidos de red, sistema, velocidades de Freebox, wifi, teléfono, descargas, pantalla LCD, discos, control parental y VM
-    - Opción «Widget específico» en la página del dispositivo, activada por defecto. Desmarca esta casilla para volver al widget estándar de Jeedom.
+    - Widget específico activado por defecto. Para volver al widget estándar de Jeedom: desmarca «Plantilla de widget» en la configuración avanzada del dispositivo.
     - Acciones reservadas a los administradores; widget de solo lectura para el resto de usuarios
     - Un comando oculto no se muestra en el widget
   - **Gestión de redes:**
@@ -78,6 +78,16 @@ EN CURSO
     - La imagen del perfil obtenida de la Freebox, tanto al crearla como cada vez que se actualiza
     - Nuevo fondo de la imagen de perfil
     - El perfil de cada dispositivo se guarda en su control de red y se muestra en la ventana «Herramientas de red».
+
+  - **VM:**
+    - Nuevo comando «Apagado limpio (ACPI)»: simula una pulsación del botón de encendido; el sistema de la máquina virtual se apaga por sí mismo (los servicios, las bases de datos y los discos se cierran correctamente). Se puede utilizar, por ejemplo, en un escenario en el que se apagan las máquinas virtuales antes de reiniciar el Freebox.
+    - El comando «Stop» pasa a ser «Parada forzada»: corte inmediato, que debe utilizarse para una máquina virtual bloqueada
+    - Widget: botones «Iniciar» y «Apagar» (apagado ordenado) en la primera línea, «Reiniciar» y «Forzar apagado» en la segunda. Estas dos acciones son inmediatas, sin que se produzca un apagado ordenado del sistema de la máquina virtual: un mensaje de confirmación lo recuerda. La opción «Forzar apagado» sigue estando disponible cuando la máquina virtual se bloquea durante el apagado.
+    - Nuevo comando «Dirección IP»: se localiza gracias a la dirección MAC de la máquina virtual entre los dispositivos de los equipos de red y de la red invitada, y se muestra en el widget
+    - Nuevos controles de los recursos del dispositivo para las máquinas virtuales: memoria utilizada/total, vCPU utilizadas/totales, USB utilizado por una máquina virtual. El widget los muestra con una barra de llenado, en la sección «Recursos del dispositivo (todas las máquinas virtuales)».
+    - Nuevos comandos ocultos por defecto: «cloud-init» (activado o no), «Ruta del disco» y «Ruta del CD-ROM»
+    - Los botones del widget específico están reservados para los administradores. Nueva opción del equipo «Control de la máquina virtual»: «Permitir a los usuarios que no son administradores»
+    - Corrección: el comando «OS» nunca se actualizaba
 
 - **Correcciones**
   - **Seguridad:**

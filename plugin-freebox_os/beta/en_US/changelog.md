@@ -28,7 +28,7 @@ IN PROGRESS
 - **What's New**
   - **Dedicated widgets (Dashboard and mobile):**
     - New widget for the following devices: Network Management, Network Shares, System, Freebox Speeds, Wi-Fi, Phone, Downloads, LCD Display, Drives, Parental Controls, and VM
-    - "Dedicated Widget" option on the device page, enabled by default. Uncheck it to revert to the standard Jeedom widget
+    - Dedicated widget enabled by default. To revert to the standard Jeedom widget: uncheck "Widget Template" in the device's advanced settings
     - Actions reserved for administrators; read-only widget for others
     - A hidden command is not displayed in the widget
   - **Network management:**
@@ -78,6 +78,16 @@ IN PROGRESS
     - The profile image retrieved from the Freebox upon creation and each time it is updated
     - New profile picture background
     - Each device's profile is stored in its network command and displayed in the "Network Tools" window
+
+  - **VM:**
+    - New "Clean Shutdown (ACPI)" command: simulates pressing the power button; the VM's system shuts down on its own (services, databases, and disks are shut down properly). Use this, for example, in a scenario that shuts down VMs before restarting the Freebox
+    - The "Stop" command becomes "Force Stop": immediate shutdown; use this only for a frozen VM
+    - Widget: "Start" and "Stop" (clean shutdown) buttons on the first row, "Restart" and "Force Shutdown" on the second. These two actions take effect immediately, without a clean shutdown of the VM's system; a confirmation message reminds you of this. "Force Shutdown" remains available when the VM is frozen during shutdown
+    - New "IP Address" command: detected based on the VM's MAC address among devices in the Network and Guest Network sections, and displayed in the widget
+    - New commands for box resources for VMs: memory used / total, vCPUs used / total, USB used by a VM. The widget displays them as a progress bar in the "Box Resources (All VMs)" section.
+    - New commands hidden by default: "cloud-init" (enabled or disabled), "Disk Path," and "CD-ROM Path"
+    - The buttons on the dedicated widget are reserved for administrators. New option for the "VM Control" device: "Allow non-administrators"
+    - Correction: The "OS" command was never updated
 
 - **Corrections**
   - **Security:**

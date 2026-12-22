@@ -169,7 +169,7 @@ Para utilizar el complemento se necesitan algunos derechos de acceso adicionales
 
 Haz clic en el botón **_Escanear equipos estándar_**; el complemento creará los distintos equipos estándar de la Freebox.
 
-> Hay un widget específico disponible para cada dispositivo (opción **«Widget específico»** en la página del dispositivo). Para cambiar sus colores o su diseño: [Documentación CSS]({{site.baseurl}}/plugin-freebox_os/fr_FR/css)
+> Hay un widget específico disponible para cada dispositivo (casilla **«Plantilla de widget»** en la configuración avanzada del dispositivo). Para cambiar sus colores o su diseño: [Documentación CSS]({{site.baseurl}}/plugin-freebox_os/fr_FR/css)
 
 <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/recherche_systeme.png" alt="Búsqueda de equipos del sistema" width="60" /></p>
 
@@ -275,7 +275,7 @@ Haz clic en el botón **_Escanear control parental_**; el complemento creará lo
 
 ### El widget de dispositivos conectados
 
-Los dispositivos «Dispositivos conectados» y «Dispositivos conectados a la red Wi-Fi de invitados» cuentan con un widget específico en el panel de control y en el móvil. Está activado por defecto y se puede desactivar mediante la opción **«Widget específico»** de la página del dispositivo.
+Los dispositivos «Dispositivos conectados» y «Dispositivos conectados a la red Wi-Fi de invitados» cuentan con un widget específico en el panel de control y en el móvil. Está activado por defecto y se puede desactivar mediante la casilla **«Plantilla del widget»** en la configuración avanzada del dispositivo.
 
 > - Los dispositivos se agrupan por categorías (Ordenadores y dispositivos móviles, Red, Multimedia, Hogar, Otros), junto con el número de dispositivos conectados
 > - Solo aparecen los dispositivos cuyo control se muestra. Con la opción **«Mostrar solo los conectados»**, los dispositivos desconectados se ocultan, pero se siguen contabilizando en el total de su categoría.
@@ -296,7 +296,7 @@ Este equipo permite, para cada dispositivo de la red:
 
 ### El widget
 
-Hay un widget específico disponible en el panel de control y en el móvil. Está activado por defecto y se puede desactivar mediante la opción **«Widget específico»** de la página del dispositivo.
+Hay un widget específico disponible en el panel de control y en el móvil. Está activado por defecto y se puede desactivar mediante la casilla **«Plantilla del widget»** en la configuración avanzada del dispositivo.
 
 > Para cambiar los colores o el diseño del widget, los mosaicos de los dispositivos y las ventanas: [Documentación CSS]({{site.baseurl}}/plugin-freebox_os/fr_FR/css)
 

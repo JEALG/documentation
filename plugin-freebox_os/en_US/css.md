@@ -8,7 +8,7 @@ All of the plugin's styles are grouped into a single file: **`plugins/Freebox_OS
 
 This file is used by:
 
-- the **dedicated widget** for devices (Dashboard and mobile), when the **Dedicated Widget** option is checked for the device;
+- the **dedicated widget** for devices (Dashboard and mobile), when the **Widget Template** checkbox is selected in the device's advanced settings;
 - the **network device tile** (Network Management / Guest Wi-Fi equipment);
 - the **Network Tool**, **Schedule** (Wi-Fi, downloads), and **Scheduled Breaks** (parental controls) windows.
 
@@ -74,7 +74,7 @@ The widget is built using the **`fbx-widget`** class (and **`fbx-mobile`** as we
 
 | Element | Class | Description |
 | --- | --- | --- |
-| Tile | `fbxNet-tile` | A device; `fbxNet-on` = connected, `fbxNet-off` = disconnected |
+| Tile | `fbxNet-tile` | A device; `fbxNet-on` = connected (green border), `fbxNet-off` = disconnected (faded icon) |
 | Card | `fbxNet-card` | Rounded square containing the icon, name, and IP address |
 | Icon | `fbxNet-iconBox` | Image of the Freebox, or `fbxNet-fallback` if the box does not have one for this type |
 | Name | `fbxNet-name` | Up to two lines |
@@ -96,7 +96,7 @@ Each tile ports a class indicating the device category:
 
 ### The dedicated widget for connected devices
 
-With the **"Dedicated Widget"** option, the "Connected Devices" and "Guest Wi-Fi Connected Devices" groups organize the tiles by category. The tiles retain the categories listed above.
+With the dedicated widget, the "Connected Devices" and "Guest Wi-Fi Connected Devices" sections group tiles by category. The tiles retain the categories listed above.
 
 | Element | Class | Description |
 | --- | --- | --- |
@@ -243,7 +243,7 @@ The Jeedom core applies its own styles to widgets. The plugin overrides some of 
 | Core Rule | Effect | What the plugin does |
 | --- | --- | --- |
 | `.eqLogic-widget .btn:not(.btn-circle)` | Button text in bold | Reset to normal: `.fbx-widget .btn { font-weight: normal !important; }` |
-| `#div_displayObject .btn` (theme) | Button text in link color on the Dashboard | "Stop" and "Block" buttons: rule duplicated with `#div_displayObject` to keep the text white |
+| `#div_displayObject .btn` (theme) | Button text in link color on the Dashboard | All plugin buttons (`fbx-start`, `fbx-apply`, `fbx-danger`, `fbx-block`, `fbx-warning`, `fbxNet-search`): rules combined with `#div_displayObject` to preserve their background and text colors in both light and dark themes |
 | `.eqLogic.eqLogic-widget .btn` (theme) | Button text in the same color as links on other pages | Plugin button colors with `!important` |
 | `.eqLogic-widget .btn` (theme) | Gray button backgrounds | Plugin button backgrounds (`fbx-start`, `fbx-apply`, `fbx-danger`, `fbx-block`, `fbx-warning`) with `!important` |
 

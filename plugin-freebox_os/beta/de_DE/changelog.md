@@ -28,7 +28,7 @@ IN ARBEIT
 - **Neuheiten**
   - **Spezielle Widgets (Dashboard und Mobilgeräte):**
     - Neues Widget für die Bereiche Netzwerkverwaltung, Netzwerkfreigaben, System, Freebox-Übertragungsraten, WLAN, Telefon, Downloads, LCD-Anzeige, Festplatten, Kindersicherung und VM
-    - Option „Spezielles Widget“ auf der Geräteseite, standardmäßig aktiviert. Deaktivieren Sie diese Option, um zum Standard-Widget von Jeedom zurückzukehren.
+    - Spezielles Widget standardmäßig aktiviert. Um zum Standard-Widget von Jeedom zurückzukehren: Deaktivieren Sie „Widget-Vorlage“ in den erweiterten Einstellungen des Geräts.
     - Aktionen nur für Administratoren, Widget im schreibgeschützten Modus für alle anderen
     - Ein ausgeblendeter Befehl wird im Widget nicht angezeigt
   - **Netzwerkverwaltung:**
@@ -78,6 +78,16 @@ IN ARBEIT
     - Das Profilbild, das bei der Erstellung und bei jeder Aktualisierung von der Freebox abgerufen wird
     - Neuer Hintergrund für das Profilbild
     - Das Profil jedes Geräts wird in seiner Netzwerksteuerung gespeichert und im Fenster „Netzwerk-Tools“ angezeigt.
+
+  - **VM:**
+    - Neuer Befehl „Sauberes Herunterfahren (ACPI)“: Simuliert das Drücken des Netzschalters, woraufhin sich das System der VM selbst herunterfährt (Dienste, Datenbanken und Festplatten werden ordnungsgemäß geschlossen). Dies kann beispielsweise in einem Szenario verwendet werden, bei dem die VMs vor dem Neustart der Freebox heruntergefahren werden.
+    - Der Befehl „Stop“ wird zu „Zwangsstopp“: sofortige Abschaltung, nur für eine blockierte VM verwenden
+    - Widget: Schaltflächen „Starten“ und „Beenden“ (ordentliches Herunterfahren) in der ersten Zeile, „Neustart“ und „Erzwungenes Herunterfahren“ in der zweiten. Diese beiden Aktionen werden sofort ausgeführt, ohne dass das System der VM ordentlich heruntergefahren wird: Eine Bestätigungsmeldung weist darauf hin. „Erzwungenes Herunterfahren“ bleibt verfügbar, wenn die VM während des Herunterfahrens hängen bleibt.
+    - Neuer Befehl „IP-Adresse“: Wird anhand der MAC-Adresse der VM unter den Geräten der Netzwerk- und Gastnetzwerk-Ausrüstung gefunden und im Widget angezeigt
+    - Neue Anzeigen für die Ressourcen der Box für VMs: belegter/gesamter Arbeitsspeicher, belegte/gesamte vCPUs, von einer VM belegter USB-Anschluss. Das Widget zeigt diese Werte mit einem Füllbalken im Abschnitt „Ressourcen der Box (alle VMs)“ an.
+    - Standardmäßig ausgeblendete neue Befehle: „cloud-init“ (aktiviert oder deaktiviert), „Festplattenpfad“ und „CD-ROM-Pfad“
+    - Die Schaltflächen des entsprechenden Widgets sind den Administratoren vorbehalten. Neue Option für das Gerät „VM-Steuerung“: „Nicht-Administratoren zulassen“
+    - Korrektur: Der Befehl „OS“ wurde nie aktualisiert
 
 - **Korrekturen**
   - **Sicherheit:**

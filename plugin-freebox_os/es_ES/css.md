@@ -8,7 +8,7 @@ Todos los estilos del complemento están agrupados en un único archivo: **`plug
 
 Este archivo lo utiliza:
 
-- el **widget específico** de los dispositivos (Dashboard y móvil), cuando la opción **Widget específico** está marcada en el dispositivo;
+- el **widget específico** de los dispositivos (Dashboard y móvil), cuando la casilla **Plantilla de widget** está marcada en la configuración avanzada del dispositivo;
 - la **ficha de un dispositivo de red** (equipos de gestión de red / wifi para invitados);
 - las ventanas **Herramienta de red**, **Programación** (wifi, descargas) y **Pausas programadas** (control parental).
 
@@ -74,7 +74,7 @@ El widget se basa en la clase **`fbx-widget`** (y, además, en **`fbx-mobile`** 
 
 | Elemento | Clase | Descripción |
 | --- | --- | --- |
-| Ficha | `fbxNet-tile` | Un dispositivo; `fbxNet-on` = conectado, `fbxNet-off` = desconectado |
+| Ficha | `fbxNet-tile` | Un dispositivo; `fbxNet-on` = conectado (borde verde), `fbxNet-off` = desconectado (icono atenuado) |
 | Tarjeta | `fbxNet-card` | Cuadrado redondeado que contiene el icono, el nombre y la dirección IP |
 | Icono | `fbxNet-iconBox` | Imagen de la Freebox, o `fbxNet-fallback` si el dispositivo no dispone de ninguna para este tipo |
 | Nombre | `fbxNet-name` | Dos líneas como máximo |
@@ -96,7 +96,7 @@ Cada mosaico contiene una clase con la categoría del dispositivo:
 
 ### El widget específico para dispositivos conectados
 
-Con la opción **«Widget dedicado»**, los equipos «Dispositivos conectados» y «Dispositivos conectados a la red Wi-Fi de invitados» agrupan los mosaicos por categorías. Los mosaicos mantienen las clases mencionadas anteriormente.
+Con el widget específico, las secciones «Dispositivos conectados» y «Dispositivos conectados a la red Wi-Fi de invitados» agrupan los mosaicos por categorías. Los mosaicos mantienen las clases mencionadas anteriormente.
 
 | Elemento | Clase | Descripción |
 | --- | --- | --- |
@@ -243,7 +243,7 @@ El núcleo de Jeedom aplica sus propios estilos a los widgets. El complemento su
 | Regla básica | Efecto | Qué hace el complemento |
 | --- | --- | --- |
 | `.eqLogic-widget .btn:not(.btn-circle)` | Texto de los botones en negrita | Volver a normal: `.fbx-widget .btn { font-weight: normal !important; }` |
-| `#div_displayObject .btn` (tema) | Texto de los botones con el color de los enlaces, en el panel de control | Botones «Detener» y «Bloquear»: regla duplicada con `#div_displayObject` para mantener el texto en blanco |
+| `#div_displayObject .btn` (tema) | Texto de los botones con el color de los enlaces, en el panel de control | Todos los botones del complemento (`fbx-start`, `fbx-apply`, `fbx-danger`, `fbx-block`, `fbx-warning`, `fbxNet-search`): reglas duplicadas con `#div_displayObject` para mantener su fondo y el color de su texto, tanto en el tema claro como en el oscuro |
 | `.eqLogic.eqLogic-widget .btn` (tema) | Texto de los botones con el color de los enlaces, en las demás páginas | Colores de los botones del complemento con `!important` |
 | `.eqLogic-widget .btn` (tema) | Fondo gris de los botones | Fondos de los botones del complemento (`fbx-start`, `fbx-apply`, `fbx-danger`, `fbx-block`, `fbx-warning`) con `!important` |
 
