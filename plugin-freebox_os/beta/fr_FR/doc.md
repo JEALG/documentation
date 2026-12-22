@@ -280,6 +280,16 @@ Ouvrir chaque équipement et cliquer sur le bouton "Rechercher"
 
 > Un Cron Journalier permet automatiquement de chercher les nouveaux équipements
 
+### Le widget des appareils connectés
+
+Les équipements "Appareils connectés" et "Appareils connectés Wifi Invité" ont un widget dédié sur le Dashboard et sur le mobile. Il est activé par défaut et peut être désactivé avec l'option **"Widget dédié"** de la page de l'équipement.
+
+> - Les appareils sont regroupés par catégorie (Ordinateurs et appareils mobiles, Réseau, Multimédia, Maison, Autres), avec le nombre d'appareils connectés
+> - Seuls les appareils dont la commande est affichée apparaissent. Avec l'option **"Afficher uniquement les connectés"**, les appareils déconnectés sont masqués mais restent comptés dans le total de leur catégorie
+> - Sur le Dashboard, un clic sur un appareil ouvre la fenêtre "Outils réseau"
+
+> Pour changer les couleurs ou la présentation du widget : [Documentation CSS]({{site.baseurl}}/plugin-freebox_os/fr_FR/css)
+
 ## Gestion réseau
 
 Cet équipement permet, pour chaque appareil du réseau, de :
@@ -355,7 +365,7 @@ La commande **Rafraîchir** met à jour l'équipement : listes, IP fixes, profil
 
 Depuis le widget d'un appareil connecté, la fenêtre "Outils réseau" permet aussi de modifier le type, l'IP fixe, les listes blanche et noire, le profil du contrôle parental et de réveiller l'appareil. Ces modifications passent par l'équipement "Gestion réseau" : mêmes règles et mêmes confirmations que le widget.
 
-## Freebox Delta
+## Freebox Delta "Domotique"
 
 > La Freebox Delta permet d'avoir un pack de sécurité ainsi que la connexion avec certains équipements.
 

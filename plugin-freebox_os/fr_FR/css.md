@@ -92,7 +92,20 @@ Chaque tuile porte une classe avec la catégorie de l'appareil :
 | `fbxNet-cat-home` | Maison | Caméra, Éclairage, Prise connectée, Électroménager, Système thermique, Volet |
 | `fbxNet-cat-other` | Autres | Autre, Véhicule connecté |
 
-> Les Freebox (Player, HD, Mini, Delta) n'ont pas de catégorie : leur tuile n'a pas de classe `fbxNet-cat-…`.
+| `fbxNet-cat-none` | Sans catégorie | Freebox Player, Freebox HD, Freebox Mini, Freebox Delta |
+
+### Le widget dédié des appareils connectés
+
+Avec l'option **"Widget dédié"**, les équipements "Appareils connectés" et "Appareils connectés Wifi Invité" regroupent les tuiles par catégorie. Les tuiles gardent les classes ci-dessus.
+
+| Élément | Classe | Description |
+| --- | --- | --- |
+| Liste | `fbxNet-list` | Corps du widget, porte les variables `--fbxNet-…` |
+| Recherche | `fbxNet-search` | Bouton "Rechercher les nouveaux appareils" : toute la largeur, même style que les boutons "Démarrer" (fond vert, variable `--fbxNet-search`) |
+| Catégorie | `fbxNet-group` | Une partie par catégorie, avec la classe `fbxNet-group-<catégorie>` (ex. `fbxNet-group-home`, `fbxNet-group-none` sans catégorie) |
+| Titre de catégorie | `fbxNet-groupHead` | Icône et nom de la catégorie à gauche ; fond rempli en vert selon la part des appareils connectés (variables `--fbxNet-fill` et `--fbxNet-pct`) |
+| Nombre | `fbxNet-count` | Appareils connectés / appareils de la catégorie, à droite du titre |
+| Grille | `fbxNet-grid` | Grille des tuiles de la catégorie (tuiles de 64 px, comme le widget de commande) |
 
 ## Les variables CSS
 
@@ -105,6 +118,11 @@ Chaque tuile porte une classe avec la catégorie de l'appareil :
 | `--fbxNet-soft` | Plugin | Fond d'une tuile réseau |
 | `--fbxNet-hover` | Plugin | Fond d'une tuile réseau au survol |
 | `--fbxNet-accent` | Plugin | Bordure d'un appareil connecté |
+| `--fbxNet-fill` | Plugin | Widget Appareils connectés : vert de remplissage du titre de catégorie |
+| `--fbxNet-pct` | Plugin | Widget Appareils connectés : part des appareils connectés de la catégorie (calculée par le widget) |
+| `--fbxNet-accent-<catégorie>` | Plugin | Bordure d'un appareil connecté de cette catégorie (par défaut `--fbxNet-accent`) |
+| `--fbxNet-fill-<catégorie>` | Plugin | Remplissage du titre de cette catégorie (par défaut `--fbxNet-fill`) |
+| `--fbxNet-search` | Plugin | Widget Appareils connectés : fond du bouton "Rechercher les nouveaux appareils" (vert des boutons "Démarrer" par défaut) |
 | `--fbxPlanning-…` | Plugin | Couleurs des cases du planning (voir "Couleurs du planning") |
 
 ## Les fenêtres
@@ -158,6 +176,21 @@ Les règles ci-dessous sont à copier dans **Réglages → Système → Personna
 
 ```css
 .fbxNet-cat-home.fbxNet-on .fbxNet-card { border-color: rgb(80, 140, 220); }
+```
+
+- **Appareils connectés : remplissage du titre en bleu et nom en minuscules**
+
+```css
+.fbx-widget .fbxNet-list { --fbxNet-fill: rgba(80, 140, 220, .35); }
+.fbx-widget .fbxNet-groupHead { text-transform: none; }
+```
+
+- **Appareils connectés : une couleur par catégorie**
+
+Chaque catégorie a ses propres variables, non définies par défaut (même couleur pour toutes) : `--fbxNet-accent-<catégorie>` (bordure d'un appareil connecté) et `--fbxNet-fill-<catégorie>` (remplissage du titre), avec `<catégorie>` = `personal_device`, `network`, `multimedia`, `home`, `other` ou `none`. Exemple pour la catégorie Maison en orange :
+
+```css
+body { --fbxNet-accent-home: rgb(240, 160, 60); --fbxNet-fill-home: rgba(240, 160, 60, .35); }
 ```
 
 - **Planning Wifi : veille en gris au lieu du rouge**

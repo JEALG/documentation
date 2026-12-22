@@ -4,4 +4,6 @@
 
 ## FAQ
 
-> Aucune information pour le moment : pas encore de question fréquente sur ce plugin.
+- Comment changer les couleurs ou la présentation des widgets ?
+
+> Pour changer les couleurs ou la présentation du widget, des tuiles des appareils et des fenêtres : [Documentation CSS]({{site.baseurl}}/plugin-freebox_os/fr_FR/css)
