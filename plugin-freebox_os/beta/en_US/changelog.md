@@ -27,13 +27,12 @@ IN PROGRESS
 
 - **What's New**
   - **Dedicated widgets (Dashboard and mobile):**
-    - New widget for the following devices: Network Management, Network Sharing, System, Freebox Speeds, Wi-Fi, Phone, Downloads, LCD Display, Drives, and Parental Controls
+    - New widget for the following devices: Network Management, Network Shares, System, Freebox Speeds, Wi-Fi, Phone, Downloads, LCD Display, Drives, Parental Controls, and VM
     - "Dedicated Widget" option on the device page, enabled by default. Uncheck it to revert to the standard Jeedom widget
     - Actions reserved for administrators; read-only widget for others
     - A hidden command is not displayed in the widget
   - **Network management:**
     - <SPAN style="color:red"><B>Info commands removed</B>: selections (device, type, method, IP, name, comment, profile) are no longer saved in info commands. Scenarios that read these commands must be updated.</SPAN>
-    - <SPAN style="color:red"><B>DHCP Options</B>: "On" commands become "Toggle" commands (same ID, but they toggle the state instead of turning it on). "Off" commands are removed. Scenarios that used them should be checked.</SPAN>
     - <SPAN style="color:red"><B>Grouped actions</B>: "Add/Edit Whitelist," "Add/Edit Blacklist," and "Delete Blacklist/Whitelist" have been replaced by "MAC Filtering: Add/Delete/Change List," with the new command "Select MAC Filtering." Any scenarios that used these commands must be updated.</span>
     - <span style="color:red"><b>Static IP</b>: "Add Static IP," "Edit Device IP," and "Delete Static IP" have been replaced by "Static IP: Add / Delete / Edit." The old values are still accepted in scenarios. To delete the static IP, send "none" in "IP Selection."</span>
     - <SPAN style="color:red"><B>Device type</B>: "Edit Device Type" becomes "Edit Device Name/Type," and "Edit Device Type/IP" is removed: the type is selected for each action. The old values are still accepted in scenarios.</SPAN>
@@ -96,6 +95,8 @@ IN PROGRESS
     - "False" values for DHCP options were displayed as empty instead of 0
   - **Downloads:**
     - The statistics were no longer updating
+  - **VM:**
+    - The "Refresh" command was not updating the device
   - **Port Management:**
     - The protocol (TCP/UDP) for each redirect was not displayed correctly
     - Redirects might appear twice when the table was reloaded

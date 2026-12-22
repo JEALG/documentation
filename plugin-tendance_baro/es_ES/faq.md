@@ -6,7 +6,7 @@
 
 - ¿El complemento utiliza API de terceros?
 
-  > No, el complemento realiza el cálculo internamente en función de la presión atmosférica
+  > No, el complemento realiza el cálculo internamente en función de la presión atmosférica.
 
 - ¿Para qué sirve el complemento?
 

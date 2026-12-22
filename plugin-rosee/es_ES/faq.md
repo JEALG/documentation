@@ -2,7 +2,7 @@
 
 <img src="{{site.baseurl}}/plugin-rosee/{{site.img}}/rosee_icon.png" class="pluginLogo" width="100" />
 
-# Preguntas frecuentes
+## Preguntas frecuentes
 
 - ¿El complemento utiliza API de terceros?
 

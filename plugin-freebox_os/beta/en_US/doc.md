@@ -169,6 +169,8 @@ Certain additional access rights are required to use the plugin; they **must be 
 
 Click the **_Scan Standard Devices_** button; the plugin will create the various standard Freebox devices.
 
+> A dedicated widget is available for each device (the **"Dedicated Widget"** option on the device page). To change its colors or layout: [CSS Documentation]({{site.baseurl}}/plugin-freebox_os/fr_FR/css)
+
 <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/recherche_systeme.png" alt="Search for system devices" width="60" /></p>
 
 The following devices and commands will be created:
@@ -295,6 +297,8 @@ This equipment allows you to do the following for each device on the network:
 
 A dedicated widget is available on the Dashboard and on mobile devices. It is enabled by default and can be disabled using the **"Dedicated Widget"** option on the device page.
 
+> To change the colors or layout of the widget, device tiles, and windows: [CSS Documentation]({{site.baseurl}}/plugin-freebox_os/fr_FR/css)
+
 - **Device**: Search for the device by name, MAC address, or IP address, then select it from the list
   > Device information is displayed in real time: connection status, MAC address, IP address, static IP address, parental control profile, and MAC filtering list
 - **Action**: Select the action; the relevant fields will appear, pre-filled with the device's current values
@@ -337,7 +341,7 @@ All actions are performed in the same way (scenarios or device commands):
 
 ### DHCP Options
 
-Each DHCP option has an info command (**Status …**) and an action command **… Toggle**, which reverses the current status:
+Each DHCP option has an info command (**Status …**) and two action commands, **… On** and **… Off**, to enable or disable it:
 
 > - DHCP: Assigning a Static IP Address to Each Device
 > - DHCP: Force a broadcast response

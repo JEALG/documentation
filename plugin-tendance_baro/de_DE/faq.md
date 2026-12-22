@@ -10,4 +10,4 @@
 
 - Wozu dient das Plugin?
 
-  > Das Plugin berechnet einen Wettertrend auf der Grundlage der Entwicklung des Luftdrucks in den letzten Stunden
+  > Das Plugin berechnet eine Wetterprognose auf der Grundlage der Entwicklung des Luftdrucks in den letzten Stunden

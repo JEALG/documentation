@@ -4,4 +4,8 @@
 
 ## Important
 
-> This documentation is temporarily hosted while we await the official website's return to service
+> This documentation is temporarily hosted while we await the official website's return to service.
+
+## FAQ
+
+> No information available at this time: there are no frequently asked questions about this plugin yet.

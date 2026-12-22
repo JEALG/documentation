@@ -4,4 +4,8 @@
 
 ## Wichtig
 
-> Diese Dokumentation wird vorübergehend hier gehostet, bis die offizielle Website wieder in Betrieb genommen wird.
+> Diese Dokumentation wird vorübergehend hier bereitgestellt, bis die offizielle Website wieder in Betrieb genommen wird.
+
+## Häufig gestellte Fragen
+
+> Derzeit liegen keine Informationen vor: Es gibt noch keine häufig gestellten Fragen zu diesem Plugin.
