@@ -16,18 +16,18 @@ Ce fichier est utilisé par :
 >
 > Ce fichier est remplacé à chaque mise à jour du plugin : ne le modifiez pas directement, vos changements seraient perdus.
 >
-> Mettez vos propres règles dans la personnalisation avancée de Jeedom : **Réglages → Système → Personnalisation avancée**, onglet CSS. Elles sont conservées lors des mises à jour et passent après celles du plugin.
+> Mettez vos propres règles dans la personnalisation avancée de Jeedom : **Réglages → Système → Personnalisation avancée**, onglet CSS (voir la [documentation Jeedom de la personnalisation avancée](https://doc.jeedom.com/core/4.6/fr_FR/custom)). Elles sont conservées lors des mises à jour. Si une règle n'est pas prise en compte, ajoutez `!important` à la fin de la valeur.
 
 ## Les couleurs du plugin
 
-| Couleur | Valeur | Utilisation |
-| --- | --- | --- |
-| Vert | `rgb(150, 201, 39)` | Boutons "Appliquer" / "Démarrer", état actif, coche verte, débit descendant, curseurs |
-| Bleu | `rgb(80, 140, 220)` | Débit montant, badges d'information |
-| Orange | `rgb(240, 160, 60)` | Attention (disque bientôt plein, nom de pause déjà utilisé) |
-| Rouge | `rgb(220, 70, 60)` | Erreur, arrêt, disque plein, valeur en alerte |
-| Rouge pâle | `rgb(240, 160, 155)` | Boutons "Arrêter" / "Redémarrer" |
-| Rouge Free | `rgb(205, 30, 37)` | Icône de l'en-tête du widget |
+| Exemple | Couleur | Valeur | Utilisation |
+| :---: | --- | --- | --- |
+| <span style="display:inline-block;width:40px;height:18px;border-radius:4px;border:1px solid rgba(128,128,128,.4);background:rgb(150, 201, 39)"></span> | Vert | `rgb(150, 201, 39)` | Boutons "Appliquer" / "Démarrer", état actif, coche verte, débit descendant, curseurs |
+| <span style="display:inline-block;width:40px;height:18px;border-radius:4px;border:1px solid rgba(128,128,128,.4);background:rgb(80, 140, 220)"></span> | Bleu | `rgb(80, 140, 220)` | Débit montant, badges d'information |
+| <span style="display:inline-block;width:40px;height:18px;border-radius:4px;border:1px solid rgba(128,128,128,.4);background:rgb(240, 160, 60)"></span> | Orange | `rgb(240, 160, 60)` | Attention (disque bientôt plein, nom de pause déjà utilisé) |
+| <span style="display:inline-block;width:40px;height:18px;border-radius:4px;border:1px solid rgba(128,128,128,.4);background:rgb(220, 70, 60)"></span> | Rouge | `rgb(220, 70, 60)` | Erreur, arrêt, disque plein, valeur en alerte |
+| <span style="display:inline-block;width:40px;height:18px;border-radius:4px;border:1px solid rgba(128,128,128,.4);background:rgb(240, 160, 155)"></span> | Rouge pâle | `rgb(240, 160, 155)` | Boutons "Arrêter" / "Redémarrer" |
+| <span style="display:inline-block;width:40px;height:18px;border-radius:4px;border:1px solid rgba(128,128,128,.4);background:rgb(205, 30, 37)"></span> | Rouge Free | `rgb(205, 30, 37)` | Icône de l'en-tête du widget |
 
 Les gris (traits, fonds, barres vides) suivent automatiquement le thème clair ou sombre de Jeedom.
 
@@ -77,6 +77,7 @@ Le widget est construit à partir de la classe **`fbx-widget`** (et **`fbx-mobil
 | `--fbxNet-soft` | Plugin | Fond d'une tuile réseau |
 | `--fbxNet-hover` | Plugin | Fond d'une tuile réseau au survol |
 | `--fbxNet-accent` | Plugin | Bordure d'un appareil connecté |
+| `--fbxPlanning-…` | Plugin | Couleurs des cases du planning (voir "Couleurs du planning") |
 
 ## Les fenêtres
 
@@ -88,11 +89,23 @@ Chaque fenêtre a son propre identifiant, ce qui permet de cibler ses éléments
 | Planning (Wifi, téléchargements) | `#fbxPlanning` (grille : `#fbxPlanning_grid`, légende : `#fbxPlanning_legend`) |
 | Pauses planifiées | `#fbxPauses` (liste : `#fbxPauses_table`, formulaire : `#fbxPauses_form`) |
 
-> Les couleurs des cases du planning (actif, en veille, lent, arrêt...) sont fournies par le plugin et ne se changent pas par CSS.
+### Couleurs du planning
+
+Les couleurs des cases du planning (et de la légende) sont des variables CSS, modifiables comme le reste :
+
+| Exemple | Variable | Valeur par défaut | État |
+| :---: | --- | --- | --- |
+| <span style="display:inline-block;width:40px;height:18px;border-radius:4px;border:1px solid rgba(128,128,128,.4);background:rgb(76, 168, 52)"></span> | `--fbxPlanning-wifi-on` | `rgb(76, 168, 52)` | Wifi actif |
+| <span style="display:inline-block;width:40px;height:18px;border-radius:4px;border:1px solid rgba(128,128,128,.4);background:rgb(155, 32, 23)"></span> | `--fbxPlanning-wifi-off` | `rgb(155, 32, 23)` | Wifi en veille |
+| <span style="display:inline-block;width:40px;height:18px;border-radius:4px;border:1px solid rgba(128,128,128,.4);background:rgb(150, 201, 39)"></span> | `--fbxPlanning-dl-normal` | `rgb(150, 201, 39)` | Téléchargements : normal |
+| <span style="display:inline-block;width:40px;height:18px;border-radius:4px;border:1px solid rgba(128,128,128,.4);background:rgb(240, 160, 60)"></span> | `--fbxPlanning-dl-slow` | `rgb(240, 160, 60)` | Téléchargements : lent |
+| <span style="display:inline-block;width:40px;height:18px;border-radius:4px;border:1px solid rgba(128,128,128,.4);background:rgb(220, 70, 60)"></span> | `--fbxPlanning-dl-hibernate` | `rgb(220, 70, 60)` | Téléchargements : arrêt |
+
+> Redéfinissez ces variables sur `body` (et non sur `:root`) pour qu'elles passent avant celles du plugin.
 
 ## Exemples
 
-Les règles ci-dessous sont à copier dans **Réglages → Système → Personnalisation avancée**, onglet CSS.
+Les règles ci-dessous sont à copier dans **Réglages → Système → Personnalisation avancée**, onglet CSS (voir la [documentation Jeedom de la personnalisation avancée](https://doc.jeedom.com/core/4.6/fr_FR/custom)).
 
 - **Changer la couleur des barres de débit descendant**
 
@@ -111,6 +124,12 @@ Les règles ci-dessous sont à copier dans **Réglages → Système → Personna
 ```css
 .eqLogic-widget .cmds:has(.fbxNet-tile) { grid-template-columns: repeat(auto-fill, 100px); }
 .fbxNet-card { width: 100px; height: 110px; }
+```
+
+- **Planning Wifi : veille en gris au lieu du rouge**
+
+```css
+body { --fbxPlanning-wifi-off: rgb(140, 140, 140); }
 ```
 
 - **Bordure orange pour les appareils connectés**

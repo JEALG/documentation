@@ -151,12 +151,6 @@ var docMenu = [
 				en_US: "Troubleshotting"
 			},
 			{
-				link: "/documentation/plugin-temperature/beta/#LANG#/doc",
-				icon: "fas fa-book",
-				fr_FR: "Documentation-BETA",
-				en_US: "Documentation-BETA"
-			},
-			{
 				link: "/documentation/plugin-temperature/beta/#LANG#/changelog",
 				icon: "fas fa-edit",
 				fr_FR: "Changelog-BETA",
