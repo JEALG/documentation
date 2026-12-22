@@ -23,13 +23,12 @@ Ce fichier est utilisé par :
 | Exemple | Couleur | Valeur | Utilisation |
 | :---: | --- | --- | --- |
 | <span style="display:inline-block;width:40px;height:18px;border-radius:4px;border:1px solid rgba(128,128,128,.4);background:rgb(150, 201, 39)"></span> | Vert | `rgb(150, 201, 39)` | Boutons "Appliquer" / "Démarrer", état actif, coche verte, débit descendant, curseurs |
-| <span style="display:inline-block;width:40px;height:18px;border-radius:4px;border:1px solid rgba(128,128,128,.4);background:rgb(80, 140, 220)"></span> | Bleu | `rgb(80, 140, 220)` | Débit montant, badges d'information |
+| <span style="display:inline-block;width:40px;height:18px;border-radius:4px;border:1px solid rgba(128,128,128,.4);background:rgb(80, 140, 220)"></span> | Bleu | `rgb(80, 140, 220)` | Débit montant, badges d'information, icône des boutons planning |
 | <span style="display:inline-block;width:40px;height:18px;border-radius:4px;border:1px solid rgba(128,128,128,.4);background:rgb(240, 160, 60)"></span> | Orange | `rgb(240, 160, 60)` | Attention (disque bientôt plein, nom de pause déjà utilisé) |
 | <span style="display:inline-block;width:40px;height:18px;border-radius:4px;border:1px solid rgba(128,128,128,.4);background:rgb(220, 70, 60)"></span> | Rouge | `rgb(220, 70, 60)` | Erreur, arrêt, disque plein, valeur en alerte |
-| <span style="display:inline-block;width:40px;height:18px;border-radius:4px;border:1px solid rgba(128,128,128,.4);background:rgb(240, 160, 155)"></span> | Rouge pâle | `rgb(240, 160, 155)` | Boutons "Redémarrer" |
 | <span style="display:inline-block;width:40px;height:18px;border-radius:4px;border:1px solid rgba(128,128,128,.4);background:rgb(205, 30, 37)"></span> | Rouge Free | `rgb(205, 30, 37)` | Icône de l'en-tête du widget |
 | <span style="display:inline-block;width:40px;height:18px;border-radius:4px;border:1px solid rgba(128,128,128,.4);background:rgb(190, 0, 0)"></span> | Rouge Jeedom | `var(--al-danger-color)` | Boutons "Arrêter" et "Bloquer" : fond au rouge du thème Jeedom (clair ou sombre), texte blanc |
-| <span style="display:inline-block;width:40px;height:18px;border-radius:4px;border:1px solid rgba(128,128,128,.4);background:rgb(240, 173, 78)"></span> | Orange Jeedom | `var(--al-warning-color)` | Boutons "Vider le journal d'appels" et "Effacer tous les messages vocaux" : fond à l'orange du thème Jeedom (clair ou sombre), texte blanc |
+| <span style="display:inline-block;width:40px;height:18px;border-radius:4px;border:1px solid rgba(128,128,128,.4);background:rgb(240, 173, 78)"></span> | Orange Jeedom | `var(--al-warning-color)` | Boutons "Redémarrer", "Vider le journal d'appels" et "Effacer tous les messages vocaux" : fond à l'orange du thème Jeedom (clair ou sombre), texte blanc |
 
 Les gris (traits, fonds, barres vides) suivent automatiquement le thème clair ou sombre de Jeedom.
 
@@ -38,10 +37,9 @@ Les gris (traits, fonds, barres vides) suivent automatiquement le thème clair o
 | Exemple | Classe | Utilisation |
 | :---: | --- | --- |
 | <span style="display:inline-block;padding:4px 12px;border-radius:4px;font-size:13px;background:rgb(150, 201, 39);border:1px solid rgb(150, 201, 39);color:rgb(22, 26, 31)"><i class="fas fa-check"></i> Appliquer</span> | `fbx-apply`, `fbx-start` | Appliquer, démarrer |
-| <span style="display:inline-block;padding:4px 12px;border-radius:4px;font-size:13px;background:rgb(240, 160, 155);border:1px solid rgb(240, 160, 155);color:rgb(22, 26, 31)"><i class="fas fa-sync"></i> Redémarrer</span> | `fbx-stop` | Redémarrer |
 | <span style="display:inline-block;padding:4px 12px;border-radius:4px;font-size:13px;background:rgb(190, 0, 0);border:1px solid rgb(190, 0, 0);color:rgb(255, 255, 255)"><i class="fas fa-stop"></i> Arrêter</span> | `fbx-danger` | Arrêter (VM, téléchargements, session WPS) |
 | <span style="display:inline-block;padding:4px 12px;border-radius:4px;font-size:13px;background:rgb(190, 0, 0);border:1px solid rgb(190, 0, 0);color:rgb(255, 255, 255)"><i class="fas fa-user-lock"></i> Bloquer</span> | `fbx-block` | Bloquer (contrôle parental) |
-| <span style="display:inline-block;padding:4px 12px;border-radius:4px;font-size:13px;background:rgb(240, 173, 78);border:1px solid rgb(240, 173, 78);color:rgb(255, 255, 255)"><i class="fas fa-trash"></i> Vider le journal d'appels</span> | `fbx-warning` | Vider le journal d'appels, effacer tous les messages vocaux |
+| <span style="display:inline-block;padding:4px 12px;border-radius:4px;font-size:13px;background:rgb(240, 173, 78);border:1px solid rgb(240, 173, 78);color:rgb(255, 255, 255)"><i class="fas fa-trash"></i> Vider le journal d'appels</span> | `fbx-warning` | Redémarrer (Freebox, VM), vider le journal d'appels, effacer tous les messages vocaux |
 
 > Le rouge du bouton "Arrêter" est celui du thème Jeedom : un peu différent en thème sombre (`rgb(185, 58, 62)`).
 
@@ -56,6 +54,7 @@ Le widget est construit à partir de la classe **`fbx-widget`** (et **`fbx-mobil
 | Texte secondaire | `fbx-muted` | Sous-titre, titre de partie |
 | Partie | `fbx-section` | Groupe de lignes ; `fbx-sep` ajoute le trait de séparation |
 | Titre de partie | `fbx-title` | Titre à gauche, boutons d'outil (`fbx-tool`) à droite, ex. le calendrier |
+| Bouton d'outil planning | `fbx-planning` | Icône bleue du bouton qui ouvre un planning (Wifi, pauses du contrôle parental) |
 | Ligne d'info | `fbx-info` | Libellé à gauche, valeur à droite |
 | Valeur en alerte | `fbx-alert` | Valeur affichée en rouge |
 | Barre | `fbx-bar` | Barre sous une ligne (débits, disques) ; `fbx-up` = bleu, `fbx-warn` = orange, `fbx-full` = rouge |
@@ -64,10 +63,9 @@ Le widget est construit à partir de la classe **`fbx-widget`** (et **`fbx-mobil
 | Curseur | `fbx-slider` | Piste fine, partie remplie en vert, valeur à droite |
 | Boutons | `fbx-buttons` | Boutons côte à côte (`fbx-vertical` : l'un sous l'autre) |
 | Bouton vert | `fbx-start`, `fbx-apply` | Démarrer, appliquer |
-| Bouton rouge pâle | `fbx-stop` | Redémarrer |
 | Bouton Arrêter | `fbx-danger` | Fond rouge Jeedom, texte blanc : arrêter (VM, téléchargements, session WPS) |
 | Bouton Bloquer | `fbx-block` | Mêmes couleurs que Arrêter : bloquer (contrôle parental) |
-| Bouton orange | `fbx-warning` | Fond orange Jeedom, texte blanc : vider le journal d'appels, effacer tous les messages vocaux |
+| Bouton orange | `fbx-warning` | Fond orange Jeedom, texte blanc : redémarrer (Freebox, VM), vider le journal d'appels, effacer tous les messages vocaux |
 | Liste dépliable | `fbx-group`, `fbx-list` | Ligne de titre cliquable puis éléments ; `fbx-new` = élément nouveau (en gras) |
 | Icône d'élément | `fbx-flag` | Coche verte (`fbx-ok`) ou croix rouge devant un élément (pauses planifiées) |
 | En attente | `fbx-wait` | Commande envoyée, en attente de la réponse de la Freebox |
@@ -181,9 +179,9 @@ Le plugin affiche le texte des boutons sans gras (`.fbx-widget .btn { font-weigh
 Sur le Dashboard, le thème de Jeedom impose la couleur des liens au texte de tous les boutons des widgets, avec une règle qui commence par un identifiant (`#div_displayObject .btn`). Une règle qui ne commence que par des classes ne passe pas avant, même avec `!important`. Ajoutez donc `#div_displayObject` devant, en gardant aussi la version sans identifiant pour les vues, le design et le mobile :
 
 ```css
-.fbx-widget .btn.fbx-stop,
-#div_displayObject .fbx-widget .btn.fbx-stop,
-#div_displayObject .fbx-widget .btn.fbx-stop:hover { color: rgb(255, 255, 255) !important; }
+.fbx-widget .btn.fbx-start,
+#div_displayObject .fbx-widget .btn.fbx-start,
+#div_displayObject .fbx-widget .btn.fbx-start:hover { color: rgb(255, 255, 255) !important; }
 ```
 
 ## Règles du core Jeedom qui passent avant celles du plugin
@@ -195,6 +193,6 @@ Le core de Jeedom applique ses propres styles aux widgets. Le plugin en remplace
 | `.eqLogic-widget .btn:not(.btn-circle)` | Texte des boutons en gras | Remis en normal : `.fbx-widget .btn { font-weight: normal !important; }` |
 | `#div_displayObject .btn` (thème) | Texte des boutons à la couleur des liens, sur le Dashboard | Boutons "Arrêter" et "Bloquer" : règle doublée avec `#div_displayObject` pour garder le texte blanc |
 | `.eqLogic.eqLogic-widget .btn` (thème) | Texte des boutons à la couleur des liens, dans les autres pages | Couleurs des boutons du plugin avec `!important` |
-| `.eqLogic-widget .btn` (thème) | Fond gris des boutons | Fonds des boutons du plugin (`fbx-start`, `fbx-apply`, `fbx-stop`, `fbx-danger`, `fbx-block`, `fbx-warning`) avec `!important` |
+| `.eqLogic-widget .btn` (thème) | Fond gris des boutons | Fonds des boutons du plugin (`fbx-start`, `fbx-apply`, `fbx-danger`, `fbx-block`, `fbx-warning`) avec `!important` |
 
 > Règle générale : quand deux règles ont `!important`, celle qui contient un identifiant (`#…`) passe avant celle qui n'a que des classes (`.…`). Inspectez l'élément dans le navigateur (clic droit → Inspecter) pour voir quelle règle l'emporte.
