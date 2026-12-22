@@ -341,7 +341,7 @@ Toutes les actions se font de la même façon (scénario ou commandes de l'équi
 
 ### Les options DHCP
 
-Chaque option DHCP a une commande info (**Etat …**) et une commande action **… Basculer**, qui inverse l'état actuel :
+Chaque option DHCP a une commande info (**Etat …**) et deux commandes action **… On** et **… Off**, pour l'activer ou la désactiver :
 
 > - DHCP Assignation IP fixe par machine
 > - DHCP Forcer la réponse en brodcast

@@ -33,7 +33,6 @@ EN COURS
     - Une commande masquée n'est pas affichée dans le widget
   - **Gestion réseau :**
     - <span style="color:red"><b>Commandes info supprimées</b> : les choix (appareil, type, méthode, IP, nom, commentaire, profil) ne sont plus enregistrés dans des commandes info. Les scénarios qui lisaient ces commandes sont à adapter.</span>
-    - <span style="color:red"><b>Options DHCP</b> : les commandes "On" deviennent les commandes "Basculer" (même ID, mais elles inversent l'état au lieu de l'activer). Les commandes "Off" sont supprimées. Les scénarios qui les utilisaient sont à vérifier.</span>
     - <span style="color:red"><b>Actions regroupées</b> : "Ajouter / Modifier Liste Blanche", "Ajouter / Modifier Liste Noire" et "Supprimer Liste Noire / Blanche" sont remplacées par "Filtrage MAC : Ajouter / Supprimer / Changer de liste", avec la nouvelle commande "Sélection du filtrage MAC". Les scénarios qui les utilisaient sont à adapter.</span>
     - <span style="color:red"><b>IP fixe</b> : "Ajouter IP fixe", "Modifier IP Equipement" et "Supprimer IP Fixe" sont remplacées par "IP fixe : Ajouter / Supprimer / Modifier". Les anciennes valeurs restent acceptées dans les scénarios. Pour supprimer l'IP fixe, envoyer "none" dans "Choix IP".</span>
     - <span style="color:red"><b>Type de périphérique</b> : "Modifier le type de Périphérique" devient "Modifier le nom / type de l'appareil" et "Modifier le type de Périphérique / IP" est supprimée : le type se choisit avec chaque action. Les anciennes valeurs restent acceptées dans les scénarios.</span>
