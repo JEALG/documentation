@@ -39,7 +39,7 @@ Una vez instalado y activado el complemento, no es necesario realizar ninguna co
 
 Hay que ir a la página principal del complemento y hacer clic en
 
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage.png" alt="Ventana modal de emparejamiento" width="60" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage.png" alt="Ventana emergente de emparejamiento" width="60" /></p>
 
 A continuación, hay que seguir las distintas pantallas para confirmar el emparejamiento
 
@@ -154,12 +154,12 @@ Para utilizar el complemento se necesitan algunos derechos de acceso adicionales
 
 - Acceder a la gestión de accesos de la Freebox _(esta configuración se encuentra en el modo avanzado)_
 
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/freebox_gestion_acces_1.png" alt="Configuración de gestión de accesos de la Freebox" width="600" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/freebox_gestion_acces_1.png" alt="Configuración de la gestión de accesos de la Freebox" width="600" /></p>
 
 - Haz clic en la pestaña **Aplicaciones**
 - En la lista, selecciona la aplicación indicada durante la instalación del complemento _(por defecto: Complemento Freebox OS)_
 
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/freebox_gestion_acces_2.png" alt="Configuración de la gestión de accesos del Freebox" width="500" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/freebox_gestion_acces_2.png" alt="Configuración de la gestión de accesos de la Freebox" width="500" /></p>
 
 - **Conceder todos los derechos de acceso**
 
@@ -274,90 +274,82 @@ Abre cada dispositivo y haz clic en el botón «Buscar»
 
 > El complemento buscará y creará los distintos comandos asociados
 
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/recherche_commandes.png" alt="Búsqueda de equipos específicos" width="800" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/recherche_commandes.png" alt="Búsqueda de dispositivos específicos" width="800" /></p>
 
 > Una tarea programada diaria permite buscar automáticamente los nuevos dispositivos
 
 ## Gestión de redes
 
-Este equipo permite:
+Este equipo permite, para cada dispositivo de la red:
 
-> - Asignar una dirección IP fija
-> - Gestionar el filtrado de direcciones MAC
-> - Función Wake on LAN
-> - Cambiar el tipo de dispositivo
+> - Asignar, modificar o eliminar una dirección IP fija
+> - Añadir, eliminar o cambiar la lista de filtrado MAC (Wi-Fi)
+> - Añadir, eliminar o cambiar el perfil de control parental
+> - Modificar el nombre y el tipo de dispositivo
+> - Activar el dispositivo (Wake on LAN)
+> - Activar o desactivar las opciones de DHCP
 
-### Asignar una dirección IP
+> Tras actualizar el complemento, vuelve a buscar el equipo «Gestión de red» para crear los nuevos comandos y actualizar la lista de acciones.
+
+### El widget
+
+Hay un widget específico disponible en el panel de control y en el móvil. Está activado por defecto y se puede desactivar mediante la opción **«Widget específico»** de la página del dispositivo.
+
+- **Dispositivo**: busca el dispositivo por su nombre, su dirección MAC o su dirección IP y, a continuación, selecciónalo de la lista
+  > La información del dispositivo se lee en tiempo real: conexión, dirección MAC, IP, IP fija, perfil de control parental y lista de filtrado MAC
+- **Acción**: selecciona la acción; se mostrarán los campos pertinentes, rellenados previamente con los valores actuales del dispositivo
+- **Aplicar**: envía el cambio a la Freebox
+  > Se solicita una confirmación antes de cambiar el perfil parental, la lista de filtrado de MAC o sustituir una IP fija
+- **Opciones DHCP**: un interruptor por opción
+
+El tipo de dispositivo se puede modificar al mismo tiempo que cualquier acción.
+
+### Las acciones
+
+Todas las acciones se realizan de la misma manera (escenarios o controles de los dispositivos):
+
+1. **Selección de dispositivo conectado**: elegir el dispositivo
+2. **Selección de modificación de dispositivo**: elegir la acción
+3. Introducir los comandos necesarios para la acción (véase más abajo)
+4. **Modificar dispositivo**: envía la modificación a la Freebox
+
+> Las opciones se borran tras **Modificar dispositivo**: cada ejecución debe devolver todas las opciones pertinentes.
+
+| Acción | Datos que hay que introducir |
+| --- | --- |
+| **IP fija: Añadir / Eliminar / Modificar** | **Selección de IP**: dirección IP del dispositivo, o `none` para eliminar la IP fija<br>**Comentario** (opcional) |
+| **Filtrado MAC: Añadir / Eliminar / Cambiar de lista** | **Selección del filtrado MAC**: Lista blanca, Lista negra o Sin lista<br>**Comentario** (opcional) |
+| **Perfil parental: Añadir / Eliminar / Cambiar de perfil** | **Selección del control parental**: el perfil o Ningún perfil |
+| **Modificar el nombre o el tipo del dispositivo** | **Nombre del dispositivo**: déjalo en blanco para mantener el nombre actual<br>**Seleccionar tipo de dispositivo** |
+| **Wake on LAN** | **Comentario**: contraseña (opcional) |
+
+- **La selección «Tipo de dispositivo»** se puede añadir a todas las acciones: el tipo se modifica al mismo tiempo.
+- Con la acción **IP fija**, si dejas **Elección de IP** en blanco y seleccionas un tipo, solo se modifica el tipo.
+- Un dispositivo solo puede pertenecer a **una única lista** del filtro MAC y a **un único perfil** de control parental: al añadirlo a otra lista o a otro perfil, se elimina automáticamente del anterior.
 
 <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/modif_equip_ip_fixe.png" alt="Modificación de la IP" width="800" /></p>
 
-Es necesario rellenar los siguientes campos
-
-- Seleccionar el dispositivo conectado
-- Seleccionar y modificar el dispositivo con el siguiente valor
-
-  > - **Añadir una dirección IP fija**
-  > - **Eliminar IP fija**
-  > - **Cambiar la dirección IP del dispositivo**
-
-También se puede hacer con el comando
-   > - **Cambiar el tipo de dispositivo / IP**
-
-- Selección de IP: Indica la dirección IP del dispositivo
-- Selección del nombre del dispositivo: Indica el nombre del dispositivo
-
-  > Si el nombre está vacío, el complemento recuperará el nombre del dispositivo indicado en la Freebox
-
-- Comentarios: permite introducir un comentario (Opcional)
-
-### Cambiar el tipo de dispositivo
-
 <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/modif_equip_type.png" alt="Modificación de los equipos" width="800" /></p>
-
-Es necesario rellenar los siguientes campos
-
-- Seleccionar el dispositivo conectado
-- Seleccionar y modificar el dispositivo con el siguiente valor
-
-  > - **Cambiar el tipo de dispositivo / IP**
-
-- Selección del tipo de dispositivo: Selecciona el tipo de dispositivo
-
-  > Si el nombre está vacío, el complemento recuperará el nombre del dispositivo indicado en la Freebox
-  
-- Comentarios: permite introducir un comentario
-- Modificar el dispositivo: permite enviar la modificación a la Freebox
-
-### Gestionar el filtrado de direcciones MAC (Wi-Fi)
 
 <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/modif_equip_filtrage.png" alt="Modificación de los equipos" width="800" /></p>
 
-Esto se puede hacer mediante los controles de los dispositivos conectados o con wifi.
-Es necesario rellenar los siguientes campos
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/modif_equip_wol.png" alt="Modificación de los dispositivos" width="800" /></p>
 
-- Seleccionar el dispositivo conectado
-- Seleccionar y modificar el dispositivo con el siguiente valor
+### Las opciones de DHCP
 
-  > - **Añadir/Modificar lista negra**
-  > - **Añadir/Modificar lista blanca**
-  > - **Eliminar lista negra/blanca**
+Cada opción DHCP tiene un comando «info» (**Estado…**) y un comando de acción **… Cambiar**, que invierte el estado actual:
 
-- Comentarios: permite introducir un comentario o una contraseña
-- Modificar el dispositivo: permite enviar la modificación a la Freebox
+> - DHCP: asignación de una dirección IP fija por dispositivo
+> - DHCP: Forzar la respuesta mediante difusión
+> - DHCP: ignorar las solicitudes fuera del rango
 
-### Función Wake on LAN
+El equipo también muestra el rango de direcciones del DHCP (**Inicio del rango de direcciones IP**, **Fin del rango de direcciones IP**), la puerta de enlace (**IP de la puerta de enlace**) y el número de direcciones IP fijas (**Asignaciones estáticas**).
 
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/modif_equip_wol.png" alt="Modificación de los equipos" width="800" /></p>
+El comando **Actualizar** actualiza el equipo: listas, direcciones IP fijas, perfiles y opciones DHCP.
 
-- Seleccionar el dispositivo conectado
-- Seleccionar y modificar el dispositivo con el siguiente valor
+### La ventana «Herramientas de red»
 
-  > - **Wake on LAN**
-
-- Comentarios: permite introducir una contraseña
-- Modificar el dispositivo: permite enviar la modificación a la Freebox
-
-Esta gestión se realiza a través de la interfaz desde el widget de dispositivos conectados o desde un escenario.
+Desde el widget de un dispositivo conectado, la ventana «Herramientas de red» también permite modificar el tipo, la IP fija, las listas blancas y negras, el perfil de control parental y activar el dispositivo. Estos cambios se realizan a través de la sección «Gestión de red»: se aplican las mismas reglas y se requieren las mismas confirmaciones que en el widget.
 
 ## Freebox Delta
 
@@ -435,7 +427,7 @@ Los valores posibles son:
   > Reiniciar el demonio
   > Crear **_Debug Tiles_**
 
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/debug.png" alt="Mosaicos de depuración" width="60" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/debug.png" alt="Debug Tiles" width="60" /></p>
 
 Abre un tema (si aún no hay ninguno que trate esta consulta) en la comunidad y facilita la siguiente información:
 
@@ -445,7 +437,7 @@ Abre un tema (si aún no hay ninguno que trate esta consulta) en la comunidad y 
 
 - Hacer una captura de pantalla de los controles del equipo
 
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/tiles2.png" alt="Equipamiento tiles 2" width="800" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/tiles2.png" alt="Equipo tiles 2" width="800" /></p>
 
 - Proporciona los registros en formato de texto y no una captura de pantalla
   > [Ver el apartado **11**. Formatear correctamente](https://community.jeedom.com/t/comment-nous-aider-a-vous-aider-ou-comment-poser-une-bonne-question/34932)

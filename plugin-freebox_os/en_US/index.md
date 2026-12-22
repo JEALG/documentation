@@ -140,7 +140,7 @@ Here is an example
 0018|[2024-10-11 18:53:59] INFO  ──────────▶︎ Étape : end
 ```
 
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/debug_log.png" alt="Enable debug log" width="300" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/debug_log.png" alt="Enabling debug log" width="300" /></p>
 
 
 ## Access Rights
@@ -150,7 +150,7 @@ Certain additional access rights are required to use the plugin; they **must be 
 - Log in to the Freebox interface (http://maFreebox.Freebox.fr)
 - Open the Freebox settings
 
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/freebox_para.png" alt="Freebox settings" width="100" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/freebox_para.png" alt="Freebox Settings" width="100" /></p>
 
 - Open the Freebox access management settings _(this setting is located in Advanced Mode)_
 
@@ -257,7 +257,7 @@ Click the **_Parental Control Scan_** button; the plugin will create the various
 
 > These controls were introduced with version 4.2 of the Freebox.
 
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/recherche_parental.png" alt="Search for parental controls" width="60" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/parental-controls.png" alt="Search for parental controls" width="60" /></p>
 
 - The following devices and commands will be created:
   
@@ -312,7 +312,7 @@ It's also possible to do this using the command
 
 ### Change the device type
 
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/modif_equip_type.png" alt="Editing equipment" width="800" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/modif_equip_type.png" alt="Editing devices" width="800" /></p>
 
 The following fields must be filled in
 
@@ -330,7 +330,7 @@ The following fields must be filled in
 
 ### Manage MAC Address Filtering (Wi-Fi)
 
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/modif_equip_filtrage.png" alt="Editing Equipment" width="800" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/modif_equip_filtrage.png" alt="Editing devices" width="800" /></p>
 
 This can be done using commands from connected devices or Wi-Fi-enabled devices.
 The following fields must be filled in
@@ -347,7 +347,7 @@ The following fields must be filled in
 
 ### Wake-on-LAN feature
 
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/modif_equip_wol.png" alt="Modifying equipment" width="800" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/modif_equip_wol.png" alt="Editing devices" width="800" /></p>
 
 - Select the connected device
 - Select and modify device with the next value
@@ -389,7 +389,7 @@ Possible values are:
 > - **Active** = Binary Information (1 = Alarm Activated)
 > - **Status** = Binary Info (1 = Siren active)
 
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/alarme_dashboard.png" alt="Alarm Status" width="250" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/alarme_dashboard.png" alt="Alarm status" width="250" /></p>
 
 ### Remote Control Status
 
@@ -441,11 +441,11 @@ Start a thread (if there isn't already one covering this request) on the communi
 
 - Take a screenshot of the equipment
 
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/tiles1.png" alt="Tiles 1 equipment" width="800" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/tiles1.png" alt="Tiles 1 Equipment" width="800" /></p>
 
 - Take a screenshot of the device commands
 
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/tiles2.png" alt="Tiles 2 Equipment" width="800" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/tiles2.png" alt="Tiles 2 equipment" width="800" /></p>
 
 - Please provide the logs as text, not as a screenshot
   > [See paragraph **11**: Format correctly](https://community.jeedom.com/t/comment-nous-aider-a-vous-aider-ou-comment-poser-une-bonne-question/34932)
