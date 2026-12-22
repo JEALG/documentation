@@ -2,13 +2,13 @@
 
 <img src="{{site.baseurl}}/plugin-rosee/{{site.img}}/rosee_icon.png" class="pluginLogo" width="100" />
 
-# FAQ
+## FAQ
 
 - Est-ce que le plugin s'appuie sur des API tiers ?
 
-> Non, le plugin fait le calcul en interne par rapport à la température et l’humidité extérieure.
+> Non, le plugin fait le calcul en interne par rapport à la température et l'humidité extérieure.
 
-- C’est quoi le point de rosée ?
+- C'est quoi le point de rosée ?
 
 > Le point de rosée ou température de rosée est la température la plus basse à laquelle une masse d'air peut être soumise, à pression et humidité données, sans qu'il se produise une formation d'eau liquide par saturation.
 >
