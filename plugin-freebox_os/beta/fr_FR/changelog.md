@@ -79,6 +79,16 @@ EN COURS
     - Nouveau fond de l'image du profil
     - Le profil de chaque appareil est enregistré dans sa commande réseau et affiché dans la fenêtre "Outils réseau"
 
+  - **VM :**
+    - Nouvelle commande "Arrêt propre (ACPI)" : envoie un appui sur le bouton d'alimentation, le système de la VM s'arrête lui-même (services, bases de données et disques fermés correctement). À utiliser par exemple dans un scénario qui arrête les VM avant de redémarrer la Freebox
+    - La commande "Stop" devient "Arrêt forcé" : coupure immédiate, à garder pour une VM bloquée
+    - Widget : boutons "Démarrer" et "Arrêter" (arrêt propre) sur la première ligne, "Redémarrer" et "Forcer l'arrêt" sur la seconde. Ces deux actions sont immédiates, sans arrêt propre du système de la VM : une confirmation le rappelle. "Forcer l'arrêt" reste disponible quand la VM est bloquée pendant l'arrêt
+    - Nouvelle commande "Adresse IP" : retrouvée grâce à l'adresse MAC de la VM parmi les appareils des équipements Réseau et Réseau invité, et affichée dans le widget
+    - Nouvelles commandes des ressources de la box pour les VM : mémoire utilisée / totale, vCPU utilisés / au total, USB utilisé par une VM. Le widget les affiche avec une barre de remplissage, dans la section "Ressources de la box (toutes les VM)"
+    - Nouvelles commandes masquées par défaut : "cloud-init" (activé ou non), "Chemin du disque" et "Chemin du CD-ROM"
+    - Les boutons du widget dédié sont réservés aux administrateurs. Nouvelle option de l'équipement "Contrôle de la VM" : "Autoriser les non-administrateurs"
+    - Correction : la commande "OS" n'était jamais mise à jour
+
 - **Corrections**
   - **Sécurité :**
     - Recherches d'équipements et modifications réservées aux administrateurs
