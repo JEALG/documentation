@@ -27,8 +27,8 @@ Ce fichier est utilisé par :
 | <span style="display:inline-block;width:40px;height:18px;border-radius:4px;border:1px solid rgba(128,128,128,.4);background:rgb(240, 160, 60)"></span> | Orange | `rgb(240, 160, 60)` | Attention (disque bientôt plein, nom de pause déjà utilisé) |
 | <span style="display:inline-block;width:40px;height:18px;border-radius:4px;border:1px solid rgba(128,128,128,.4);background:rgb(220, 70, 60)"></span> | Rouge | `rgb(220, 70, 60)` | Erreur, arrêt, disque plein, valeur en alerte |
 | <span style="display:inline-block;width:40px;height:18px;border-radius:4px;border:1px solid rgba(128,128,128,.4);background:rgb(205, 30, 37)"></span> | Rouge Free | `rgb(205, 30, 37)` | Icône de l'en-tête du widget |
-| <span style="display:inline-block;width:40px;height:18px;border-radius:4px;border:1px solid rgba(128,128,128,.4);background:rgb(190, 0, 0)"></span> | Rouge Jeedom | `var(--al-danger-color)` | Boutons "Arrêter" et "Bloquer" : fond au rouge du thème Jeedom (clair ou sombre), texte blanc |
-| <span style="display:inline-block;width:40px;height:18px;border-radius:4px;border:1px solid rgba(128,128,128,.4);background:rgb(240, 173, 78)"></span> | Orange Jeedom | `var(--al-warning-color)` | Boutons "Redémarrer", "Vider le journal d'appels" et "Effacer tous les messages vocaux" : fond à l'orange du thème Jeedom (clair ou sombre), texte blanc |
+| <span style="display:inline-block;width:40px;height:18px;border-radius:4px;border:1px solid rgba(128,128,128,.4);background:rgb(190, 0, 0)"></span> | Rouge Jeedom | `var(--al-danger-color)` | Boutons "Arrêter", "Bloquer", "Vider le journal d'appels" et "Effacer tous les messages vocaux" : fond au rouge du thème Jeedom (clair ou sombre), texte blanc |
+| <span style="display:inline-block;width:40px;height:18px;border-radius:4px;border:1px solid rgba(128,128,128,.4);background:rgb(240, 173, 78)"></span> | Orange Jeedom | `var(--al-warning-color)` | Boutons "Redémarrer" : fond à l'orange du thème Jeedom (clair ou sombre), texte blanc |
 
 Les gris (traits, fonds, barres vides) suivent automatiquement le thème clair ou sombre de Jeedom.
 
@@ -37,9 +37,9 @@ Les gris (traits, fonds, barres vides) suivent automatiquement le thème clair o
 | Exemple | Classe | Utilisation |
 | :---: | --- | --- |
 | <span style="display:inline-block;padding:4px 12px;border-radius:4px;font-size:13px;background:rgb(150, 201, 39);border:1px solid rgb(150, 201, 39);color:rgb(22, 26, 31)"><i class="fas fa-check"></i> Appliquer</span> | `fbx-apply`, `fbx-start` | Appliquer, démarrer |
-| <span style="display:inline-block;padding:4px 12px;border-radius:4px;font-size:13px;background:rgb(190, 0, 0);border:1px solid rgb(190, 0, 0);color:rgb(255, 255, 255)"><i class="fas fa-stop"></i> Arrêter</span> | `fbx-danger` | Arrêter (VM, téléchargements, session WPS) |
+| <span style="display:inline-block;padding:4px 12px;border-radius:4px;font-size:13px;background:rgb(190, 0, 0);border:1px solid rgb(190, 0, 0);color:rgb(255, 255, 255)"><i class="fas fa-stop"></i> Arrêter</span> | `fbx-danger` | Arrêter (VM, téléchargements, session WPS), vider le journal d'appels, effacer tous les messages vocaux |
 | <span style="display:inline-block;padding:4px 12px;border-radius:4px;font-size:13px;background:rgb(190, 0, 0);border:1px solid rgb(190, 0, 0);color:rgb(255, 255, 255)"><i class="fas fa-user-lock"></i> Bloquer</span> | `fbx-block` | Bloquer (contrôle parental) |
-| <span style="display:inline-block;padding:4px 12px;border-radius:4px;font-size:13px;background:rgb(240, 173, 78);border:1px solid rgb(240, 173, 78);color:rgb(255, 255, 255)"><i class="fas fa-trash"></i> Vider le journal d'appels</span> | `fbx-warning` | Redémarrer (Freebox, VM), vider le journal d'appels, effacer tous les messages vocaux |
+| <span style="display:inline-block;padding:4px 12px;border-radius:4px;font-size:13px;background:rgb(240, 173, 78);border:1px solid rgb(240, 173, 78);color:rgb(255, 255, 255)"><i class="fas fa-sync"></i> Redémarrer</span> | `fbx-warning` | Redémarrer (Freebox, VM) |
 
 > Le rouge du bouton "Arrêter" est celui du thème Jeedom : un peu différent en thème sombre (`rgb(185, 58, 62)`).
 
@@ -63,9 +63,9 @@ Le widget est construit à partir de la classe **`fbx-widget`** (et **`fbx-mobil
 | Curseur | `fbx-slider` | Piste fine, partie remplie en vert, valeur à droite |
 | Boutons | `fbx-buttons` | Boutons côte à côte (`fbx-vertical` : l'un sous l'autre) |
 | Bouton vert | `fbx-start`, `fbx-apply` | Démarrer, appliquer |
-| Bouton Arrêter | `fbx-danger` | Fond rouge Jeedom, texte blanc : arrêter (VM, téléchargements, session WPS) |
+| Bouton Arrêter | `fbx-danger` | Fond rouge Jeedom, texte blanc : arrêter (VM, téléchargements, session WPS), vider le journal d'appels, effacer tous les messages vocaux |
 | Bouton Bloquer | `fbx-block` | Mêmes couleurs que Arrêter : bloquer (contrôle parental) |
-| Bouton orange | `fbx-warning` | Fond orange Jeedom, texte blanc : redémarrer (Freebox, VM), vider le journal d'appels, effacer tous les messages vocaux |
+| Bouton orange | `fbx-warning` | Fond orange Jeedom, texte blanc : redémarrer (Freebox, VM) |
 | Liste dépliable | `fbx-group`, `fbx-list` | Ligne de titre cliquable puis éléments ; `fbx-new` = élément nouveau (en gras) |
 | Icône d'élément | `fbx-flag` | Coche verte (`fbx-ok`) ou croix rouge devant un élément (pauses planifiées) |
 | En attente | `fbx-wait` | Commande envoyée, en attente de la réponse de la Freebox |
@@ -80,6 +80,19 @@ Le widget est construit à partir de la classe **`fbx-widget`** (et **`fbx-mobil
 | Nom | `fbxNet-name` | Deux lignes au plus |
 | Adresse IP | `fbxNet-ip` | En italique, sous le nom |
 | Clic | `fbxNet-click` | Dashboard : ouvre la fenêtre Outil réseau |
+| Catégorie | `fbxNet-cat-…` | Catégorie de l'appareil donnée par la Freebox, voir le tableau ci-dessous |
+
+Chaque tuile porte une classe avec la catégorie de l'appareil :
+
+| Classe | Catégorie | Types d'appareils |
+| --- | --- | --- |
+| `fbxNet-cat-personal_device` | Ordinateurs et appareils mobiles | Ordinateur, Laptop, Smartphone, Tablette, Montre connectée |
+| `fbxNet-cat-multimedia` | Multimédia | Console, Télévision, Périphérique multimédia |
+| `fbxNet-cat-network` | Réseau | Imprimante, NAS, Périphérique réseau, Téléphone IP |
+| `fbxNet-cat-home` | Maison | Caméra, Éclairage, Prise connectée, Électroménager, Système thermique, Volet |
+| `fbxNet-cat-other` | Autres | Autre, Véhicule connecté |
+
+> Les Freebox (Player, HD, Mini, Delta) n'ont pas de catégorie : leur tuile n'a pas de classe `fbxNet-cat-…`.
 
 ## Les variables CSS
 
@@ -139,6 +152,12 @@ Les règles ci-dessous sont à copier dans **Réglages → Système → Personna
 ```css
 .eqLogic-widget .cmds:has(.fbxNet-tile) { grid-template-columns: repeat(auto-fill, 100px); }
 .fbxNet-card { width: 100px; height: 110px; }
+```
+
+- **Tuiles réseau : bordure bleue pour les appareils de la maison connectés**
+
+```css
+.fbxNet-cat-home.fbxNet-on .fbxNet-card { border-color: rgb(80, 140, 220); }
 ```
 
 - **Planning Wifi : veille en gris au lieu du rouge**
