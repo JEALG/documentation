@@ -28,7 +28,7 @@ EN COURS
 - **Nouveautés**
   - **Widgets dédiés (Dashboard et mobile) :**
     - Nouveau widget pour les équipements Gestion réseau, Partages réseau, Système, Freebox débits, Wifi, Téléphone, Téléchargements, Afficheur LCD, Disques, Contrôle parental et VM
-    - Option "Template de widget" sur la page de l'équipement, activée par défaut : la même case que dans la configuration avancée de l'équipement. La décocher pour revenir au widget standard de Jeedom
+    - Widget dédié activé par défaut. Pour revenir au widget standard de Jeedom : décocher "Template de widget" dans la configuration avancée de l'équipement
     - Actions réservées aux administrateurs, widget en lecture seule pour les autres
     - Une commande masquée n'est pas affichée dans le widget
   - **Gestion réseau :**
