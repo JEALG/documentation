@@ -4,4 +4,6 @@
 
 ## Preguntas frecuentes
 
-> De momento no hay información: aún no hay preguntas frecuentes sobre este complemento.
+- ¿Cómo se pueden cambiar los colores o el diseño de los widgets?
+
+> Para cambiar los colores o el diseño del widget, los mosaicos de los dispositivos y las ventanas: [Documentación CSS]({{site.baseurl}}/plugin-freebox_os/fr_FR/css)
