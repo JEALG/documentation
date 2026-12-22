@@ -1,0 +1,30 @@
+{%- comment -%}
+Tableau des plugins de la page d'accueil, construit à partir de _data/plugins.yml.
+Paramètres : lang (fr_FR, en_US...), tiers ("false" = mes plugins, "true" = plugins tiers).
+Liens affichés : pages marquées accueil: true, avec le lien Market après le premier.
+{%- endcomment -%}
+{%- assign lang = include.lang | default: "fr_FR" -%}
+<table>
+{%- for p in site.data.plugins.plugins -%}
+{%- assign tiers = p.tiers | default: false | append: "" -%}
+{%- if tiers == include.tiers %}
+	<tr>
+		<td><img src="{{ site.baseurl }}/plugin-{{ p.id }}/{{ site.img }}/{{ p.logo }}" class="pluginLogo" width="100" /></td>
+		<td>{{ p.name }}</td>
+		<td>{{ p.description[lang] | default: p.description.fr_FR }}</td>
+		<td>
+{%- assign first = true -%}
+{%- for key in p.pages -%}
+{%- assign pg = site.data.plugins.pages[key] -%}
+{%- if pg.accueil -%}
+{%- unless first %}<br/>{% endunless -%}
+<a href="{{ site.baseurl }}/plugin-{{ p.id }}/{{ pg.path | replace: '#LANG#', lang }}">{{ pg[lang] | default: pg.fr_FR }}</a>
+{%- if first %}<br/><a href="{{ site.plugin }}{{ p.market_id }}" target="_blank">Market</a>{% endif -%}
+{%- assign first = false -%}
+{%- endif -%}
+{%- endfor -%}
+		</td>
+	</tr>
+{%- endif -%}
+{%- endfor %}
+</table>

@@ -1,0 +1,113 @@
+# Liste des plugins et de leurs pages : seul endroit à modifier pour ajouter un plugin ou une page.
+# Sert à construire :
+#   - le menu de gauche (js/menu.js, généré par Jekyll) ;
+#   - les tableaux de la page d'accueil (_includes/plugins-table.html, utilisé par index/fr_FR/index.md et index/en_US/index.md).
+# Les libellés en_US sont facultatifs : sans eux, le libellé fr_FR est utilisé.
+
+# Types de pages : chemin dans le dossier du plugin (#LANG# = langue de la page), icône du menu, libellés,
+# accueil: true = lien aussi affiché dans le tableau de la page d'accueil
+pages:
+  index:
+    path: "#LANG#/index"
+    icon: "fas fa-book"
+    fr_FR: "Documentation"
+    accueil: true
+  changelog:
+    path: "#LANG#/changelog"
+    icon: "fas fa-edit"
+    fr_FR: "Changelog"
+    accueil: true
+  exemple:
+    path: "#LANG#/exemple"
+    icon: "fas fa-paint-brush"
+    fr_FR: "Exemples"
+    en_US: "Examples"
+  faq:
+    path: "#LANG#/faq"
+    icon: "fas fa-question"
+    fr_FR: "FAQ"
+  troubleshotting:
+    path: "#LANG#/troubleshotting"
+    icon: "fas fa-life-ring"
+    fr_FR: "Troubleshotting"
+  css:
+    path: "#LANG#/css"
+    icon: "fab fa-css3-alt"
+    fr_FR: "Documentation CSS"
+    accueil: true
+  beta_doc:
+    path: "beta/#LANG#/doc"
+    icon: "fas fa-book"
+    fr_FR: "Documentation BETA"
+  beta_changelog:
+    path: "beta/#LANG#/changelog"
+    icon: "fas fa-edit"
+    fr_FR: "Changelog BETA"
+    accueil: true
+
+# Plugins, dans l'ordre d'affichage : id = dossier plugin-<id>, menu = titre du groupe dans le menu,
+# logo = image dans plugin-<id>/images, tiers: true = partie "Les Plugins Tiers" (après un séparateur dans le menu),
+# pages = types de pages ci-dessus, dans l'ordre du menu
+plugins:
+  - id: freebox_os
+    name: "Freebox OS"
+    menu:
+      fr_FR: "Plugin Freebox_OS"
+    logo: "Freebox_OS_icon.png"
+    market_id: 1666
+    description:
+      fr_FR: "Ce plugin permet de récupérer les informations disponibles sur les box Freebox Révolution/Delta/Pop/Ultra.<br/>Pour les Freebox Delta, il permet aussi de récupérer les équipements connectés (Domotique).<br/>Compatible V4 et Debian Buster (11/12)"
+    pages: [index, changelog, faq, troubleshotting, css, beta_doc, beta_changelog]
+
+  - id: horoscope
+    name: "Horoscope"
+    menu:
+      fr_FR: "Plugin Horoscope"
+    logo: "horoscope_icon.png"
+    market_id: 2727
+    description:
+      fr_FR: "Plugin permettant de générer une phrase (selon différents thèmes) tous les jours en fonction des différents signes astrologiques. Très sympa pour donner l'horoscope le matin à une personne via TTS (par exemple avec la caméra Netatmo qui reconnaît les visages) ou par SMS.<br/>Compatible V4 et Debian Buster (11/12)"
+    pages: [index, changelog, exemple, faq, troubleshotting, beta_changelog]
+
+  - id: rosee
+    name: "Rosée - Givre - Tendance"
+    menu:
+      fr_FR: "Plugin Rosée"
+      en_US: "Plugin Rosee"
+    logo: "rosee_icon.png"
+    market_id: 1653
+    description:
+      fr_FR: "Plugin permettant de calculer : le point de rosée, le point de givrage, l'humidité absolue et la tendance météo.<br/>Le point de givrage et l'alerte ne sont calculés que si la température est inférieure à 5°C.<br/>Compatible V4 et Debian Buster (11/12)"
+    pages: [index, changelog, exemple, faq, troubleshotting, beta_changelog]
+
+  - id: temperature
+    name: "Température"
+    menu:
+      fr_FR: "Plugin Température"
+      en_US: "Plugin Temperature"
+    logo: "temperature_icon.png"
+    market_id: 2778
+    description:
+      fr_FR: "Ce plugin permet de calculer l'effet du vent sur la température ressentie, windchill (plutôt lorsque les températures sont basses), ainsi que l'effet d'inconfort provoqué par le taux d'humidité lorsque les températures sont élevées (humidex).<br/>Compatible V4 et Debian Buster (11/12)"
+    pages: [index, changelog, faq, troubleshotting, beta_changelog]
+
+  - id: tendance_baro
+    name: "Tendance Baro"
+    menu:
+      fr_FR: "Plugin Tendance Baro"
+    logo: "baro_icon.png"
+    market_id: 2405
+    description:
+      fr_FR: "Ce plugin permet de calculer la tendance météo à venir en se basant sur les évolutions de la pression atmosphérique des dernières heures.<br/>Compatible V4 et Debian Buster (11/12)"
+    pages: [index, changelog, faq, troubleshotting, beta_doc, beta_changelog]
+
+  - id: metar_infos
+    name: "METAR/TAF Infos Météo Aéroports"
+    menu:
+      fr_FR: "Plugin METAR"
+    logo: "metar_infos_icon.png"
+    market_id: 2342
+    tiers: true
+    description:
+      fr_FR: "Plugin pour recevoir les observations météo des aéroports (METAR) ainsi que les prévisions (TAF).<br/>Compatible V4 et Debian Buster (11/12)"
+    pages: [index, changelog, exemple, faq, troubleshotting, beta_changelog]
