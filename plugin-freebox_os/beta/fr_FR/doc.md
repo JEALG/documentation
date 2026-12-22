@@ -169,6 +169,8 @@ Certains droits d'accès supplémentaires sont nécessaires pour l'utilisation d
 
 Cliquer sur le bouton **_Scan équipements standards_**, le plugin va créer les différents équipements standards de la Freebox.
 
+> Un widget dédié est disponible pour chaque équipement (option **"Widget dédié"** de la page de l'équipement). Pour changer ses couleurs ou sa présentation : [Documentation CSS]({{site.baseurl}}/plugin-freebox_os/fr_FR/css)
+
 <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/recherche_systeme.png" alt="Recherche des équipements systèmes" width="60" /></p>
 
 Les équipements et les commandes suivants vont être créés :
@@ -294,6 +296,8 @@ Cet équipement permet, pour chaque appareil du réseau, de :
 ### Le widget
 
 Un widget dédié est disponible sur le Dashboard et sur le mobile. Il est activé par défaut et peut être désactivé avec l'option **"Widget dédié"** de la page de l'équipement.
+
+> Pour changer les couleurs ou la présentation du widget, des tuiles des appareils et des fenêtres : [Documentation CSS]({{site.baseurl}}/plugin-freebox_os/fr_FR/css)
 
 - **Appareil** : rechercher l'appareil par son nom, son adresse MAC ou son adresse IP, puis le choisir dans la liste
   > Les informations de l'appareil sont lues en direct : connexion, adresse MAC, IP, IP fixe, profil du contrôle parental et liste du filtrage MAC

@@ -27,7 +27,7 @@ EN COURS
 
 - **Nouveautés**
   - **Widgets dédiés (Dashboard et mobile) :**
-    - Nouveau widget pour les équipements Gestion réseau, Partages réseau, Système, Freebox débits, Wifi, Téléphone, Téléchargements, Afficheur LCD, Disques et Contrôle parental
+    - Nouveau widget pour les équipements Gestion réseau, Partages réseau, Système, Freebox débits, Wifi, Téléphone, Téléchargements, Afficheur LCD, Disques, Contrôle parental et VM
     - Option "Widget dédié" sur la page de l'équipement, activée par défaut. La décocher pour revenir au widget standard de Jeedom
     - Actions réservées aux administrateurs, widget en lecture seule pour les autres
     - Une commande masquée n'est pas affichée dans le widget
@@ -96,6 +96,8 @@ EN COURS
     - Les valeurs "faux" des options DHCP s'affichaient vides au lieu de 0
   - **Téléchargements :**
     - Les statistiques ne se mettaient plus à jour
+  - **VM :**
+    - La commande Rafraîchir ne mettait pas à jour l'équipement
   - **Gestion des ports :**
     - Le protocole (TCP/UDP) de chaque redirection ne s'affichait pas correctement
     - Les redirections pouvaient apparaître en double quand on rechargeait le tableau

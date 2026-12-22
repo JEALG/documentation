@@ -28,6 +28,12 @@ var docMenu = [
 				en_US: "Troubleshotting"
 			},
 			{
+				link: "/documentation/plugin-freebox_os/#LANG#/css",
+				icon: "fab fa-css3-alt",
+				fr_FR: "Documentation CSS",
+				en_US: "Documentation CSS"
+			},
+			{
 				link: "/documentation/plugin-freebox_os/beta/#LANG#/doc",
 				icon: "fas fa-book",
 				fr_FR: "Documentation-BETA",
