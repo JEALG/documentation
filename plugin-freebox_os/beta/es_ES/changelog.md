@@ -27,13 +27,12 @@ EN CURSO
 
 - **Novedades**
   - **Widgets específicos (panel de control y móvil):**
-    - Nuevo widget para los equipos de gestión de red, recursos compartidos de red, sistema, velocidades de Freebox, wifi, teléfono, descargas, pantalla LCD, discos y control parental
+    - Nuevo widget para los equipos de gestión de red, recursos compartidos de red, sistema, velocidades de Freebox, wifi, teléfono, descargas, pantalla LCD, discos, control parental y VM
     - Opción «Widget específico» en la página del dispositivo, activada por defecto. Desmarca esta casilla para volver al widget estándar de Jeedom.
     - Acciones reservadas a los administradores; widget de solo lectura para el resto de usuarios
     - Un comando oculto no se muestra en el widget
   - **Gestión de redes:**
     - <span style="color:red"><b>Comandos de información eliminados</b>: las opciones (dispositivo, tipo, método, IP, nombre, comentario, perfil) ya no se guardan en los comandos de información. Hay que adaptar los escenarios que leían estos comandos.</span>
-    - <span style="color:red"><b>Opciones DHCP</b>: los comandos «On» pasan a ser «Conmutar» (mismo ID, pero invierten el estado en lugar de activarlo). Se eliminan los comandos «Off». Hay que comprobar los escenarios que los utilizaban.</span>
     - <span style="color:red"><b>Acciones agrupadas</b>: «Añadir/Modificar lista blanca», «Añadir/Modificar lista negra» y «Eliminar lista negra/blanca» se sustituyen por «Filtrado MAC: Añadir/Eliminar/Cambiar de lista», con el nuevo comando «Selección del filtrado MAC». Los escenarios que las utilizaban deben adaptarse.</span>
     - <span style="color:red"><b>IP fija</b>: «Añadir IP fija», «Modificar IP del equipo» y «Eliminar IP fija» se sustituyen por «IP fija: Añadir / Eliminar / Modificar». Los valores anteriores siguen siendo válidos en los escenarios. Para eliminar la IP fija, envía «none» en «Selección de IP».</span>
     - <span style="color:red"><b>Tipo de dispositivo</b>: «Modificar el tipo de dispositivo» pasa a ser «Modificar el nombre/tipo del dispositivo» y se elimina «Modificar el tipo de dispositivo/IP»: el tipo se selecciona en cada acción. Los valores anteriores siguen siendo válidos en los escenarios.</span>
@@ -96,6 +95,8 @@ EN CURSO
     - Los valores «falsos» de las opciones DHCP se mostraban vacíos en lugar de 0
   - **Descargas:**
     - Las estadísticas ya no se actualizaban
+  - **VM:**
+    - El comando «Actualizar» no actualizaba el equipo
   - **Gestión de puertos:**
     - El protocolo (TCP/UDP) de cada redirección no se mostraba correctamente
     - Las redirecciones podían aparecer por duplicado al recargar la tabla

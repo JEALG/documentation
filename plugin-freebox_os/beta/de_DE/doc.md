@@ -169,6 +169,8 @@ Für die Nutzung des Plugins sind bestimmte zusätzliche Zugriffsrechte erforder
 
 Klicken Sie auf die Schaltfläche **_Standardgeräte scannen_**. Das Plugin erstellt daraufhin die verschiedenen Standardgeräte der Freebox.
 
+> Für jedes Gerät steht ein eigenes Widget zur Verfügung (Option **„Eigenes Widget“** auf der Geräteseite). So ändern Sie die Farben oder das Layout: [CSS-Dokumentation]({{site.baseurl}}/plugin-freebox_os/fr_FR/css)
+
 <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/recherche_systeme.png" alt="Suche nach Systemgeräten" width="60" /></p>
 
 Die folgenden Geräte und Steuerungen werden angelegt:
@@ -295,6 +297,8 @@ Mit dieser Anlage ist es für jedes Gerät im Netzwerk möglich, Folgendes zu tu
 
 Ein spezielles Widget ist auf dem Dashboard und auf dem Smartphone verfügbar. Es ist standardmäßig aktiviert und kann über die Option **„Spezielles Widget“** auf der Geräteseite deaktiviert werden.
 
+> So ändern Sie die Farben oder das Erscheinungsbild des Widgets, der Geräte-Kacheln und der Fenster: [CSS-Dokumentation]({{site.baseurl}}/plugin-freebox_os/fr_FR/css)
+
 - **Gerät**: Suchen Sie das Gerät anhand seines Namens, seiner MAC-Adresse oder seiner IP-Adresse und wählen Sie es anschließend aus der Liste aus.
   > Die Geräteinformationen werden in Echtzeit angezeigt: Verbindung, MAC-Adresse, IP-Adresse, feste IP-Adresse, Kindersicherungsprofil und MAC-Filterliste
 - **Aktion**: Wählen Sie die Aktion aus. Die relevanten Felder werden angezeigt und sind bereits mit den aktuellen Werten des Geräts vorbelegt.
@@ -337,7 +341,7 @@ Alle Aktionen werden auf die gleiche Weise ausgeführt (Szenarien oder Gerätest
 
 ### DHCP-Optionen
 
-Jede DHCP-Option verfügt über einen Info-Befehl (**Status …**) und einen Aktionsbefehl **… Umschalten**, der den aktuellen Status umkehrt:
+Jede DHCP-Option verfügt über einen Info-Befehl (**Status …**) und zwei Aktionsbefehle **… Ein** und **… Aus**, um sie zu aktivieren oder zu deaktivieren:
 
 > - DHCP – Zuweisung einer festen IP-Adresse pro Gerät
 > - DHCP: Broadcast-Antwort erzwingen

@@ -169,6 +169,8 @@ Para utilizar el complemento se necesitan algunos derechos de acceso adicionales
 
 Haz clic en el botón **_Escanear equipos estándar_**; el complemento creará los distintos equipos estándar de la Freebox.
 
+> Hay un widget específico disponible para cada dispositivo (opción **«Widget específico»** en la página del dispositivo). Para cambiar sus colores o su diseño: [Documentación CSS]({{site.baseurl}}/plugin-freebox_os/fr_FR/css)
+
 <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/recherche_systeme.png" alt="Búsqueda de equipos del sistema" width="60" /></p>
 
 Se van a crear los siguientes dispositivos y controles:
@@ -295,6 +297,8 @@ Este equipo permite, para cada dispositivo de la red:
 
 Hay un widget específico disponible en el panel de control y en el móvil. Está activado por defecto y se puede desactivar mediante la opción **«Widget específico»** de la página del dispositivo.
 
+> Para cambiar los colores o el diseño del widget, los mosaicos de los dispositivos y las ventanas: [Documentación CSS]({{site.baseurl}}/plugin-freebox_os/fr_FR/css)
+
 - **Dispositivo**: busca el dispositivo por su nombre, su dirección MAC o su dirección IP y, a continuación, selecciónalo de la lista
   > La información del dispositivo se lee en tiempo real: conexión, dirección MAC, IP, IP fija, perfil de control parental y lista de filtrado MAC
 - **Acción**: selecciona la acción; se mostrarán los campos pertinentes, rellenados previamente con los valores actuales del dispositivo
@@ -337,7 +341,7 @@ Todas las acciones se realizan de la misma manera (escenarios o controles de los
 
 ### Las opciones de DHCP
 
-Cada opción DHCP tiene un comando «info» (**Estado…**) y un comando de acción **… Cambiar**, que invierte el estado actual:
+Cada opción DHCP tiene un comando de información (**Estado…**) y dos comandos de acción **… On** y **… Off**, para activarla o desactivarla:
 
 > - DHCP: asignación de una dirección IP fija por dispositivo
 > - DHCP: Forzar la respuesta mediante difusión

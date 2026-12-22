@@ -27,13 +27,12 @@ IN ARBEIT
 
 - **Neuheiten**
   - **Spezielle Widgets (Dashboard und Mobilgeräte):**
-    - Neues Widget für die Bereiche Netzwerkverwaltung, Netzwerkfreigaben, System, Freebox-Übertragungsraten, WLAN, Telefon, Downloads, LCD-Anzeige, Festplatten und Kindersicherung
+    - Neues Widget für die Bereiche Netzwerkverwaltung, Netzwerkfreigaben, System, Freebox-Übertragungsraten, WLAN, Telefon, Downloads, LCD-Anzeige, Festplatten, Kindersicherung und VM
     - Option „Spezielles Widget“ auf der Geräteseite, standardmäßig aktiviert. Deaktivieren Sie diese Option, um zum Standard-Widget von Jeedom zurückzukehren.
     - Aktionen nur für Administratoren, Widget im schreibgeschützten Modus für alle anderen
     - Ein ausgeblendeter Befehl wird im Widget nicht angezeigt
   - **Netzwerkverwaltung:**
     - <span style="color:red"><b>Info-Befehle entfernt</b>: Die Auswahlmöglichkeiten (Gerät, Typ, Methode, IP, Name, Kommentar, Profil) werden nicht mehr in Info-Befehlen gespeichert. Szenarien, die diese Befehle auslasen, müssen angepasst werden.</span>
-    - <span style="color:red"><b>DHCP-Optionen</b>: Die Befehle „Ein“ werden zu „Umschalten“ (gleiche ID, aber sie kehren den Status um, anstatt ihn zu aktivieren). Die Befehle „Aus“ werden entfernt. Szenarien, in denen diese verwendet wurden, müssen überprüft werden.</span>
     - <span style="color:red"><b>Gruppierte Aktionen</b>: „Whitelist hinzufügen/bearbeiten“, „Blacklist hinzufügen/bearbeiten“ und „Blacklist/Whitelist löschen“ werden durch „MAC-Filterung: Liste hinzufügen/löschen/wechseln“ ersetzt, mit dem neuen Befehl „MAC-Filterung auswählen“. Die Szenarien, in denen diese verwendet wurden, müssen angepasst werden.</span>
     - <span style="color:red"><b>Feste IP-Adresse</b>: „Feste IP-Adresse hinzufügen“, „Geräte-IP bearbeiten“ und „Feste IP-Adresse löschen“ werden durch „Feste IP-Adresse: Hinzufügen / Löschen / Bearbeiten“ ersetzt. Die alten Werte werden in den Szenarien weiterhin akzeptiert. Um die feste IP-Adresse zu löschen, senden Sie „none“ in „IP-Auswahl“.</span>
     - <span style="color:red"><b>Gerätetyp</b>: „Gerätetyp bearbeiten“ wird zu „Gerätenamen/-typ bearbeiten“ und „Gerätetyp/IP bearbeiten“ wird entfernt: Der Typ wird bei jeder Aktion ausgewählt. Die alten Werte werden in den Szenarien weiterhin akzeptiert.</span>
@@ -96,6 +95,8 @@ IN ARBEIT
     - Die Werte „false“ der DHCP-Optionen wurden leer statt als 0 angezeigt
   - **Downloads:**
     - Die Statistiken wurden nicht mehr aktualisiert
+  - **VM:**
+    - Der Befehl „Aktualisieren“ hat das Gerät nicht aktualisiert
   - **Portverwaltung:**
     - Das Protokoll (TCP/UDP) jeder Weiterleitung wurde nicht korrekt angezeigt
     - Die Weiterleitungen konnten beim Neuladen der Tabelle doppelt angezeigt werden

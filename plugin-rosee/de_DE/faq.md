@@ -2,7 +2,7 @@
 
 <img src="{{site.baseurl}}/plugin-rosee/{{site.img}}/rosee_icon.png" class="pluginLogo" width="100" />
 
-# Häufig gestellte Fragen
+## Häufig gestellte Fragen
 
 - Basiert das Plugin auf APIs von Drittanbietern?
 
