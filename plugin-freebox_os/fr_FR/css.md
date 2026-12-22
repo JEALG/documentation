@@ -8,7 +8,7 @@ Tous les styles du plugin sont regroupés dans un seul fichier : **`plugins/Free
 
 Ce fichier est utilisé par :
 
-- le **widget dédié** des équipements (Dashboard et mobile), quand l'option **Widget dédié** est cochée sur l'équipement ;
+- le **widget dédié** des équipements (Dashboard et mobile), quand l'option **Template de widget** est cochée sur l'équipement ;
 - la **tuile d'un appareil réseau** (équipements Gestion réseau / Wifi invité) ;
 - les fenêtres **Outil réseau**, **Planning** (Wifi, téléchargements) et **Pauses planifiées** (contrôle parental).
 
@@ -96,7 +96,7 @@ Chaque tuile porte une classe avec la catégorie de l'appareil :
 
 ### Le widget dédié des appareils connectés
 
-Avec l'option **"Widget dédié"**, les équipements "Appareils connectés" et "Appareils connectés Wifi Invité" regroupent les tuiles par catégorie. Les tuiles gardent les classes ci-dessus.
+Avec l'option **"Template de widget"**, les équipements "Appareils connectés" et "Appareils connectés Wifi Invité" regroupent les tuiles par catégorie. Les tuiles gardent les classes ci-dessus.
 
 | Élément | Classe | Description |
 | --- | --- | --- |

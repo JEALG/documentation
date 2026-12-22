@@ -169,7 +169,7 @@ Certains droits d'accès supplémentaires sont nécessaires pour l'utilisation d
 
 Cliquer sur le bouton **_Scan équipements standards_**, le plugin va créer les différents équipements standards de la Freebox.
 
-> Un widget dédié est disponible pour chaque équipement (option **"Widget dédié"** de la page de l'équipement). Pour changer ses couleurs ou sa présentation : [Documentation CSS]({{site.baseurl}}/plugin-freebox_os/fr_FR/css)
+> Un widget dédié est disponible pour chaque équipement (option **"Template de widget"** de la page de l'équipement). Pour changer ses couleurs ou sa présentation : [Documentation CSS]({{site.baseurl}}/plugin-freebox_os/fr_FR/css)
 
 <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/recherche_systeme.png" alt="Recherche des équipements systèmes" width="60" /></p>
 
@@ -275,7 +275,7 @@ Cliquer sur le bouton **_Scan Contrôle parental_**, le plugin va créer les dif
 
 ### Le widget des appareils connectés
 
-Les équipements "Appareils connectés" et "Appareils connectés Wifi Invité" ont un widget dédié sur le Dashboard et sur le mobile. Il est activé par défaut et peut être désactivé avec l'option **"Widget dédié"** de la page de l'équipement.
+Les équipements "Appareils connectés" et "Appareils connectés Wifi Invité" ont un widget dédié sur le Dashboard et sur le mobile. Il est activé par défaut et peut être désactivé avec l'option **"Template de widget"** de la page de l'équipement.
 
 > - Les appareils sont regroupés par catégorie (Ordinateurs et appareils mobiles, Réseau, Multimédia, Maison, Autres), avec le nombre d'appareils connectés
 > - Seuls les appareils dont la commande est affichée apparaissent. Avec l'option **"Afficher uniquement les connectés"**, les appareils déconnectés sont masqués mais restent comptés dans le total de leur catégorie
@@ -296,7 +296,7 @@ Cet équipement permet, pour chaque appareil du réseau, de :
 
 ### Le widget
 
-Un widget dédié est disponible sur le Dashboard et sur le mobile. Il est activé par défaut et peut être désactivé avec l'option **"Widget dédié"** de la page de l'équipement.
+Un widget dédié est disponible sur le Dashboard et sur le mobile. Il est activé par défaut et peut être désactivé avec l'option **"Template de widget"** de la page de l'équipement.
 
 > Pour changer les couleurs ou la présentation du widget, des tuiles des appareils et des fenêtres : [Documentation CSS]({{site.baseurl}}/plugin-freebox_os/fr_FR/css)
 
