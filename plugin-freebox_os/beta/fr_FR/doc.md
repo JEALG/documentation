@@ -52,6 +52,8 @@ Dans la fenêtre ci-dessous, il est possible de modifier
 - **IP Freebox** : Adresse de connexion de la Freebox _(par défaut : maFreebox.Freebox.fr)_
 - **Nom de l'équipement connecté** : Le nom de la Jeedom (ce champ est verrouillé)
 - **Ajouter automatiquement les équipements détectés dans :** : Indiquer la pièce par défaut
+- **Créer l'équipement Air Média** : si la case est cochée, l'équipement Air Média est créé lors de la recherche des équipements _(par défaut : non cochée, cochée lors de la mise à jour si l'équipement Air Média existe déjà)_
+  > Le fonctionnement d'AirMedia est vraiment aléatoire : il dépend du player, et beaucoup refusent l'envoi de la Freebox (en particulier les appareils Apple). Voir la FAQ.
 - Il est possible de cliquer sur le bouton **Reset configuration** pour avoir les paramètres par défaut
   > - Récupère le **Nom de votre Jeedom** si celui a changé depuis le dernier appairage
   > - Remet les valeurs par défaut pour :
@@ -181,9 +183,11 @@ Les équipements et les commandes suivants vont être créés :
   - Cacher la clef Wifi
   - Gestion des bandeaux luminieux (si la box est compatible)
   - Eteindre la LED (si la box est compatible)
-- **Air Média**
-  - Choix du Player actuel 
+- **Air Média** (seulement si l'option **Créer l'équipement Air Média** est cochée dans les réglages)
+  - Choix du player et du type de média (photo, vidéo) pris en charge par ce player
+  - URL de la vidéo ou chemin de la photo sur la Freebox, mot de passe du player s'il est protégé
   - AirMedia Start / Stop
+  - Serveur AirMedia de la Freebox : état, activation / désactivation, mot de passe
 - **Appareils connectés** et **Appareils connectés Wifi Invité**
   - Ensemble des appareils connectés à la Freebox
   - Possibilité d'utiliser la commande **_Wake on LAN_** (uniquement par scénario)
@@ -345,7 +349,7 @@ Toutes les actions se font de la même façon (scénario ou commandes de l'équi
 Chaque option DHCP a une commande info (**Etat …**) et deux commandes action **… On** et **… Off**, pour l'activer ou la désactiver :
 
 > - DHCP Assignation IP fixe par machine
-> - DHCP Forcer la réponse en brodcast
+> - DHCP Forcer la réponse en broadcast
 > - DHCP Ignorer les requêtes hors de la plage
 
 L'équipement affiche aussi la plage d'adresses du DHCP (**Début plage adresse IP**, **Fin plage adresse IP**), la passerelle (**Gateway IP**) et le nombre d'IP fixes (**Baux statiques**).

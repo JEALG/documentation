@@ -193,8 +193,6 @@
       - Allumer le player avec la dernière chaine ouverte
 - Possibilité de redémarrer le player
 
-> [Merci a ce site](https://github.com/Aymkdn/assistant-freebox-cloud/wiki/Player-API)
-> [Merci a cette issue](https://github.com/JEALG/Jeedom-Freebox_OS/issues/446)
 > **ATTENTION : IL FAUT RELANCER UNE RECHERCHE DES EQUIPEMENTS STANDARDS**
 > **Les nouvelles commandes sont créées uniquement si le player est joignable**
  **Il faut absolument que le Player soit sous tension et pas en veille prolongée (Révolution) lors de la recherche**
@@ -211,8 +209,6 @@
 - **Global**
 - Amélioration mise à jour requête sur la Freebox
 - Amélioration retour info d'erreur de requête
-
-> [Merci a cette issue](https://github.com/JEALG/Jeedom-Freebox_OS/issues/446)
 
 ## 09/02/2025
 
@@ -277,7 +273,7 @@
 
 - **Afficheur LCD**
 - Correction commande off pour l'orientation
-- Correction de la commande Lumininosité écran
+- Correction de la commande Luminosité écran
 - Ajout gestion Freebox Ultra Edition 25
 - Correction de la valeur de la position du texte pour l'afficheur
 

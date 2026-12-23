@@ -60,6 +60,7 @@ Le widget est construit à partir de la classe **`fbx-widget`** (et **`fbx-mobil
 | Barre | `fbx-bar` | Barre sous une ligne (débits, disques) ; `fbx-up` = bleu, `fbx-warn` = orange, `fbx-full` = rouge |
 | Interrupteur | `fbx-switch` | Libellé à gauche, bascule à droite : icône `fa-toggle-on` (verte, `icon_green`) si activé, `fa-toggle-off` (grise) si désactivé |
 | Ligne avec contrôle | `fbx-line` | Liste de choix ou curseur à droite |
+| Drapeau de la langue | `fbx-langflag` | Drapeau de la langue choisie devant la liste "Langue" (Système) : image `img` |
 | Curseur | `fbx-slider` | Piste fine, partie remplie en vert, valeur à droite |
 | Boutons | `fbx-buttons` | Boutons côte à côte (`fbx-vertical` : l'un sous l'autre) |
 | Bouton vert | `fbx-start`, `fbx-apply` | Démarrer, appliquer |

@@ -26,11 +26,13 @@ EN COURS
   - Debian Mini : 12
 
 - **Nouveautés**
+  - **Mise à jour du plugin :** plus rapide. Les modifications des équipements sont faites environ 2 min après la fin de la mise à jour, par le cron FreeboxUpdate qui est supprimé une fois terminé
   - **Widgets dédiés (Dashboard et mobile) :**
-    - Nouveau widget pour les équipements Gestion réseau, Partages réseau, Système, Freebox débits, Wifi, Téléphone, Téléchargements, Afficheur LCD, Disques, Contrôle parental et VM
+    - Nouveau widget pour les équipements Gestion réseau, Partages réseau, Système, Freebox débits, Wifi, Téléphone, Téléchargements, Afficheur LCD, Disques, Contrôle parental, VM et Air Média
     - Widget dédié activé par défaut. Pour revenir au widget standard de Jeedom : décocher "Template de widget" dans la configuration avancée de l'équipement
     - Actions réservées aux administrateurs, widget en lecture seule pour les autres
     - Une commande masquée n'est pas affichée dans le widget
+    - Dashboard : un clic sur la valeur d'une commande historisée ouvre la fenêtre Historique de Jeedom
   - **Gestion réseau :**
     - <span style="color:red"><b>Commandes info supprimées</b> : les choix (appareil, type, méthode, IP, nom, commentaire, profil) ne sont plus enregistrés dans des commandes info. Les scénarios qui lisaient ces commandes sont à adapter.</span>
     - <span style="color:red"><b>Actions regroupées</b> : "Ajouter / Modifier Liste Blanche", "Ajouter / Modifier Liste Noire" et "Supprimer Liste Noire / Blanche" sont remplacées par "Filtrage MAC : Ajouter / Supprimer / Changer de liste", avec la nouvelle commande "Sélection du filtrage MAC". Les scénarios qui les utilisaient sont à adapter.</span>
@@ -88,12 +90,32 @@ EN COURS
     - Nouvelles commandes masquées par défaut : "cloud-init" (activé ou non), "Chemin du disque" et "Chemin du CD-ROM"
     - Les boutons du widget dédié sont réservés aux administrateurs. Nouvelle option de l'équipement "Contrôle de la VM" : "Autoriser les non-administrateurs"
     - Correction : la commande "OS" n'était jamais mise à jour
+  - **Afficheur LCD :**
+    - Planning du bandeau LED (boxes avec bandeau LED) : activation, prochain changement et bouton "Planning LED" dans le widget pour modifier la grille de la semaine
+    - Économiseur d'écran (toujours allumé, activé, activé la nuit) sur les boxes qui le proposent
+  - **Air Média :**
+    - Nouvelle option **Créer l'équipement Air Média** dans les réglages de l'assistant (fonctionnement d'AirMedia aléatoire selon les players) : non cochée pour une nouvelle installation, cochée lors de la mise à jour si l'équipement Air Média existe déjà. Non cochée, la recherche des équipements ne crée plus l'équipement Air Média
+    - <span style="color:red"><b>Commandes info supprimées</b> : les choix (player, média, URL, mot de passe) ne sont plus enregistrés dans des commandes info. Les scénarios qui lisaient ces commandes sont à adapter.</span>
+    - Widget : choix du player et du média (types pris en charge par le player choisi), URL de la vidéo ou chemin de la photo, mot de passe (players protégés seulement), boutons Lecture et Arrêt. Les choix sont envoyés à la box au clic sur Lecture ou Arrêt
+    - "Choix du Media" ne propose que les types acceptés par la Freebox pour un envoi (photo, vidéo) et pris en charge par le player choisi
+    - Player qui ne lit ni photo ni vidéo (enceintes : audio refusé par la Freebox) : "Aucun média pris en charge" dans le widget
+    - Widget (Dashboard) : bouton "Choisir un fichier" à côté de l'URL, pour choisir une photo ou une vidéo sur le disque de la Freebox, ou envoyer un fichier depuis l'ordinateur ou le téléphone. Une vidéo du disque est relayée au player par Jeedom
+    - Fichier envoyé : rangé dans le dossier "Jeedom AirMedia" du disque de la Freebox, puis supprimé au clic sur Arrêt, à l'envoi d'un autre fichier ou après 3 heures. Nouvelle option de l'équipement "Taille maximale d'un fichier envoyé" (200 Mo par défaut)
+    - Photo : le chemin du fichier sur la Freebox (ex. /Disque dur/Photos/photo.jpg) peut être saisi en clair
+    - Serveur AirMedia de la Freebox : nouvelles commandes pour l'activer, le désactiver et changer son mot de passe (vide = aucun mot de passe), aussi dans le widget
 
 - **Corrections**
   - **Sécurité :**
     - Recherches d'équipements et modifications réservées aux administrateurs
   - **Système :**
     - La langue de la Freebox s'affichait en code ("ita") au lieu de son nom
+    - Les cartes d'extension (dont la carte 4G) n'étaient pas créées : la recherche recréait à leur place le dernier ventilateur
+    - Une box sans capteur de température ne créait ni ventilateurs ni cartes d'extension
+  - **Air Média :**
+    - Envoi impossible vers un player dont le nom contient un espace (ex. "Freebox Player")
+    - Le mot de passe saisi était enregistré en clair dans une commande info
+  - **Wifi :**
+    - L'arrêt du WPS ne fermait que la première session : toutes les sessions WPS ouvertes sont maintenant fermées
   - **Afficheur LCD :**
     - L'orientation 180 degrés s'affichait "280 degrés"
   - **Contrôle parental :**
@@ -105,6 +127,7 @@ EN COURS
     - Les valeurs "faux" des options DHCP s'affichaient vides au lieu de 0
   - **Téléchargements :**
     - Les statistiques ne se mettaient plus à jour
+    - Mode de téléchargement : seul le mode choisi est envoyé à la box (normal, lent, stop ou planning)
   - **VM :**
     - La commande Rafraîchir ne mettait pas à jour l'équipement
   - **Gestion des ports :**
