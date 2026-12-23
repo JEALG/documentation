@@ -211,13 +211,6 @@ body { --fbxPlanning-wifi-off: rgb(140, 140, 140); }
 .fbx-widget .fbx-switch .fa-toggle-off { color: rgb(220, 70, 60) !important; }
 ```
 
-- **Télécommande du player : touches plus hautes et écran en bleu**
-
-```css
-.fbx-widget .fbx-keys > .btn { padding: 10px 0; }
-.fbx-widget .fbx-screen.fbx-typing { color: rgb(80, 140, 220); }
-```
-
 - **Interrupteurs plus grands**
 
 ```css
