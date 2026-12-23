@@ -69,6 +69,9 @@ Le widget est construit à partir de la classe **`fbx-widget`** (et **`fbx-mobil
 | Bouton orange | `fbx-warning` | Fond orange Jeedom, texte blanc : redémarrer (Freebox, VM) |
 | Liste dépliable | `fbx-group`, `fbx-list` | Ligne de titre cliquable puis éléments ; `fbx-new` = élément nouveau (en gras) |
 | Icône d'élément | `fbx-flag` | Coche verte (`fbx-ok`) ou croix rouge devant un élément (pauses planifiées) |
+| Écran de la télécommande | `fbx-screen` | Player : numéro et nom de la chaîne au-dessus des touches ; `fbx-typing` = chiffres en cours de saisie (en vert, plus grands) |
+| Touches | `fbx-keys` | Player : grille de touches de la télécommande (chaînes, chiffres, volume, lecture), nombre de colonnes donné par la variable `--fbx-cols` ; `fbx-key-empty` = case vide |
+| Touche active | `fbx-on` | Touche à deux états activée (mute) : icône en rouge |
 | En attente | `fbx-wait` | Commande envoyée, en attente de la réponse de la Freebox |
 
 ## La tuile d'un appareil réseau
@@ -115,6 +118,7 @@ Avec le widget dédié, les équipements "Appareils connectés" et "Appareils co
 | `--contrast-color` | Jeedom | Gris du thème clair / sombre |
 | `--logo-primary-color` | Jeedom | Couleur principale du thème (bordure d'un appareil connecté, état choisi dans le planning) |
 | `--fbx-pct` | Plugin | Partie remplie d'un curseur, calculée par le widget : ne pas la modifier |
+| `--fbx-cols` | Plugin | Nombre de colonnes d'une grille de touches (télécommande du player), donné par le widget : ne pas la modifier |
 | `--fbxNet-line` | Plugin | Bordure d'une tuile réseau |
 | `--fbxNet-soft` | Plugin | Fond d'une tuile réseau |
 | `--fbxNet-hover` | Plugin | Fond d'une tuile réseau au survol |
@@ -205,6 +209,13 @@ body { --fbxPlanning-wifi-off: rgb(140, 140, 140); }
 ```css
 .fbx-widget .fbx-switch .fa-toggle-on { color: rgb(80, 140, 220) !important; }
 .fbx-widget .fbx-switch .fa-toggle-off { color: rgb(220, 70, 60) !important; }
+```
+
+- **Télécommande du player : touches plus hautes et écran en bleu**
+
+```css
+.fbx-widget .fbx-keys > .btn { padding: 10px 0; }
+.fbx-widget .fbx-screen.fbx-typing { color: rgb(80, 140, 220); }
 ```
 
 - **Interrupteurs plus grands**
