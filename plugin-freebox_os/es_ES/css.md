@@ -60,6 +60,7 @@ El widget se basa en la clase **`fbx-widget`** (y, además, en **`fbx-mobile`** 
 | Barra | `fbx-bar` | Barra debajo de una línea (caudales, discos); `fbx-up` = azul, `fbx-warn` = naranja, `fbx-full` = rojo |
 | Interruptor | `fbx-switch` | Etiqueta a la izquierda, palanca a la derecha: icono `fa-toggle-on` (verde, `icon_green`) si está activado, `fa-toggle-off` (gris) si está desactivado |
 | Línea con control | `fbx-line` | Lista desplegable o control deslizante a la derecha |
+| Bandera del idioma | `fbx-langflag` | Bandera del idioma seleccionado delante de la lista «Idioma» (Sistema): imagen `img` |
 | Control deslizante | `fbx-slider` | Línea fina, parte rellena en verde, valor a la derecha |
 | Botones | `fbx-buttons` | Botones uno al lado del otro (`fbx-vertical`: uno debajo del otro) |
 | Botón verde | `fbx-start`, `fbx-apply` | Iniciar, aplicar |
@@ -68,6 +69,9 @@ El widget se basa en la clase **`fbx-widget`** (y, además, en **`fbx-mobile`** 
 | Botón naranja | `fbx-warning` | Fondo naranja de Jeedom, texto blanco: reiniciar (Freebox, VM) |
 | Lista desplegable | `fbx-group`, `fbx-list` | Línea de título en la que se puede hacer clic y, a continuación, elementos; `fbx-new` = elemento nuevo (en negrita) |
 | Icono del elemento | `fbx-flag` | Marca verde (`fbx-ok`) o cruz roja delante de un elemento (pausas programadas) |
+| Pantalla del mando a distancia | `fbx-screen` | Reproductor: número y nombre del canal encima de las teclas; `fbx-typing` = números que se están introduciendo (en verde, más grandes) |
+| Teclas | `fbx-keys` | Reproductor: cuadrícula de teclas del mando a distancia (canales, números, volumen, reproducción), número de columnas determinado por la variable `--fbx-cols`; `fbx-key-empty` = casilla vacía |
+| Tecla activa | `fbx-on` | Tecla de dos estados activada (silencio): icono en rojo |
 | En espera | `fbx-wait` | Comando enviado, a la espera de la respuesta de la Freebox |
 
 ## La ficha de un dispositivo de red
@@ -114,6 +118,7 @@ Con el widget específico, las secciones «Dispositivos conectados» y «Disposi
 | `--contrast-color` | Jeedom | Gris del tema claro/oscuro |
 | `--logo-primary-color` | Jeedom | Color principal del tema (borde de un dispositivo conectado, estado seleccionado en la programación) |
 | `--fbx-pct` | Complemento | Parte rellenada por un control deslizante, calculada por el widget: no modificarla |
+| `--fbx-cols` | Complemento | Número de columnas de una cuadrícula de teclas (mando a distancia del reproductor), indicado por el widget: no lo modifiques |
 | `--fbxNet-line` | Complemento | Borde de un mosaico de red |
 | `--fbxNet-soft` | Complemento | Fondo de un mosaico de red |
 | `--fbxNet-hover` | Complemento | Fondo de un mosaico de red al pasar el cursor por encima |
@@ -204,6 +209,13 @@ body { --fbxPlanning-wifi-off: rgb(140, 140, 140); }
 ```css
 .fbx-widget .fbx-switch .fa-toggle-on { color: rgb(80, 140, 220) !important; }
 .fbx-widget .fbx-switch .fa-toggle-off { color: rgb(220, 70, 60) !important; }
+```
+
+- **Mando a distancia del reproductor: teclas más altas y pantalla en azul**
+
+```css
+.fbx-widget .fbx-keys > .btn { padding: 10px 0; }
+.fbx-widget .fbx-screen.fbx-typing { color: rgb(80, 140, 220); }
 ```
 
 - **Interruptores más grandes**

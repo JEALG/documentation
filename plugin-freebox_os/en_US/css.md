@@ -60,6 +60,7 @@ The widget is built using the **`fbx-widget`** class (and **`fbx-mobile`** as we
 | Bar | `fbx-bar` | Bar below a line (data rates, disks); `fbx-up` = blue, `fbx-warn` = orange, `fbx-full` = red |
 | Switch | `fbx-switch` | Label on the left, toggle on the right: `fa-toggle-on` icon (green, `icon_green`) when enabled, `fa-toggle-off` (gray) when disabled |
 | Line with control | `fbx-line` | Drop-down list or slider on the right |
+| Language flag | `fbx-langflag` | Selected language flag before the "Language" list (System): `img` image |
 | Slider | `fbx-slider` | Thin track, green-filled section, value on the right |
 | Buttons | `fbx-buttons` | Side-by-side buttons (`fbx-vertical`: one below the other) |
 | Green button | `fbx-start`, `fbx-apply` | Start, Apply |
@@ -68,6 +69,9 @@ The widget is built using the **`fbx-widget`** class (and **`fbx-mobile`** as we
 | Orange button | `fbx-warning` | Orange Jeedom background, white text: Restart (Freebox, VM) |
 | Drop-down list | `fbx-group`, `fbx-list` | Clickable title bar followed by items; `fbx-new` = new item (in bold) |
 | Item icon | `fbx-flag` | Green checkmark (`fbx-ok`) or red X in front of an item (scheduled pauses) |
+| Remote control screen | `fbx-screen` | Player: channel number and name above the buttons; `fbx-typing` = numbers being entered (in green, larger) |
+| Keys | `fbx-keys` | Player: remote control key layout (channels, numbers, volume, play), number of columns specified by the `--fbx-cols` variable; `fbx-key-empty` = empty slot |
+| Active button | `fbx-on` | Two-state button activated (mute): red icon |
 | Pending | `fbx-wait` | Command sent, waiting for a response from the Freebox |
 
 ## A network device tile
@@ -114,6 +118,7 @@ With the dedicated widget, the "Connected Devices" and "Guest Wi-Fi Connected De
 | `--contrast-color` | Jeedom | Light/Dark Theme Gray |
 | `--logo-primary-color` | Jeedom | Primary theme color (border of a connected device, selected status in the schedule) |
 | `--fbx-pct` | Plugin | Section filled by a slider, calculated by the widget: do not modify it |
+| `--fbx-cols` | Plugin | Number of columns in a button grid (player remote control), as specified by the widget: do not change this |
 | `--fbxNet-line` | Plugin | Network tile border |
 | `--fbxNet-soft` | Plugin | Network tile background |
 | `--fbxNet-hover` | Plugin | Background of a network tile on hover |
@@ -204,6 +209,13 @@ body { --fbxPlanning-wifi-off: rgb(140, 140, 140); }
 ```css
 .fbx-widget .fbx-switch .fa-toggle-on { color: rgb(80, 140, 220) !important; }
 .fbx-widget .fbx-switch .fa-toggle-off { color: rgb(220, 70, 60) !important; }
+```
+
+- **Player remote control: higher buttons and blue screen**
+
+```css
+.fbx-widget .fbx-keys > .btn { padding: 10px 0; }
+.fbx-widget .fbx-screen.fbx-typing { color: rgb(80, 140, 220); }
 ```
 
 - **Larger switches**

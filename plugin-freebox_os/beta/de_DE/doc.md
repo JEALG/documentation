@@ -52,6 +52,8 @@ Im folgenden Fenster können Sie folgende Einstellungen ändern:
 - **IP-Adresse der Freebox**: Login-Adresse der Freebox _(Standard: maFreebox.Freebox.fr)_
 - **Name des verbundenen Geräts**: Der Name des Jeedom (dieses Feld ist gesperrt)
 - **Erkannte Geräte automatisch hinzufügen in:**: Standardraum angeben
+- **Air Média-Gerät erstellen**: Wenn das Kontrollkästchen aktiviert ist, wird das Air Média-Gerät bei der Gerätesuche erstellt _(Standard: nicht aktiviert, wird bei der Aktualisierung aktiviert, wenn das Air Média-Gerät bereits vorhanden ist)_
+  > Die Funktionsweise von AirMedia ist wirklich unvorhersehbar: Sie hängt vom Player ab, und viele lehnen die Übertragung von der Freebox ab (insbesondere Apple-Geräte). Siehe FAQ.
 - Sie können auf die Schaltfläche **Konfiguration zurücksetzen** klicken, um die Standardeinstellungen wiederherzustellen.
   > - Ruft den **Namen Ihres Jeedom** ab, falls sich dieser seit der letzten Kopplung geändert hat
   > - Setzt die folgenden Werte auf die Standardwerte zurück:
@@ -181,9 +183,11 @@ Die folgenden Geräte und Steuerungen werden angelegt:
   - WLAN-Schlüssel verbergen
   - Steuerung von Lichtbändern (sofern die Box kompatibel ist)
   - LED ausschalten (sofern die Box kompatibel ist)
-- **Air Média**
-  - Auswahl des aktuellen Players
+- **Air Média** (nur wenn die Option **Air Média-Gerät erstellen** in den Einstellungen aktiviert ist)
+  - Auswahl des Players und des Medientyps (Foto, Video), der von diesem Player unterstützt wird
+  - URL des Videos oder Pfad zum Foto auf der Freebox, Passwort des Players, falls dieser geschützt ist
   - AirMedia Start/Stopp
+  - AirMedia-Server der Freebox: Status, Aktivierung/Deaktivierung, Passwort
 - **Verbundene Geräte** und **Geräte mit Gast-WLAN-Zugang**
   - Alle an die Freebox angeschlossenen Geräte
   - Möglichkeit zur Verwendung des Befehls **_Wake on LAN_** (nur im Rahmen eines Szenarios)

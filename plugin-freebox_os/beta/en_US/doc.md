@@ -52,6 +52,8 @@ In the window below, you can modify
 - **IP Freebox**: Freebox login address _(default: maFreebox.Freebox.fr)_
 - **Name of the connected device**: The name of the Jeedom (this field is locked)
 - **Automatically add detected devices to:** : Specify the default room
+- **Create Air Media device**: If this box is checked, the Air Media device is created during the device search _(default: unchecked; checked during an update if the Air Media device already exists)_
+  > AirMedia's performance is truly hit-or-miss: it depends on the player, and many devices refuse to accept the Freebox's transmission (especially Apple devices). See the FAQ.
 - You can click the **Reset configuration** button to restore the default settings
   > - Retrieves the **name of your Jeedom** if it has changed since the last pairing
   > - Restores default settings for:
@@ -181,9 +183,11 @@ The following devices and commands will be created:
   - Hide the Wi-Fi key
   - Light strip control (if the box is compatible)
   - Turn off the LED (if the box is compatible)
-- **Air Media**
-  - Select Current Player
+- **Air Media** (only if the **Create Air Media device** option is checked in the settings)
+  - Selecting the player and the type of media (photo, video) supported by that player
+  - Video URL or photo path on the Freebox, player password if it is password-protected
   - AirMedia Start/Stop
+  - Freebox AirMedia Server: Status, Enable/Disable, Password
 - **Connected Devices** and **Guest Wi-Fi Connected Devices**
   - All devices connected to the Freebox
   - Option to use the **_Wake on LAN_** command (via scenario only)

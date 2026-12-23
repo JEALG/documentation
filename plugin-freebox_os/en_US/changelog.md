@@ -193,8 +193,6 @@
       - Turn on the player with the last channel that was open
 - Option to restart the player
 
-> [Thanks to this site](https://github.com/Aymkdn/assistant-freebox-cloud/wiki/Player-API)
-> [Thanks to this issue](https://github.com/JEALG/Jeedom-Freebox_OS/issues/446)
 > **NOTE: YOU MUST RUN A NEW SEARCH FOR STANDARD DEVICES**
 > **New commands are created only if the player is reachable**
 **It is essential that the Player be powered on and not in hibernation mode (Révolution) during the search**
@@ -211,8 +209,6 @@
 - **Global**
 - Improvement, update, and request regarding the Freebox
 - Improvements to Request Error Feedback
-
-> [Thanks to this issue](https://github.com/JEALG/Jeedom-Freebox_OS/issues/446)
 
 ## 09/02/2025
 

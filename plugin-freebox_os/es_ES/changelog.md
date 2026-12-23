@@ -193,8 +193,6 @@
       - Encender el reproductor con el último canal que se estaba viendo
 - Posibilidad de reiniciar el reproductor
 
-> [Gracias a esta página web](https://github.com/Aymkdn/assistant-freebox-cloud/wiki/Player-API)
-> [Gracias a esta publicación](https://github.com/JEALG/Jeedom-Freebox_OS/issues/446)
 > **ATENCIÓN: HAY QUE VOLVER A REALIZAR UNA BÚSQUEDA DE LOS EQUIPOS ESTÁNDAR**
 > **Los nuevos comandos solo se crean si se puede contactar con el reproductor**
 **Es imprescindible que el reproductor esté encendido y no se encuentre en modo de suspensión prolongada (Révolution) durante la búsqueda**
@@ -211,8 +209,6 @@
 - **Global**
 - Mejora, actualización y solicitud de información sobre la Freebox
 - Mejora en la información de error de las solicitudes
-
-> [Gracias a esta publicación](https://github.com/JEALG/Jeedom-Freebox_OS/issues/446)
 
 ## 09/02/2025
 

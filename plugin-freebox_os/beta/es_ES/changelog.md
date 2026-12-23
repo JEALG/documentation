@@ -26,11 +26,13 @@ EN CURSO
   - Debian Mini: 12
 
 - **Novedades**
+  - **Actualización del complemento:** más rápida. Los cambios en los dispositivos se aplican aproximadamente 2 minutos después de que finalice la actualización, mediante la tarea programada FreeboxUpdate, que se elimina una vez finalizada.
   - **Widgets específicos (panel de control y móvil):**
-    - Nuevo widget para los equipos de gestión de red, recursos compartidos de red, sistema, velocidades de Freebox, wifi, teléfono, descargas, pantalla LCD, discos, control parental y VM
+    - Nuevo widget para los equipos de gestión de red, recursos compartidos de red, sistema, velocidades de Freebox, wifi, teléfono, descargas, pantalla LCD, discos, control parental, VM y Air Media
     - Widget específico activado por defecto. Para volver al widget estándar de Jeedom: desmarca «Plantilla de widget» en la configuración avanzada del dispositivo.
     - Acciones reservadas a los administradores; widget de solo lectura para el resto de usuarios
     - Un comando oculto no se muestra en el widget
+    - Panel de control: al hacer clic en el valor de un comando registrado, se abre la ventana «Historial» de Jeedom
   - **Gestión de redes:**
     - <span style="color:red"><b>Comandos de información eliminados</b>: las opciones (dispositivo, tipo, método, IP, nombre, comentario, perfil) ya no se guardan en los comandos de información. Hay que adaptar los escenarios que leían estos comandos.</span>
     - <span style="color:red"><b>Acciones agrupadas</b>: «Añadir/Modificar lista blanca», «Añadir/Modificar lista negra» y «Eliminar lista negra/blanca» se sustituyen por «Filtrado MAC: Añadir/Eliminar/Cambiar de lista», con el nuevo comando «Selección del filtrado MAC». Los escenarios que las utilizaban deben adaptarse.</span>
@@ -88,12 +90,32 @@ EN CURSO
     - Nuevos comandos ocultos por defecto: «cloud-init» (activado o no), «Ruta del disco» y «Ruta del CD-ROM»
     - Los botones del widget específico están reservados para los administradores. Nueva opción del equipo «Control de la máquina virtual»: «Permitir a los usuarios que no son administradores»
     - Corrección: el comando «OS» nunca se actualizaba
+  - **Pantalla LCD:**
+    - Programación de la banda LED (cajas con banda LED): activación, próximo cambio y botón «Programación LED» en el widget para modificar la parrilla semanal
+    - Salvapantallas (siempre encendido, activado, activado por la noche) en los decodificadores que lo ofrecen
+  - **Air Média:**
+    - Nueva opción **Crear el dispositivo Air Media** en la configuración del asistente (el funcionamiento de AirMedia puede variar según los reproductores): desmarcada para una nueva instalación, marcada durante la actualización si el dispositivo Air Media ya existe. Si está desmarcada, la búsqueda de dispositivos ya no crea el dispositivo Air Media.
+    - <span style="color:red"><b>Comandos de información eliminados</b>: las opciones (reproductor, medio, URL, contraseña) ya no se guardan en los comandos de información. Hay que adaptar los escenarios que leían estos comandos.</span>
+    - Widget: selección del reproductor y del tipo de archivo (tipos compatibles con el reproductor elegido), URL del vídeo o ruta de la foto, contraseña (solo para reproductores protegidos), botones de reproducción y parada. Las opciones se envían al decodificador al hacer clic en «Reproducir» o «Parar».
+    - «Selección de formato» solo ofrece los tipos de archivo que admite la Freebox para el envío (fotos, vídeos) y que son compatibles con el reproductor elegido
+    - Reproductor que no reproduce ni fotos ni vídeos (altavoces: el audio no es compatible con la Freebox): «No se admite ningún tipo de archivo multimedia» en el widget
+    - Widget (panel de control): botón «Seleccionar un archivo» junto a la URL, para elegir una foto o un vídeo del disco de la Freebox, o enviar un archivo desde el ordenador o el teléfono. Jeedom transmite un vídeo del disco al reproductor.
+    - Archivo enviado: se guarda en la carpeta «Jeedom AirMedia» del disco de la Freebox y, a continuación, se elimina al hacer clic en «Detener», al enviar otro archivo o transcurridas 3 horas. Nueva opción del dispositivo: «Tamaño máximo de un archivo enviado» (200 MB por defecto)
+    - Foto: la ruta del archivo en la Freebox (p. ej., /Disco duro/Fotos/foto.jpg) se puede introducir sin cifrar
+    - Servidor AirMedia de Freebox: nuevos comandos para activarlo, desactivarlo y cambiar su contraseña (vacío = sin contraseña), también en el widget
 
 - **Correcciones**
   - **Seguridad:**
     - Búsquedas de equipos y modificaciones reservadas a los administradores
   - **Sistema:**
     - El idioma de la Freebox aparecía en código («ita») en lugar de su nombre
+    - Las tarjetas de expansión (incluida la tarjeta 4G) no se creaban: la búsqueda volvía a crear en su lugar el último ventilador
+    - Una centralita sin sensor de temperatura no activaba ni ventiladores ni tarjetas de expansión
+  - **Air Média:**
+    - No es posible enviar contenido a un reproductor cuyo nombre contenga un espacio (p. ej., «Freebox Player»)
+    - La contraseña introducida se almacenaba sin cifrar en un comando «info»
+  - **Wi-Fi:**
+    - Al cerrar el WPS solo se cerraba la primera sesión: ahora se han cerrado todas las sesiones de WPS abiertas
   - **Pantalla LCD:**
     - La orientación de 180 grados se mostraba como «280 grados»
   - **Control parental:**
@@ -105,6 +127,7 @@ EN CURSO
     - Los valores «falsos» de las opciones DHCP se mostraban vacíos en lugar de 0
   - **Descargas:**
     - Las estadísticas ya no se actualizaban
+    - Modo de descarga: solo se envía a la caja el modo seleccionado (normal, lento, detener o programado)
   - **VM:**
     - El comando «Actualizar» no actualizaba el equipo
   - **Gestión de puertos:**

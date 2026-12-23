@@ -52,6 +52,8 @@ En la ventana que aparece a continuación, es posible modificar
 - **IP Freebox**: Dirección de conexión de la Freebox _(por defecto: maFreebox.Freebox.fr)_
 - **Nombre del dispositivo conectado**: El nombre del Jeedom (este campo está bloqueado)
 - **Añadir automáticamente los dispositivos detectados en:**: Indicar la habitación por defecto
+- **Crear el dispositivo Air Média**: si la casilla está marcada, el dispositivo Air Média se crea al buscar dispositivos _(por defecto: sin marcar; se marca al actualizar si el dispositivo Air Média ya existe)_
+  > El funcionamiento de AirMedia es realmente impredecible: depende del reproductor, y muchos rechazan la transmisión desde la Freebox (sobre todo los dispositivos de Apple). Consulta las preguntas frecuentes.
 - Puedes hacer clic en el botón **Restablecer configuración** para recuperar los parámetros predeterminados.
   > - Recupera el **nombre de tu Jeedom** si ha cambiado desde el último emparejamiento
   > - Restablece los valores predeterminados para:
@@ -181,9 +183,11 @@ Se van a crear los siguientes dispositivos y controles:
   - Ocultar la clave de la red Wi-Fi
   - Gestión de las tiras luminosas (si el router es compatible)
   - Apagar el LED (si el router es compatible)
-- **Air Média**
-  - Selección del reproductor actual
+- **Air Média** (solo si la opción **Crear el dispositivo Air Média** está marcada en la configuración)
+  - Selección del reproductor y del tipo de archivo multimedia (foto, vídeo) compatible con dicho reproductor
+  - URL del vídeo o ruta de la foto en la Freebox, contraseña del reproductor si está protegido
   - AirMedia Start / Stop
+  - Servidor AirMedia de la Freebox: estado, activación/desactivación, contraseña
 - **Dispositivos conectados** y **Dispositivos conectados a la red Wi-Fi para invitados**
   - Conjunto de dispositivos conectados a la Freebox
   - Posibilidad de utilizar el comando **_Wake on LAN_** (solo mediante escenarios)

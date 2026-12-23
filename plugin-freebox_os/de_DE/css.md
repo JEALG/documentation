@@ -60,6 +60,7 @@ Das Widget basiert auf der Klasse **`fbx-widget`** (und zusätzlich auf **`fbx-m
 | Balken | `fbx-bar` | Balken unter einer Linie (Durchflussmengen, Festplatten); `fbx-up` = blau, `fbx-warn` = orange, `fbx-full` = rot |
 | Schalter | `fbx-switch` | Beschriftung links, Umschalter rechts: Symbol `fa-toggle-on` (grün, `icon_green`) bei Aktivierung, `fa-toggle-off` (grau) bei Deaktivierung |
 | Zeile mit Steuerelement | `fbx-line` | Auswahlliste oder Schieberegler rechts |
+| Sprachflagge | `fbx-langflag` | Flagge der ausgewählten Sprache vor der Liste „Sprache“ (System): Bild `img` |
 | Schieberegler | `fbx-slider` | Dünne Linie, grün ausgefüllter Bereich, Wert rechts |
 | Schaltflächen | `fbx-buttons` | Schaltflächen nebeneinander (`fbx-vertical`: übereinander) |
 | Grüne Schaltfläche | `fbx-start`, `fbx-apply` | Starten, Anwenden |
@@ -68,6 +69,9 @@ Das Widget basiert auf der Klasse **`fbx-widget`** (und zusätzlich auf **`fbx-m
 | Orangefarbene Schaltfläche | `fbx-warning` | Orangefarbener Jeedom-Hintergrund, weißer Text: Neustart (Freebox, VM) |
 | Dropdown-Liste | `fbx-group`, `fbx-list` | Anklickbare Titelzeile, gefolgt von Elementen; `fbx-new` = neues Element (fett) |
 | Element-Symbol | `fbx-flag` | Grünes Häkchen (`fbx-ok`) oder rotes Kreuz vor einem Element (geplante Pausen) |
+| Fernbedienungsdisplay | `fbx-screen` | Player: Kanalnummer und -name über den Tasten; `fbx-typing` = gerade eingegebene Ziffern (grün, größer) |
+| Tasten | `fbx-keys` | Player: Tastenraster der Fernbedienung (Kanäle, Ziffern, Lautstärke, Wiedergabe), Anzahl der Spalten wird durch die Variable `--fbx-cols` festgelegt; `fbx-key-empty` = leeres Feld |
+| Aktive Taste | `fbx-on` | Zweistufige Taste aktiviert (Stummschaltung): rotes Symbol |
 | Warten | `fbx-wait` | Befehl gesendet, warte auf die Antwort der Freebox |
 
 ## Die Kachel eines Netzwerkgeräts
@@ -114,6 +118,7 @@ Mit dem entsprechenden Widget gruppieren die Bereiche „Vernetzte Geräte“ un
 | `--contrast-color` | Jeedom | Grau im hellen/dunklen Design |
 | `--logo-primary-color` | Jeedom | Hauptfarbe des Themes (Rahmen eines verbundenen Geräts, im Zeitplan ausgewählter Status) |
 | `--fbx-pct` | Plugin | Vom Widget berechneter, mit einem Schieberegler ausgefüllter Bereich: bitte nicht ändern |
+| `--fbx-cols` | Plugin | Anzahl der Spalten eines Tastenrasters (Fernbedienung des Players), vom Widget vorgegeben: nicht ändern |
 | `--fbxNet-line` | Plugin | Rand einer Netzwerkkachel |
 | `--fbxNet-soft` | Plugin | Hintergrund einer Netzwerkkachel |
 | `--fbxNet-hover` | Plugin | Hintergrund einer Netzwerkkachel beim Überfahren mit der Maus |
@@ -204,6 +209,13 @@ body { --fbxPlanning-wifi-off: rgb(140, 140, 140); }
 ```css
 .fbx-widget .fbx-switch .fa-toggle-on { color: rgb(80, 140, 220) !important; }
 .fbx-widget .fbx-switch .fa-toggle-off { color: rgb(220, 70, 60) !important; }
+```
+
+- **Fernbedienung des Players: Tasten weiter oben und blaues Display**
+
+```css
+.fbx-widget .fbx-keys > .btn { padding: 10px 0; }
+.fbx-widget .fbx-screen.fbx-typing { color: rgb(80, 140, 220); }
 ```
 
 - **Größere Schalter**

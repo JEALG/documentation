@@ -26,11 +26,13 @@ IN ARBEIT
   - Debian Mini: 12
 
 - **Neuheiten**
+  - **Plugin-Update:** schneller. Änderungen an den Geräten werden etwa 2 Minuten nach Abschluss des Updates vom Cron-Job „FreeboxUpdate“ vorgenommen, der nach Abschluss des Vorgangs gelöscht wird.
   - **Spezielle Widgets (Dashboard und Mobilgeräte):**
-    - Neues Widget für die Bereiche Netzwerkverwaltung, Netzwerkfreigaben, System, Freebox-Übertragungsraten, WLAN, Telefon, Downloads, LCD-Anzeige, Festplatten, Kindersicherung und VM
+    - Neues Widget für die Bereiche Netzwerkverwaltung, Netzwerkfreigaben, System, Freebox-Übertragungsraten, WLAN, Telefon, Downloads, LCD-Anzeige, Festplatten, Kindersicherung, VM und Air Media
     - Spezielles Widget standardmäßig aktiviert. Um zum Standard-Widget von Jeedom zurückzukehren: Deaktivieren Sie „Widget-Vorlage“ in den erweiterten Einstellungen des Geräts.
     - Aktionen nur für Administratoren, Widget im schreibgeschützten Modus für alle anderen
     - Ein ausgeblendeter Befehl wird im Widget nicht angezeigt
+    - Dashboard: Ein Klick auf den Wert eines protokollierten Befehls öffnet das Fenster „Verlauf“ in Jeedom
   - **Netzwerkverwaltung:**
     - <span style="color:red"><b>Info-Befehle entfernt</b>: Die Auswahlmöglichkeiten (Gerät, Typ, Methode, IP, Name, Kommentar, Profil) werden nicht mehr in Info-Befehlen gespeichert. Szenarien, die diese Befehle auslasen, müssen angepasst werden.</span>
     - <span style="color:red"><b>Gruppierte Aktionen</b>: „Whitelist hinzufügen/bearbeiten“, „Blacklist hinzufügen/bearbeiten“ und „Blacklist/Whitelist löschen“ werden durch „MAC-Filterung: Liste hinzufügen/löschen/wechseln“ ersetzt, mit dem neuen Befehl „MAC-Filterung auswählen“. Die Szenarien, in denen diese verwendet wurden, müssen angepasst werden.</span>
@@ -88,12 +90,32 @@ IN ARBEIT
     - Standardmäßig ausgeblendete neue Befehle: „cloud-init“ (aktiviert oder deaktiviert), „Festplattenpfad“ und „CD-ROM-Pfad“
     - Die Schaltflächen des entsprechenden Widgets sind den Administratoren vorbehalten. Neue Option für das Gerät „VM-Steuerung“: „Nicht-Administratoren zulassen“
     - Korrektur: Der Befehl „OS“ wurde nie aktualisiert
+  - **LCD-Anzeige:**
+    - Planung der LED-Leiste (Boxen mit LED-Leiste): Aktivierung, nächster Wechsel und Schaltfläche „LED-Planung“ im Widget zum Bearbeiten des Wochenplans
+    - Bildschirmschoner (immer eingeschaltet, aktiviert, nachts aktiviert) auf den Boxen, die diese Funktion anbieten
+  - **Air Média:**
+    - Neue Option **„AirMedia-Gerät erstellen“** in den Einstellungen des Assistenten (die Funktionsweise von AirMedia kann je nach Player variieren): Bei einer Neuinstallation nicht aktiviert, bei einem Update aktiviert, wenn das AirMedia-Gerät bereits vorhanden ist. Ist die Option nicht aktiviert, wird bei der Gerätesuche kein AirMedia-Gerät mehr erstellt.
+    - <span style="color:red"><b>Info-Befehle entfernt</b>: Die Auswahlmöglichkeiten (Player, Medium, URL, Passwort) werden nicht mehr in Info-Befehlen gespeichert. Szenarien, die diese Befehle auslasen, müssen angepasst werden.</span>
+    - Widget: Auswahl des Players und des Mediums (vom ausgewählten Player unterstützte Formate), URL des Videos oder Pfad zum Foto, Passwort (nur bei geschützten Playern), Schaltflächen „Wiedergabe“ und „Stopp“. Die Auswahl wird beim Klicken auf „Wiedergabe“ oder „Stopp“ an die Box gesendet.
+    - „Medienauswahl“ bietet nur die Dateiformate an, die von der Freebox für die Übertragung (Foto, Video) akzeptiert und vom ausgewählten Player unterstützt werden
+    - Player, der weder Fotos noch Videos abspielt (Lautsprecher: Audio wird von der Freebox abgelehnt): „Keine Medien unterstützt“ im Widget
+    - Widget (Dashboard): Schaltfläche „Datei auswählen“ neben der URL, um ein Foto oder Video von der Festplatte der Freebox auszuwählen oder eine Datei vom Computer oder Smartphone zu senden. Ein Video von der Festplatte wird von Jeedom an den Player weitergeleitet
+    - Gesendete Datei: wird im Ordner „Jeedom AirMedia“ auf der Festplatte der Freebox abgelegt und anschließend durch Klicken auf „Beenden“, beim Senden einer weiteren Datei oder nach 3 Stunden gelöscht. Neue Option des Geräts „Maximale Größe einer gesendeten Datei“ (standardmäßig 200 MB)
+    - Foto: Der Dateipfad auf der Freebox (z. B. /Festplatte/Fotos/photo.jpg) kann im Klartext eingegeben werden
+    - AirMedia-Server der Freebox: neue Befehle zum Aktivieren, Deaktivieren und Ändern des Passworts (leer = kein Passwort), auch im Widget
 
 - **Korrekturen**
   - **Sicherheit:**
     - Die Suche nach Geräten und das Vornehmen von Änderungen sind den Administratoren vorbehalten
   - **System:**
     - Die Sprache der Freebox wurde als Code („ita“) anstelle ihres Namens angezeigt
+    - Die Erweiterungskarten (einschließlich der 4G-Karte) wurden nicht erstellt: Die Suche erstellte stattdessen den letzten Lüfter neu.
+    - Eine Box ohne Temperatursensor steuerte weder Lüfter noch Erweiterungskarten an
+  - **Air Média:**
+    - Das Senden an einen Player, dessen Name ein Leerzeichen enthält (z. B. „Freebox Player“), ist nicht möglich.
+    - Das eingegebene Passwort wurde unverschlüsselt in einem Info-Befehl gespeichert
+  - **WLAN:**
+    - Durch das Beenden von WPS wurde nur die erste Sitzung geschlossen: Alle offenen WPS-Sitzungen sind nun geschlossen
   - **LCD-Anzeige:**
     - Die Ausrichtung von 180 Grad wurde als „280 Grad“ angezeigt
   - **Kindersicherung:**
@@ -105,6 +127,7 @@ IN ARBEIT
     - Die Werte „false“ der DHCP-Optionen wurden leer statt als 0 angezeigt
   - **Downloads:**
     - Die Statistiken wurden nicht mehr aktualisiert
+    - Download-Modus: Nur der ausgewählte Modus wird an die Box gesendet (normal, langsam, Stopp oder Zeitplan)
   - **VM:**
     - Der Befehl „Aktualisieren“ hat das Gerät nicht aktualisiert
   - **Portverwaltung:**

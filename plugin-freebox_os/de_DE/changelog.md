@@ -193,8 +193,6 @@
       - Den Player mit dem zuletzt geöffneten Sender einschalten
 - Möglichkeit, den Player neu zu starten
 
-> [Vielen Dank an diese Website](https://github.com/Aymkdn/assistant-freebox-cloud/wiki/Player-API)
-> [Vielen Dank an diese Ausgabe](https://github.com/JEALG/Jeedom-Freebox_OS/issues/446)
 > **ACHTUNG: ES MUSS EINE NEUE SUCHE NACH STANDARDGERÄTEN DURCHGEFÜHRT WERDEN**
 > **Neue Befehle werden nur erstellt, wenn der Player erreichbar ist**
 **Der Player muss während der Suche unbedingt eingeschaltet sein und darf sich nicht im Ruhemodus (Révolution) befinden.**
@@ -211,8 +209,6 @@
 - **Global**
 - Verbesserung, Update, Anfrage zur Freebox
 - Verbesserung der Rückmeldung bei Fehlermeldungen zu Anfragen
-
-> [Vielen Dank an diese Ausgabe](https://github.com/JEALG/Jeedom-Freebox_OS/issues/446)
 
 ## 09/02/2025
 
@@ -277,7 +273,7 @@
 
 - **LCD-Display**
 - Korrektur der Off-Befehlsausführung für die Ausrichtung
-- Korrektur der Bildschirmhelligkeit
+- Korrektur der Einstellung „Bildschirmhelligkeit“
 - Freebox Ultra Edition 25 zur Verwaltung hinzugefügt
 - Korrektur des Wertes für die Textposition auf dem Display
 

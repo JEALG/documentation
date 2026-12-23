@@ -26,11 +26,13 @@ IN PROGRESS
   - Debian Mini: 12
 
 - **What's New**
+  - **Plugin update:** faster. Changes to devices take effect approximately 2 minutes after the update is complete, via the FreeboxUpdate cron job, which is deleted once the update is finished
   - **Dedicated widgets (Dashboard and mobile):**
-    - New widget for the following devices: Network Management, Network Shares, System, Freebox Speeds, Wi-Fi, Phone, Downloads, LCD Display, Drives, Parental Controls, and VM
+    - New widget for the following devices: Network Management, Network Sharing, System, Freebox Speeds, Wi-Fi, Phone, Downloads, LCD Display, Drives, Parental Controls, VM, and Air Media
     - Dedicated widget enabled by default. To revert to the standard Jeedom widget: uncheck "Widget Template" in the device's advanced settings
     - Actions reserved for administrators; read-only widget for others
     - A hidden command is not displayed in the widget
+    - Dashboard: Clicking on the value of a logged command opens the Jeedom History window
   - **Network management:**
     - <SPAN style="color:red"><B>Info commands removed</B>: selections (device, type, method, IP, name, comment, profile) are no longer saved in info commands. Scenarios that read these commands must be updated.</SPAN>
     - <SPAN style="color:red"><B>Grouped actions</B>: "Add/Edit Whitelist," "Add/Edit Blacklist," and "Delete Blacklist/Whitelist" have been replaced by "MAC Filtering: Add/Delete/Change List," with the new command "Select MAC Filtering." Any scenarios that used these commands must be updated.</span>
@@ -88,12 +90,32 @@ IN PROGRESS
     - New commands hidden by default: "cloud-init" (enabled or disabled), "Disk Path," and "CD-ROM Path"
     - The buttons on the dedicated widget are reserved for administrators. New option for the "VM Control" device: "Allow non-administrators"
     - Correction: The "OS" command was never updated
+  - **LCD display:**
+    - LED strip schedule (boxes with LED strips): activation, next change, and the "LED Schedule" button in the widget to edit the weekly schedule
+    - Screen saver (always on, enabled, enabled at night) on set-top boxes that offer this feature
+  - **Air Media:**
+    - New option **Create AirMedia device** in the wizard settings (AirMedia behavior may vary depending on the player): unchecked for a new installation, checked during an update if the AirMedia device already exists. When unchecked, the device search no longer creates the AirMedia device
+    - <SPAN style="color:red"><B>Info commands removed</B>: The selections (player, media, URL, password) are no longer saved in info commands. Scenarios that read these commands must be updated.</SPAN>
+    - Widget: player and media selection (types supported by the selected player), video URL or photo path, password (for protected players only), Play and Stop buttons. The selections are sent to the box when the Play or Stop button is clicked.
+    - "Media Selection" only offers types that are accepted by the Freebox for upload (photos, videos) and supported by the selected player
+    - Player that doesn't play photos or videos (speakers: audio rejected by the Freebox): "No supported media" in the widget
+    - Widget (Dashboard): "Choose a File" button next to the URL, to select a photo or video from the Freebox's hard drive, or to upload a file from your computer or phone. A video from the hard drive is streamed to the player via Jeedom
+    - Sent file: stored in the "Jeedom AirMedia" folder on the Freebox drive, then deleted when you click Stop, when another file is sent, or after 3 hours. New device option: "Maximum size of a sent file" (200 MB by default)
+    - Photo: The file path on the Freebox (e.g., /Hard Drive/Photos/photo.jpg) can be entered in plain text
+    - Freebox AirMedia Server: new commands to enable, disable, and change its password (blank = no password), also available in the widget
 
 - **Corrections**
   - **Security:**
     - Searching for devices and making changes is restricted to administrators
   - **System:**
     - The Freebox language was displayed as a code ("ita") instead of its name
+    - The expansion cards (including the 4G card) were not created: the search recreated the last fan in their place
+    - A box without a temperature sensor didn't power any fans or expansion cards
+  - **Air Media:**
+    - Cannot send to a player whose name contains a space (e.g., "Freebox Player")
+    - The entered password was stored in plain text in an info command
+  - **Wi-Fi:**
+    - Stopping WPS only closed the first session: all open WPS sessions are now closed
   - **LCD display:**
     - A 180-degree orientation was displayed as "280 degrees"
   - **Parental controls:**
@@ -105,6 +127,7 @@ IN PROGRESS
     - "False" values for DHCP options were displayed as empty instead of 0
   - **Downloads:**
     - The statistics were no longer updating
+    - Download mode: Only the selected mode is sent to the box (normal, slow, stop, or scheduled)
   - **VM:**
     - The "Refresh" command was not updating the device
   - **Port Management:**
