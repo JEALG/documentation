@@ -2,6 +2,7 @@
 
 <img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/Freebox_OS_icon.png" class="pluginLogo" width="100" />
 
+## Documentation BETA
 
 ## Description
 
@@ -27,19 +28,15 @@ The information and commands available from your Freebox Server in Jeedom are (t
 - **Parental control**: status of each profile, allow, block or block temporarily
 - **Home automation** _(Freebox Delta only)_: alarm, sensors, cameras, shutters, plugs... see the [Home automation]({{site.baseurl}}/plugin-freebox_os/en_US/domotique) page
 
-## Installation and Configuration
+## Installation and Pairing
 
-Once the plugin is installed and active, it must be paired with the Freebox: see the [Pairing]({{site.baseurl}}/plugin-freebox_os/en_US/appairage) page.
+Once the plugin is installed and active, the pairing must be done, which links Jeedom to the Freebox: on the main page of the plugin, click **Pairing**, then follow the wizard (settings, authorization on the Freebox, access rights, device scan).
 
 <span style="color:red"><b>The daemon can only start (OK status) once the pairing is done.</b></span>
 
-## Pairing (Authentication)
-
-Pairing links Jeedom to the Freebox: on the main page of the plugin, click **Pairing**, then follow the wizard (settings, authorization on the Freebox, access rights, device scan).
-
 All the steps, the access rights to give in Freebox OS and troubleshooting are described in the dedicated page: [Pairing]({{site.baseurl}}/plugin-freebox_os/en_US/appairage).
 
-# Standard Equipment
+## Standard Equipment
 
 Click the **_Scan Standard Devices_** button; the plugin will create the various standard Freebox devices.
 
@@ -486,3 +483,12 @@ The home automation part of the Freebox Delta (Tiles, alarm, remote control, cam
   > The shorter the time, the greater the load on the Freebox's CPU.
 
 - For the **home automation part** of the Freebox Delta: see the [Home automation]({{site.baseurl}}/plugin-freebox_os/en_US/domotique) page.
+
+## Task engines
+
+- **FreeboxPUT**: sends the actions to the Freebox. Started with the daemon.
+- **Freebox_WebSocket**: receives the Freebox events live (connected devices, VM). Started with the daemon, only if the box is compatible.
+- **FreeboxGET**: updates the info commands of the home automation part (Freebox Delta). Started with the daemon, only if the **Global Tile Update** option is ticked.
+- **FreeboxUpdate**: applies the device changes 2 minutes after a plugin update, then deletes itself.
+
+> The Freebox API version is checked every day by the Jeedom daily task: the beta version no longer has a **FreeboxAPI** or **RefreshToken** task engine.

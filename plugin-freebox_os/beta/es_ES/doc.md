@@ -2,6 +2,7 @@
 
 <img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/Freebox_OS_icon.png" class="pluginLogo" width="100" />
 
+## Documentación BETA
 
 ## Descripción
 
@@ -27,19 +28,15 @@ La información y los comandos disponibles de su Freebox Server en Jeedom son (e
 - **Control parental**: estado de cada perfil, autorizar, bloquear o bloquear temporalmente
 - **Domótica** _(solo Freebox Delta)_: alarma, detectores, cámaras, persianas, enchufes... ver la página [Domótica]({{site.baseurl}}/plugin-freebox_os/es_ES/domotique)
 
-## Instalación y configuración
+## Instalación y emparejamiento
 
-Una vez instalado y activado el complemento, hay que hacer el emparejamiento con la Freebox: ver la página [Emparejamiento]({{site.baseurl}}/plugin-freebox_os/es_ES/appairage).
+Una vez instalado y activado el complemento, hay que hacer el emparejamiento, que conecta Jeedom con la Freebox: en la página principal del plugin, hacer clic en **Emparejamiento** y seguir el asistente (ajustes, autorización en la Freebox, derechos de acceso, escaneo de equipos).
 
 <span style="color:red"><b>El demonio solo podrá iniciarse (estado OK) una vez hecho el emparejamiento.</b></span>
 
-## Emparejamiento (autenticación)
-
-El emparejamiento conecta Jeedom con la Freebox: en la página principal del plugin, hacer clic en **Emparejamiento** y seguir el asistente (ajustes, autorización en la Freebox, derechos de acceso, escaneo de equipos).
-
 Todos los pasos, los derechos de acceso que hay que dar en Freebox OS y la resolución de problemas se describen en la página dedicada: [Emparejamiento]({{site.baseurl}}/plugin-freebox_os/es_ES/appairage).
 
-# Equipos estándar
+## Equipos estándar
 
 Haz clic en el botón **_Escanear equipos estándar_**; el complemento creará los distintos equipos estándar de la Freebox.
 
@@ -391,11 +388,11 @@ Se crea un equipo por perfil, con los siguientes comandos:
 
 ### El widget de dispositivos conectados
 
-Los dispositivos «Dispositivos conectados» y «Dispositivos conectados a la red Wi-Fi de invitados» cuentan con un widget específico en el panel de control y en el móvil. Está activado por defecto y se puede desactivar mediante la casilla **«Plantilla del widget»** en la configuración avanzada del dispositivo.
+Los dispositivos "Dispositivos conectados" y "Dispositivos conectados a la red Wi-Fi de invitados" cuentan con un widget específico en el panel de control y en el móvil. Está activado por defecto y se puede desactivar mediante la casilla **"Plantilla del widget"** en la configuración avanzada del dispositivo.
 
 > - Los dispositivos se agrupan por categorías (Ordenadores y dispositivos móviles, Red, Multimedia, Hogar, Otros), junto con el número de dispositivos conectados
-> - Solo aparecen los dispositivos cuyo control se muestra. Con la opción **«Mostrar solo los conectados»**, los dispositivos desconectados se ocultan, pero se siguen contabilizando en el total de su categoría.
-> - En el panel de control, al hacer clic en un dispositivo se abre la ventana «Herramientas de red».
+> - Solo aparecen los dispositivos cuyo control se muestra. Con la opción **"Mostrar solo los conectados"**, los dispositivos desconectados se ocultan, pero se siguen contabilizando en el total de su categoría.
+> - En el panel de control, al hacer clic en un dispositivo se abre la ventana "Herramientas de red".
 
 ## Gestión de redes
 
@@ -410,7 +407,7 @@ Este equipo permite, para cada dispositivo de la red:
 
 ### El widget
 
-Hay un widget específico disponible en el panel de control y en el móvil. Está activado por defecto y se puede desactivar mediante la casilla **«Plantilla del widget»** en la configuración avanzada del dispositivo.
+Hay un widget específico disponible en el panel de control y en el móvil. Está activado por defecto y se puede desactivar mediante la casilla **"Plantilla del widget"** en la configuración avanzada del dispositivo.
 
 - **Dispositivo**: busca el dispositivo por su nombre, su dirección MAC o su dirección IP y, a continuación, selecciónalo de la lista
   > La información del dispositivo se lee en tiempo real: conexión, dirección MAC, IP, IP fija, perfil de control parental y lista de filtrado MAC
@@ -440,7 +437,7 @@ Todas las acciones se realizan de la misma manera (escenarios o controles de los
 | **Modificar el nombre o el tipo del dispositivo** | **Nombre del dispositivo**: déjalo en blanco para mantener el nombre actual<br>**Seleccionar tipo de dispositivo** |
 | **Wake on LAN** | **Comentario**: contraseña (opcional) |
 
-- **La selección «Tipo de dispositivo»** se puede añadir a todas las acciones: el tipo se modifica al mismo tiempo.
+- **La selección "Tipo de dispositivo"** se puede añadir a todas las acciones: el tipo se modifica al mismo tiempo.
 - Con la acción **IP fija**, si dejas **Elección de IP** en blanco y seleccionas un tipo, solo se modifica el tipo.
 - Un dispositivo solo puede pertenecer a **una única lista** del filtro MAC y a **un único perfil** de control parental: al añadirlo a otra lista o a otro perfil, se elimina automáticamente del anterior.
 
@@ -464,9 +461,9 @@ El equipo también muestra el rango de direcciones del DHCP (**Inicio del rango 
 
 El comando **Actualizar** actualiza el equipo: listas, direcciones IP fijas, perfiles y opciones DHCP.
 
-### La ventana «Herramientas de red»
+### La ventana "Herramientas de red"
 
-Desde el widget de un dispositivo conectado, la ventana «Herramientas de red» también permite modificar el tipo, la IP fija, las listas blancas y negras, el perfil de control parental y activar el dispositivo. Estos cambios se realizan a través de la sección «Gestión de red»: se aplican las mismas reglas y se requieren las mismas confirmaciones que en el widget.
+Desde el widget de un dispositivo conectado, la ventana "Herramientas de red" también permite modificar el tipo, la IP fija, las listas blancas y negras, el perfil de control parental y activar el dispositivo. Estos cambios se realizan a través de la sección "Gestión de red": se aplican las mismas reglas y se requieren las mismas confirmaciones que en el widget.
 
 ## Freebox Delta "Domótica"
 
@@ -476,7 +473,7 @@ La parte de domótica de la Freebox Delta (Tiles, alarma, mando a distancia, cá
 
 - Es posible modificar la configuración de Cron para la actualización de cada dispositivo; por defecto:
 
-  > Home Adapter, FREEBOX: mando a distancia (alarma), control parental y «Mis dispositivos», excepto el disco duro = **Cron se configurará a 5 minutos**
+  > Home Adapter, FREEBOX: mando a distancia (alarma), control parental y "Mis dispositivos", excepto el disco duro = **Cron se configurará a 5 minutos**
   >
   > Disco duro = **Cron se configurará a la 1**
 
@@ -486,3 +483,12 @@ La parte de domótica de la Freebox Delta (Tiles, alarma, mando a distancia, cá
   > Cuanto más corto sea el tiempo, mayor será la carga sobre la CPU de la Freebox.
 
 - Para la **parte de domótica** de la Freebox Delta: ver la página [Domótica]({{site.baseurl}}/plugin-freebox_os/es_ES/domotique).
+
+## Motores de tareas
+
+- **FreeboxPUT**: envía las acciones a la Freebox. Se inicia con el demonio.
+- **Freebox_WebSocket**: recibe en directo los eventos de la Freebox (dispositivos conectados, VM). Se inicia con el demonio, solo si la box es compatible.
+- **FreeboxGET**: actualiza los comandos info de la parte de domótica (Freebox Delta). Se inicia con el demonio, solo si la opción **Actualización global de los Tiles** está marcada.
+- **FreeboxUpdate**: aplica los cambios de los equipos 2 minutos después de una actualización del complemento y después se elimina.
+
+> La versión de la API de la Freebox se comprueba cada día con la tarea diaria de Jeedom: la versión beta ya no tiene los motores de tareas **FreeboxAPI** ni **RefreshToken**.

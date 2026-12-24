@@ -2,6 +2,7 @@
 
 <img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/Freebox_OS_icon.png" class="pluginLogo" width="100" />
 
+## Documentation BETA
 
 ## Description
 
@@ -27,19 +28,15 @@ Les informations et les commandes disponibles de votre Freebox Server dans Jeedo
 - **Contrôle parental** : état de chaque profil, autoriser, bloquer ou bloquer temporairement
 - **Domotique** _(uniquement Freebox Delta)_ : alarme, détecteurs, caméras, volets, prises... voir la page [Domotique]({{site.baseurl}}/plugin-freebox_os/fr_FR/domotique)
 
-## Installation et Configuration
+## Installation et Appairage
 
-Une fois le plugin installé et actif, il faut faire l'appairage avec la Freebox : voir la page [Appairage]({{site.baseurl}}/plugin-freebox_os/fr_FR/appairage).
+Une fois le plugin installé et actif, il faut faire l'appairage, qui relie Jeedom à la Freebox : sur la page principale du plugin, cliquer sur **Appairage** puis suivre l'assistant (réglages, autorisation sur la Freebox, droits d'accès, scan des équipements).
 
 <span style="color:red"><b>Le démon ne pourra démarrer (statut OK) qu'une fois l'appairage fait.</b></span>
 
-## Appairage (Authentification)
-
-L'appairage relie Jeedom à la Freebox : sur la page principale du plugin, cliquer sur **Appairage** puis suivre l'assistant (réglages, autorisation sur la Freebox, droits d'accès, scan des équipements).
-
 Toutes les étapes, les droits d'accès à donner dans Freebox OS et la résolution des problèmes sont décrits dans la page dédiée : [Appairage]({{site.baseurl}}/plugin-freebox_os/fr_FR/appairage).
 
-# Les équipements standards
+## Les équipements standards
 
 Cliquer sur le bouton **Scan - équipements standards**, le plugin va créer les différents équipements standards de la Freebox.
 
@@ -486,3 +483,12 @@ La partie domotique de la Freebox Delta (Tiles, alarme, télécommande, caméras
   > Plus le temps est court, plus il y aura de la charge sur la CPU de la Freebox.
 
 - Pour la **partie domotique** de la Freebox Delta : voir la page [Domotique]({{site.baseurl}}/plugin-freebox_os/fr_FR/domotique).
+
+## Moteurs de tâches
+
+- **FreeboxPUT** : envoie les actions vers la Freebox. Démarré avec le démon.
+- **Freebox_WebSocket** : reçoit en direct les événements de la Freebox (appareils connectés, VM). Démarré avec le démon, seulement si la box est compatible.
+- **FreeboxGET** : actualise les commandes info de la partie domotique (Freebox Delta). Démarré avec le démon, seulement si l'option **Actualisation Globale des Tiles** est cochée.
+- **FreeboxUpdate** : applique les modifications des équipements 2 minutes après une mise à jour du plugin, puis se supprime.
+
+> La version de l'API de la Freebox est vérifiée chaque jour par la tâche journalière de Jeedom : la version beta n'a plus de moteur de tâches **FreeboxAPI**, ni **RefreshToken**.

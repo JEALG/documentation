@@ -2,6 +2,7 @@
 
 <img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/Freebox_OS_icon.png" class="pluginLogo" width="100" />
 
+## Dokumentation BETA
 
 ## Beschreibung
 
@@ -27,19 +28,15 @@ Die in Jeedom verfügbaren Informationen und Befehle Ihres Freebox Servers sind 
 - **Kindersicherung**: Status jedes Profils, zulassen, sperren oder vorübergehend sperren
 - **Hausautomation** _(nur Freebox Delta)_: Alarm, Melder, Kameras, Rollläden, Steckdosen... siehe die Seite [Hausautomation]({{site.baseurl}}/plugin-freebox_os/de_DE/domotique)
 
-## Installation und Konfiguration
+## Installation und Kopplung
 
-Sobald das Plugin installiert und aktiviert ist, muss die Kopplung mit der Freebox durchgeführt werden: siehe die Seite [Kopplung]({{site.baseurl}}/plugin-freebox_os/de_DE/appairage).
+Sobald das Plugin installiert und aktiviert ist, muss die Kopplung durchgeführt werden, die Jeedom mit der Freebox verbindet: auf der Hauptseite des Plugins auf **Pairing** klicken und dann dem Assistenten folgen (Einstellungen, Autorisierung auf der Freebox, Zugriffsrechte, Gerätesuche).
 
 <span style="color:red"><b>Der Daemon kann erst starten (Status OK), wenn die Kopplung durchgeführt wurde.</b></span>
 
-## Kopplung (Authentifizierung)
-
-Die Kopplung verbindet Jeedom mit der Freebox: auf der Hauptseite des Plugins auf **Pairing** klicken und dann dem Assistenten folgen (Einstellungen, Autorisierung auf der Freebox, Zugriffsrechte, Gerätesuche).
-
 Alle Schritte, die in Freebox OS zu vergebenden Zugriffsrechte und die Fehlerbehebung sind auf der eigenen Seite beschrieben: [Kopplung]({{site.baseurl}}/plugin-freebox_os/de_DE/appairage).
 
-# Standardausstattung
+## Standardausstattung
 
 Klicken Sie auf die Schaltfläche **_Standardgeräte scannen_**. Das Plugin erstellt daraufhin die verschiedenen Standardgeräte der Freebox.
 
@@ -391,11 +388,11 @@ Pro Profil wird ein Gerät mit den folgenden Befehlen erstellt:
 
 ### Das Widget für vernetzte Geräte
 
-Die Geräte „Vernetzte Geräte“ und „Vernetzte Geräte (Gast-WLAN)“ verfügen über ein eigenes Widget auf dem Dashboard und auf dem Smartphone. Es ist standardmäßig aktiviert und kann über das Kontrollkästchen **„Widget-Vorlage“** in den erweiterten Einstellungen des Geräts deaktiviert werden.
+Die Geräte "Vernetzte Geräte" und "Vernetzte Geräte (Gast-WLAN)" verfügen über ein eigenes Widget auf dem Dashboard und auf dem Smartphone. Es ist standardmäßig aktiviert und kann über das Kontrollkästchen **"Widget-Vorlage"** in den erweiterten Einstellungen des Geräts deaktiviert werden.
 
 > - Die Geräte sind nach Kategorien geordnet (Computer und Mobilgeräte, Netzwerk, Multimedia, Haus, Sonstiges), mit Angabe der Anzahl der verbundenen Geräte
-> - Es werden nur die Geräte angezeigt, deren Steuerung angezeigt wird. Mit der Option **„Nur verbundene Geräte anzeigen“** werden nicht verbundene Geräte ausgeblendet, zählen aber weiterhin zur Gesamtzahl ihrer Kategorie.
-> - Auf dem Dashboard öffnet sich durch einen Klick auf ein Gerät das Fenster „Netzwerk-Tools“
+> - Es werden nur die Geräte angezeigt, deren Steuerung angezeigt wird. Mit der Option **"Nur verbundene Geräte anzeigen"** werden nicht verbundene Geräte ausgeblendet, zählen aber weiterhin zur Gesamtzahl ihrer Kategorie.
+> - Auf dem Dashboard öffnet sich durch einen Klick auf ein Gerät das Fenster "Netzwerk-Tools"
 
 ## Netzwerkverwaltung
 
@@ -410,7 +407,7 @@ Mit dieser Anlage ist es für jedes Gerät im Netzwerk möglich, Folgendes zu tu
 
 ### Das Widget
 
-Ein spezielles Widget ist auf dem Dashboard und auf dem Smartphone verfügbar. Es ist standardmäßig aktiviert und kann über das Kontrollkästchen **„Widget-Vorlage“** in den erweiterten Einstellungen des Geräts deaktiviert werden.
+Ein spezielles Widget ist auf dem Dashboard und auf dem Smartphone verfügbar. Es ist standardmäßig aktiviert und kann über das Kontrollkästchen **"Widget-Vorlage"** in den erweiterten Einstellungen des Geräts deaktiviert werden.
 
 - **Gerät**: Suchen Sie das Gerät anhand seines Namens, seiner MAC-Adresse oder seiner IP-Adresse und wählen Sie es anschließend aus der Liste aus.
   > Die Geräteinformationen werden in Echtzeit angezeigt: Verbindung, MAC-Adresse, IP-Adresse, feste IP-Adresse, Kindersicherungsprofil und MAC-Filterliste
@@ -440,7 +437,7 @@ Alle Aktionen werden auf die gleiche Weise ausgeführt (Szenarien oder Gerätest
 | **Gerätenamen/-typ ändern** | **Gerätename**: leer lassen, um den aktuellen Namen beizubehalten<br>**Gerätetyp auswählen** |
 | **Wake on LAN** | **Anmerkung**: Passwort (optional) |
 
-- **Auswahl „Gerätetyp“** kann zu allen Aktionen hinzugefügt werden: Der Typ wird dabei gleichzeitig geändert.
+- **Auswahl "Gerätetyp"** kann zu allen Aktionen hinzugefügt werden: Der Typ wird dabei gleichzeitig geändert.
 - Bei der Aktion **Feste IP-Adresse**: Wenn Sie das Feld **IP-Auswahl** leer lassen und einen Typ auswählen, wird nur der Typ geändert.
 - Ein Gerät kann nur zu **einer einzigen Liste** der MAC-Filterung und zu **einem einzigen Profil** der Kindersicherung gehören: Wird es einer anderen Liste oder einem anderen Profil hinzugefügt, wird es automatisch aus der vorherigen Liste bzw. dem vorherigen Profil entfernt.
 
@@ -464,9 +461,9 @@ Das Gerät zeigt außerdem den DHCP-Adressbereich (**Anfang des IP-Adressbereich
 
 Der Befehl **Aktualisieren** aktualisiert die Geräte: Listen, feste IP-Adressen, Profile und DHCP-Optionen.
 
-### Das Fenster „Netzwerk-Tools“
+### Das Fenster "Netzwerk-Tools"
 
-Über das Widget eines verbundenen Geräts können Sie im Fenster „Netzwerk-Tools“ außerdem den Typ, die feste IP-Adresse, die Whitelist und Blacklist sowie das Kindersicherungsprofil ändern und das Gerät aus dem Ruhezustand aktivieren. Diese Änderungen erfolgen über die Funktion „Netzwerkverwaltung“: Es gelten dieselben Regeln und Bestätigungen wie beim Widget.
+Über das Widget eines verbundenen Geräts können Sie im Fenster "Netzwerk-Tools" außerdem den Typ, die feste IP-Adresse, die Whitelist und Blacklist sowie das Kindersicherungsprofil ändern und das Gerät aus dem Ruhezustand aktivieren. Diese Änderungen erfolgen über die Funktion "Netzwerkverwaltung": Es gelten dieselben Regeln und Bestätigungen wie beim Widget.
 
 ## Freebox Delta "Hausautomation"
 
@@ -476,13 +473,22 @@ Der Hausautomationsteil der Freebox Delta (Tiles, Alarm, Fernbedienung, Kameras,
 
 - Es ist möglich, den Cron-Zeitplan für die Aktualisierung jedes Geräts zu ändern. Standardmäßig gilt:
 
-  > Home Adapter, FREEBOX – Fernbedienung (Alarmanlage), Kindersicherung und „Meine Geräte“ (außer Festplatte) = **Cron wird auf 5 Minuten eingestellt**
+  > Home Adapter, FREEBOX – Fernbedienung (Alarmanlage), Kindersicherung und "Meine Geräte" (außer Festplatte) = **Cron wird auf 5 Minuten eingestellt**
   >
   > Festplatte = **Cron wird auf 1 Uhr eingestellt**
 
-- Mit diesem Cron-Job können verschiedene Befehle vom Typ „Infos“ aktualisiert werden; die Geräte werden automatisch aktualisiert, sobald ein Befehl ausgeführt wird.
+- Mit diesem Cron-Job können verschiedene Befehle vom Typ "Infos" aktualisiert werden; die Geräte werden automatisch aktualisiert, sobald ein Befehl ausgeführt wird.
   > Aktionsbefehle sind von diesem Cron-Job nicht betroffen.
   >
   > Je kürzer die Zeit ist, desto höher ist die Auslastung der Freebox-CPU.
 
 - Für den **Hausautomationsteil** der Freebox Delta: siehe die Seite [Hausautomation]({{site.baseurl}}/plugin-freebox_os/de_DE/domotique).
+
+## Aufgabenmotoren
+
+- **FreeboxPUT**: sendet die Aktionen an die Freebox. Wird mit dem Daemon gestartet.
+- **Freebox_WebSocket**: empfängt die Ereignisse der Freebox live (vernetzte Geräte, VM). Wird mit dem Daemon gestartet, nur wenn die Box kompatibel ist.
+- **FreeboxGET**: aktualisiert die Info-Befehle des Hausautomationsteils (Freebox Delta). Wird mit dem Daemon gestartet, nur wenn die Option **Globale Aktualisierung der Tiles** aktiviert ist.
+- **FreeboxUpdate**: übernimmt die Änderungen der Geräte 2 Minuten nach einem Update des Plugins und löscht sich danach.
+
+> Die API-Version der Freebox wird jeden Tag von der täglichen Jeedom-Aufgabe geprüft: die Beta-Version hat keine Aufgabenmotoren **FreeboxAPI** und **RefreshToken** mehr.

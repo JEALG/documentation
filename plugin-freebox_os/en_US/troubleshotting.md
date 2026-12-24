@@ -14,7 +14,7 @@
 
   > This information isn't being sent to the Freebox, so it's impossible to get it in Jeedom.
   >
-  > Therefore, they are not available on the health page (the entry shows “sector” or “N/A”)
+  > Therefore, they are not available on the health page (the entry shows "sector" or "N/A")
 
 - **I can't issue commands for the Freebox alarm siren**
 
@@ -30,8 +30,6 @@
   > - To force a new detection, run the **standard devices scan** again (**Device scan** step of the pairing wizard, or the **Scan standard devices** button on the plugin page).
   > - If the message persists, update the Freebox Server, then run the scan again.
   >
-  > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_reglage.png" alt="Freebox API version" width="500" /></p>
-  >
   > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_scan.png" alt="Device scan" width="500" /></p>
 
 - **I'm getting the message "unknown host, use IP address or maFreebox.Freebox.fr" and the Demon is not working**
@@ -39,7 +37,7 @@
   - Following the Freebox 4.2.3 update
   > Free has changed the Freebox address **_maFreebox.free.fr_**; it no longer works, so you must replace it with **_maFreebox.Freebox.fr_**
   >
-  > See the **Installation and Configuration** section
+  > The address is changed in the **Settings** step of the pairing wizard (**IP Freebox** field): see the [Pairing]({{site.baseurl}}/plugin-freebox_os/en_US/#appairage-authentification) section
 
 - **I have the connected devices widget, which is no longer available**
 
@@ -59,7 +57,7 @@
   >
   > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/nom_jeedom_1.png" alt="Missing device_name" width="800" /></p>
   >
-  > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/nom_jeedom_2.png" alt="Jeedom Name" width="800" /></p>
+  > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_reglage_sans_nom.png" alt="Jeedom Name" width="600" /></p>
 
 - **CronDaily error with device names that include icons**
 
@@ -87,15 +85,13 @@
 
 - **What do the different task engines correspond to?**
 
-  > - **FreeboxPUT**: sends the actions to the Freebox. Started with the daemon.
+  > - **RefreshToken**: renews the session with the Freebox every 30 minutes. Started with the daemon.
   >
-  > - **Freebox_WebSocket**: receives the Freebox events live (connected devices, VM). Started with the daemon, only if the box is compatible.
+  > - **FreeboxPUT**: sends the actions to the Freebox. Started with the daemon.
   >
   > - **FreeboxGET**: updates the info commands of the home automation part (Freebox Delta). Started with the daemon, only if the **Global Tile Update** option is ticked.
   >
-  > - **FreeboxUpdate**: applies the device changes 2 minutes after a plugin update, then deletes itself.
-  >
-  > The Freebox API version is checked every day by the Jeedom daily task: there is no longer a **FreeboxAPI** or **RefreshToken** task engine.
+  > The Freebox API version is checked every day by the Jeedom daily task.
 
 - **The player's status is not being reported**
 

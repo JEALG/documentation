@@ -30,8 +30,6 @@
   > - Pour forcer une nouvelle détection, relancer le **Scan des équipements standards** (étape **Scan des équipements** de l'assistant d'appairage, ou bouton **Scan - équipements standards** de la page du plugin).
   > - Si le message persiste, mettre à jour le Freebox Server puis relancer le scan.
   >
-  > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_reglage.png" alt="Version API de la Freebox" width="500" /></p>
-  >
   > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_scan.png" alt="Scan des équipements" width="500" /></p>
 
 - **J'ai le message "unknown host, use IP address or maFreebox.Freebox.fr" et le Demon NOK**
@@ -39,7 +37,7 @@
   - Suite à la mise à jour de la Freebox 4.2.3
   > Free a changé l'adresse de la Freebox **_maFreebox.free.fr_**, celle-ci ne fonctionne plus il faut remplacer par **_maFreebox.Freebox.fr_**
   >
-  > Voir le paragraphe **Installation et Configuration**
+  > L'adresse se modifie dans l'étape **Réglages** de l'assistant d'appairage (champ **IP Freebox**) : voir la partie [Appairage]({{site.baseurl}}/plugin-freebox_os/fr_FR/#appairage-authentification)
 
 - **J'ai le widget des appareils connectés qui n'est plus disponible**
 
@@ -59,7 +57,7 @@
   >
   > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/nom_jeedom_1.png" alt="Missing device_name" width="800" /></p>
   >
-  > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/nom_jeedom_2.png" alt="Nom Jeedom" width="800" /></p>
+  > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_reglage_sans_nom.png" alt="Nom Jeedom" width="600" /></p>
 
 - **Erreur CronDaily avec des noms d'appareils avec des icônes**
 
@@ -87,15 +85,13 @@
 
 - **A quoi correspondent les différents moteurs de tâches**
 
-  > - **FreeboxPUT** : envoie les actions vers la Freebox. Démarré avec le démon.
+  > - **RefreshToken** : renouvelle la session avec la Freebox toutes les 30 minutes. Démarré avec le démon.
   >
-  > - **Freebox_WebSocket** : reçoit en direct les événements de la Freebox (appareils connectés, VM). Démarré avec le démon, seulement si la box est compatible.
+  > - **FreeboxPUT** : envoie les actions vers la Freebox. Démarré avec le démon.
   >
   > - **FreeboxGET** : actualise les commandes info de la partie domotique (Freebox Delta). Démarré avec le démon, seulement si l'option **Actualisation Globale des Tiles** est cochée.
   >
-  > - **FreeboxUpdate** : applique les modifications des équipements 2 minutes après une mise à jour du plugin, puis se supprime.
-  >
-  > La version de l'API de la Freebox est vérifiée chaque jour par la tâche journalière de Jeedom : il n'y a plus de moteur de tâches **FreeboxAPI**, ni **RefreshToken**.
+  > La version de l'API de la Freebox est vérifiée chaque jour par la tâche journalière de Jeedom.
 
 - **L'état du Player ne remonte pas**
 
