@@ -33,7 +33,9 @@ Les informations disponibles de votre Freebox Serveur sur Jeedom sont :
 
 ## Installation et Configuration
 
-Une fois le plugin installé et actif, aucune configuration n'est nécessaire.
+Une fois le plugin installé et actif, il faut faire l'appairage avec la Freebox : voir la page [Appairage]({{site.baseurl}}/plugin-freebox_os/fr_FR/appairage).
+
+<span style="color:red"><b>Le démon ne pourra démarrer (statut OK) qu'une fois l'appairage fait.</b></span>
 
 ## Appairage (Authentification)
 
@@ -45,7 +47,7 @@ Toutes les étapes, les droits d'accès à donner dans Freebox OS et la résolut
 
 Cliquer sur le bouton **Scan - équipements standards**, le plugin va créer les différents équipements standards de la Freebox.
 
-<p><span style="display:inline-flex;flex-direction:column;align-items:center;justify-content:center;width:130px;height:130px;background:rgb(232, 232, 234);color:rgb(115, 115, 115)"><i class="fas fa-bullseye" style="font-size:38px;font-weight:900;margin-bottom:20px;color:rgb(148, 202, 2) !important"></i><span style="font-size:14px;color:rgb(115, 115, 115)">Scan - équipements standards</span></span></p>
+<p><span style="display:inline-flex;flex-direction:column;align-items:center;justify-content:flex-start;box-sizing:border-box;width:130px;height:130px;padding:22px 6px 0;text-align:center;vertical-align:top;background:rgb(232, 232, 234);color:rgb(115, 115, 115)"><i class="fas fa-bullseye" style="font-size:38px;font-weight:900;line-height:38px;margin-bottom:12px;color:rgb(148, 202, 2) !important"></i><span style="font-size:14px;line-height:18px;color:rgb(148, 202, 2)">Scan - équipements standards</span></span></p>
 
 Les équipements et les commandes suivants vont être créés :
 
@@ -131,7 +133,7 @@ Les équipements et les commandes suivants vont être créés :
 
 Cliquer sur le bouton **Scan - Contrôle parental**, le plugin va créer les différents équipements système de la Freebox.
 
-<p><span style="display:inline-flex;flex-direction:column;align-items:center;justify-content:center;width:130px;height:130px;background:rgb(232, 232, 234);color:rgb(115, 115, 115)"><i class="fas fa-user-shield" style="font-size:38px;font-weight:900;margin-bottom:20px;color:rgb(148, 202, 2) !important"></i><span style="font-size:14px;color:rgb(115, 115, 115)">Scan - Contrôle parental</span></span></p>
+<p><span style="display:inline-flex;flex-direction:column;align-items:center;justify-content:flex-start;box-sizing:border-box;width:130px;height:130px;padding:22px 6px 0;text-align:center;vertical-align:top;background:rgb(232, 232, 234);color:rgb(115, 115, 115)"><i class="fas fa-user-shield" style="font-size:38px;font-weight:900;line-height:38px;margin-bottom:12px;color:rgb(148, 202, 2) !important"></i><span style="font-size:14px;line-height:18px;color:rgb(148, 202, 2)">Scan - Contrôle parental</span></span></p>
 
 - Les équipements et les commandes suivants vont être créés :
   

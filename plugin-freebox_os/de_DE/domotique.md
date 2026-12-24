@@ -25,7 +25,7 @@ Die Einstellungen werden im Schritt **Freebox Delta** des Kopplungsassistenten v
 
 Auf die Schaltfläche **_Scan – Kacheln_** der Plugin-Seite klicken (oder auf die Karte **Scan der Tiles** des Kopplungsassistenten): die Geräte und die Befehle der verschiedenen angeschlossenen Geräte werden erstellt.
 
-<p><span style="display:inline-flex;flex-direction:column;align-items:center;justify-content:center;width:130px;height:130px;background:rgb(232, 232, 234);color:rgb(115, 115, 115)"><i class="fas fa-home" style="font-size:38px;font-weight:900;margin-bottom:20px;color:rgb(148, 202, 2) !important"></i><span style="font-size:14px;color:rgb(115, 115, 115)">Scan – Kacheln</span></span></p>
+<p><span style="display:inline-flex;flex-direction:column;align-items:center;justify-content:flex-start;box-sizing:border-box;width:130px;height:130px;padding:22px 6px 0;text-align:center;vertical-align:top;background:rgb(232, 232, 234);color:rgb(115, 115, 115)"><i class="fas fa-home" style="font-size:38px;font-weight:900;line-height:38px;margin-bottom:12px;color:rgb(148, 202, 2) !important"></i><span style="font-size:14px;line-height:18px;color:rgb(148, 202, 2)">Scan – Kacheln</span></span></p>
 
 Die erstellten Geräte erscheinen im Bereich **Meine Geräte Home - Tiles** der Plugin-Seite. Ihre Befehle hängen davon ab, was die Freebox für jedes Gerät liefert.
 
@@ -114,7 +114,7 @@ Um neue Geräte integrieren zu können, muss man:
 2. Den Daemon neu starten
 3. Auf die Schaltfläche **_Debug Tiles_** der Plugin-Seite klicken
 
-<p><span style="display:inline-flex;flex-direction:column;align-items:center;justify-content:center;width:130px;height:130px;background:rgb(232, 232, 234);color:rgb(115, 115, 115)"><i class="fas fa-question-circle" style="font-size:38px;font-weight:900;margin-bottom:20px;color:rgb(115, 115, 115) !important"></i><span style="font-size:14px;color:rgb(115, 115, 115)">Debug Tiles</span></span></p>
+<p><span style="display:inline-flex;flex-direction:column;align-items:center;justify-content:flex-start;box-sizing:border-box;width:130px;height:130px;padding:22px 6px 0;text-align:center;vertical-align:top;background:rgb(232, 232, 234);color:rgb(115, 115, 115)"><i class="fas fa-question-circle" style="font-size:38px;font-weight:900;line-height:38px;margin-bottom:12px;color:rgb(115, 115, 115) !important"></i><span style="font-size:14px;line-height:18px;color:rgb(115, 115, 115)">Debug Tiles</span></span></p>
 
 Ein Thema in der Community eröffnen (wenn noch kein Thema diese Anfrage behandelt) und folgende Informationen liefern:
 

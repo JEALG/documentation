@@ -16,7 +16,7 @@ Pairing links Jeedom to the Freebox: the Freebox authorizes the plugin applicati
 
 On the main page of the plugin, click **Pairing**.
 
-<p><span style="display:inline-flex;flex-direction:column;align-items:center;justify-content:center;width:130px;height:130px;background:rgb(232, 232, 234);color:rgb(115, 115, 115)"><i class="fas fa-rss" style="font-size:38px;font-weight:900;margin-bottom:20px;color:rgb(115, 115, 115) !important"></i><span style="font-size:14px;color:rgb(115, 115, 115)">Pairing</span></span></p>
+<p><span style="display:inline-flex;flex-direction:column;align-items:center;justify-content:flex-start;box-sizing:border-box;width:130px;height:130px;padding:22px 6px 0;text-align:center;vertical-align:top;background:rgb(232, 232, 234);color:rgb(115, 115, 115)"><i class="fas fa-rss" style="font-size:38px;font-weight:900;line-height:38px;margin-bottom:12px;color:rgb(115, 115, 115) !important"></i><span style="font-size:14px;line-height:18px;color:rgb(115, 115, 115)">Pairing</span></span></p>
 
 ### Overview of the wizard
 

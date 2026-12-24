@@ -33,7 +33,9 @@ La información disponible de tu Freebox Servidor en Jeedom es la siguiente:
 
 ## Instalación y configuración
 
-Una vez instalado y activado el complemento, no es necesario realizar ninguna configuración.
+Una vez instalado y activado el complemento, hay que hacer el emparejamiento con la Freebox: ver la página [Emparejamiento]({{site.baseurl}}/plugin-freebox_os/es_ES/appairage).
+
+<span style="color:red"><b>El demonio solo podrá iniciarse (estado OK) una vez hecho el emparejamiento.</b></span>
 
 ## Emparejamiento (autenticación)
 
@@ -45,7 +47,7 @@ Todos los pasos, los derechos de acceso que hay que dar en Freebox OS y la resol
 
 Haz clic en el botón **_Escanear equipos estándar_**; el complemento creará los distintos equipos estándar de la Freebox.
 
-<p><span style="display:inline-flex;flex-direction:column;align-items:center;justify-content:center;width:130px;height:130px;background:rgb(232, 232, 234);color:rgb(115, 115, 115)"><i class="fas fa-bullseye" style="font-size:38px;font-weight:900;margin-bottom:20px;color:rgb(148, 202, 2) !important"></i><span style="font-size:14px;color:rgb(115, 115, 115)">Escáner: equipos estándar</span></span></p>
+<p><span style="display:inline-flex;flex-direction:column;align-items:center;justify-content:flex-start;box-sizing:border-box;width:130px;height:130px;padding:22px 6px 0;text-align:center;vertical-align:top;background:rgb(232, 232, 234);color:rgb(115, 115, 115)"><i class="fas fa-bullseye" style="font-size:38px;font-weight:900;line-height:38px;margin-bottom:12px;color:rgb(148, 202, 2) !important"></i><span style="font-size:14px;line-height:18px;color:rgb(148, 202, 2)">Escáner: equipos estándar</span></span></p>
 
 Se van a crear los siguientes dispositivos y controles:
 
@@ -131,7 +133,7 @@ Se van a crear los siguientes dispositivos y controles:
 
 Haz clic en el botón **_Escanear control parental_**; el complemento creará los distintos dispositivos del sistema de la Freebox.
 
-<p><span style="display:inline-flex;flex-direction:column;align-items:center;justify-content:center;width:130px;height:130px;background:rgb(232, 232, 234);color:rgb(115, 115, 115)"><i class="fas fa-user-shield" style="font-size:38px;font-weight:900;margin-bottom:20px;color:rgb(148, 202, 2) !important"></i><span style="font-size:14px;color:rgb(115, 115, 115)">Escaneo - Control parental</span></span></p>
+<p><span style="display:inline-flex;flex-direction:column;align-items:center;justify-content:flex-start;box-sizing:border-box;width:130px;height:130px;padding:22px 6px 0;text-align:center;vertical-align:top;background:rgb(232, 232, 234);color:rgb(115, 115, 115)"><i class="fas fa-user-shield" style="font-size:38px;font-weight:900;line-height:38px;margin-bottom:12px;color:rgb(148, 202, 2) !important"></i><span style="font-size:14px;line-height:18px;color:rgb(148, 202, 2)">Escaneo - Control parental</span></span></p>
 
 - Se van a crear los siguientes dispositivos y controles:
   

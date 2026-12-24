@@ -33,7 +33,9 @@ Die auf Jeedom verfügbaren Informationen zu Ihrem Freebox-Server sind:
 
 ## Installation und Konfiguration
 
-Sobald das Plugin installiert und aktiviert ist, ist keine weitere Konfiguration erforderlich.
+Sobald das Plugin installiert und aktiviert ist, muss die Kopplung mit der Freebox durchgeführt werden: siehe die Seite [Kopplung]({{site.baseurl}}/plugin-freebox_os/de_DE/appairage).
+
+<span style="color:red"><b>Der Daemon kann erst starten (Status OK), wenn die Kopplung durchgeführt wurde.</b></span>
 
 ## Kopplung (Authentifizierung)
 
@@ -45,7 +47,7 @@ Alle Schritte, die in Freebox OS zu vergebenden Zugriffsrechte und die Fehlerbeh
 
 Klicken Sie auf die Schaltfläche **_Standardgeräte scannen_**. Das Plugin erstellt daraufhin die verschiedenen Standardgeräte der Freebox.
 
-<p><span style="display:inline-flex;flex-direction:column;align-items:center;justify-content:center;width:130px;height:130px;background:rgb(232, 232, 234);color:rgb(115, 115, 115)"><i class="fas fa-bullseye" style="font-size:38px;font-weight:900;margin-bottom:20px;color:rgb(148, 202, 2) !important"></i><span style="font-size:14px;color:rgb(115, 115, 115)">Scan – Standardausstattung</span></span></p>
+<p><span style="display:inline-flex;flex-direction:column;align-items:center;justify-content:flex-start;box-sizing:border-box;width:130px;height:130px;padding:22px 6px 0;text-align:center;vertical-align:top;background:rgb(232, 232, 234);color:rgb(115, 115, 115)"><i class="fas fa-bullseye" style="font-size:38px;font-weight:900;line-height:38px;margin-bottom:12px;color:rgb(148, 202, 2) !important"></i><span style="font-size:14px;line-height:18px;color:rgb(148, 202, 2)">Scan – Standardausstattung</span></span></p>
 
 Die folgenden Geräte und Steuerungen werden angelegt:
 
@@ -131,7 +133,7 @@ Die folgenden Geräte und Steuerungen werden angelegt:
 
 Klicken Sie auf die Schaltfläche **_Kindersicherung scannen_**. Das Plugin erstellt daraufhin die verschiedenen Systemkomponenten der Freebox.
 
-<p><span style="display:inline-flex;flex-direction:column;align-items:center;justify-content:center;width:130px;height:130px;background:rgb(232, 232, 234);color:rgb(115, 115, 115)"><i class="fas fa-user-shield" style="font-size:38px;font-weight:900;margin-bottom:20px;color:rgb(148, 202, 2) !important"></i><span style="font-size:14px;color:rgb(115, 115, 115)">Scan – Kindersicherung</span></span></p>
+<p><span style="display:inline-flex;flex-direction:column;align-items:center;justify-content:flex-start;box-sizing:border-box;width:130px;height:130px;padding:22px 6px 0;text-align:center;vertical-align:top;background:rgb(232, 232, 234);color:rgb(115, 115, 115)"><i class="fas fa-user-shield" style="font-size:38px;font-weight:900;line-height:38px;margin-bottom:12px;color:rgb(148, 202, 2) !important"></i><span style="font-size:14px;line-height:18px;color:rgb(148, 202, 2)">Scan – Kindersicherung</span></span></p>
 
 - Die folgenden Geräte und Steuerungen werden angelegt:
   

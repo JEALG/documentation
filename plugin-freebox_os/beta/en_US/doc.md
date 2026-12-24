@@ -10,30 +10,28 @@ This plugin allows you to retrieve information from your FreeboxOS (Freebox Revo
 >
 > **You must have Freebox Server version {{ site.data.freebox_os.firmware_min }} for the plugin to work**
 
-The information available from your Freebox Server on Jeedom is:
+The information and commands available from your Freebox Server in Jeedom are (the commands of each device are detailed in the **Standard Equipment** part):
 
-- **System Information:**
-  - Turn off Wi-Fi
-  - Restart your Freebox
-  - Internet speeds
-  - Your connection status
-  - Call Filtering Management
-- **Phone:** in the last 24 hours
-  - Number of missed calls
-  - The number of calls made
-  - The number of calls received
-  - Number of voicemails
-- **Hard Drive:**
-  - The available space on your drives connected to the Freebox Server.
-- **Devices connected to the LAN and Guest Wi-Fi:**
-  - The status of each DHCP device
-  - The **_Wake on LAN_** command can only be used within a scenario
-- **Home automation (DELTA only):**
-  - Retrieves information from the smart home
+- **System**: box information (model, firmware, IP, on since...), temperatures and fans, language, restart, standby mode and 4G _(if the box supports them)_
+- **Freebox speeds**: upload and download speeds, data received and sent, connection status and type, IPv4 / IPv6, fibre and xDSL 4G information
+- **Wifi**: turn the Wifi on, off or restart it, MAC filtering (white and black lists), WPS sessions, Eco-WiFi and steering _(if the box supports them)_
+- **LCD display**: brightness, orientation, hiding the Wifi key, LED and LED strip _(if the box supports them)_
+- **Phone** (last 24 hours): missed, received and outgoing calls (number and list), voice messages, clear the log or mark everything as read
+- **Hard disk**: partition usage, temperature, RAID status
+- **Downloads**: number of tasks per status, speeds, download mode, start / stop
+- **Network sharing**: Windows and Mac file sharing, FTP, printer, TFTP server
+- **Connected devices** and **Guest Wifi connected devices**: presence of each device, Wake on LAN
+- **Network management**: static IP, MAC filtering, parental control profile, device name and type, DHCP options
+- **Player**: status, channel, volume, applications, remote control keys
+- **Freeplug**, **VM** and **Air Media**: status and commands of each device
+- **Parental control**: status of each profile, allow, block or block temporarily
+- **Home automation** _(Freebox Delta only)_: alarm, sensors, cameras, shutters, plugs... see the [Home automation]({{site.baseurl}}/plugin-freebox_os/en_US/domotique) page
 
 ## Installation and Configuration
 
-Once the plugin is installed and active, no configuration is required.
+Once the plugin is installed and active, it must be paired with the Freebox: see the [Pairing]({{site.baseurl}}/plugin-freebox_os/en_US/appairage) page.
+
+<span style="color:red"><b>The daemon can only start (OK status) once the pairing is done.</b></span>
 
 ## Pairing (Authentication)
 
@@ -47,7 +45,7 @@ Click the **_Scan Standard Devices_** button; the plugin will create the various
 
 > A dedicated widget is available for each device (**"Widget Template"** box in the device's advanced settings). To change the colors or layout of the widgets, device tiles and plugin windows: [CSS Documentation]({{site.baseurl}}/plugin-freebox_os/en_US/css)
 
-<p><span style="display:inline-flex;flex-direction:column;align-items:center;justify-content:center;width:130px;height:130px;background:rgb(232, 232, 234);color:rgb(115, 115, 115)"><i class="fas fa-bullseye" style="font-size:38px;font-weight:900;margin-bottom:20px;color:rgb(148, 202, 2) !important"></i><span style="font-size:14px;color:rgb(115, 115, 115)">Scan - standard equipment</span></span></p>
+<p><span style="display:inline-flex;flex-direction:column;align-items:center;justify-content:flex-start;box-sizing:border-box;width:130px;height:130px;padding:22px 6px 0;text-align:center;vertical-align:top;background:rgb(232, 232, 234);color:rgb(115, 115, 115)"><i class="fas fa-bullseye" style="font-size:38px;font-weight:900;line-height:38px;margin-bottom:12px;color:rgb(148, 202, 2) !important"></i><span style="font-size:14px;line-height:18px;color:rgb(148, 202, 2)">Scan - standard equipment</span></span></p>
 
 The following devices will be created. For each device, the table lists its commands:
 
@@ -62,15 +60,15 @@ Always created.
 | Command | Type | Visible | Creation |
 | --- | --- | --- | --- |
 | Status: LCD Screen Brightness<br>LCD screen brightness | Info (numeric)<br>Action (slider) | No<br>Yes | Always |
-| Hide Wifi Key<br>Hide Wifi Key On<br>Hide Wifi Key Off | Info (binary)<br>Action (button)<br>Action (button) | No<br>Yes<br>Yes | Always |
+| Hide Wifi Key<br>Hide Wifi Key On / Off | Info (binary)<br>Action (button) | No<br>Yes | Always |
 | Status Orientation<br>Orientation | Info (text)<br>Action (list) | No<br>Yes | If the box supports text orientation |
-| Force Orientation<br>Force Orientation On<br>Force Orientation Off | Info (binary)<br>Action (button)<br>Action (button) | No<br>Yes<br>Yes | If the box supports text orientation |
-| LED banner Off<br>Switch off LED On<br>Switch on LED Off | Info (binary)<br>Action (button)<br>Action (button) | No<br>Yes<br>Yes | If the box can turn off the LED |
+| Force Orientation<br>Force Orientation On / Off | Info (binary)<br>Action (button) | No<br>Yes | If the box supports text orientation |
+| LED banner Off<br>Switch off LED On / on LED Off | Info (binary)<br>Action (button) | No<br>Yes | If the box can turn off the LED |
 | Screen Saver Status<br>Screen saver | Info (text)<br>Action (list) | No<br>Yes | If the box has a screen saver |
 | Animation of the light strip<br>Choice of lighting animation | Info (text)<br>Action (list) | No<br>Yes | If the box has an LED strip |
 | Status: LED strip brightness<br>LED strip brightness | Info (numeric)<br>Action (slider) | No<br>Yes | If the box has an LED strip |
-| LED strip status<br>LED banner On<br>LED banner Off | Info (binary)<br>Action (button)<br>Action (button) | No<br>Yes<br>Yes | If the box has an LED strip |
-| LED Schedule Enabled<br>LED On Schedule<br>LED Off Schedule | Info (binary)<br>Action (button)<br>Action (button) | No<br>Yes<br>Yes | If the box has an LED strip |
+| LED strip status<br>LED banner On / Off | Info (binary)<br>Action (button) | No<br>Yes | If the box has an LED strip |
+| LED Schedule Enabled<br>LED On Schedule / Off Schedule | Info (binary)<br>Action (button) | No<br>Yes | If the box has an LED strip |
 | Upcoming change to the LED schedule | Info (text) | Yes | If the box has an LED strip |
 
 ### Air Media
@@ -85,7 +83,7 @@ Box in router mode, and only if the **Create the Air Media device** option is ti
 | Send password | Action (message) | Yes | Always |
 | Start | Action (button) | Yes | Always |
 | Stop | Action (button) | Yes | Always |
-| AirMedia Server<br>Enable AirMedia Server<br>Disable AirMedia Server | Info (binary)<br>Action (button)<br>Action (button) | No<br>Yes<br>Yes | Always |
+| AirMedia Server<br>Enable / Disable AirMedia Server | Info (binary)<br>Action (button) | No<br>Yes | Always |
 | AirMedia Server Password | Action (message) | Yes | Always |
 
 ### Connected devices and Connected devices Guest Wifi
@@ -178,9 +176,9 @@ Box in router mode. See the **Network management** section below.
 | IP gateway | Info (text) | No | Always |
 | Selecting Parental Controls | Action (list) | No | Always |
 | MAC Filtering Selection | Action (list) | No | Always |
-| DHCP Status: Static IP Assignment per Device<br>DHCP: Assigning a Static IP Address to Each Device On<br>DHCP: Assigning a Static IP Address to Each Device Off | Info (binary)<br>Action (button)<br>Action (button) | No<br>Yes<br>Yes | Always |
-| Status: Force broadcast response<br>DHCP: Force a broadcast response On<br>DHCP: Force a broadcast response Off | Info (binary)<br>Action (button)<br>Action (button) | No<br>Yes<br>Yes | Always |
-| Status: Ignore requests outside the range<br>DHCP: Ignore Requests Outside the Range On<br>DHCP: Ignore Requests Outside the Range Off | Info (binary)<br>Action (button)<br>Action (button) | No<br>Yes<br>Yes | Always |
+| DHCP Status: Static IP Assignment per Device<br>DHCP: Assigning a Static IP Address to Each Device On / Off | Info (binary)<br>Action (button) | No<br>Yes | Always |
+| Status: Force broadcast response<br>DHCP: Force a broadcast response On / Off | Info (binary)<br>Action (button) | No<br>Yes | Always |
+| Status: Ignore requests outside the range<br>DHCP: Ignore Requests Outside the Range On / Off | Info (binary)<br>Action (button) | No<br>Yes | Always |
 | Connected device selection | Action (list) | No | Always |
 
 ### Network sharing
@@ -189,14 +187,14 @@ Always created.
 
 | Command | Type | Visible | Creation |
 | --- | --- | --- | --- |
-| Printer sharing<br>Enable Printer sharing<br>Disable Printer sharing | Info (binary)<br>Action (button)<br>Action (button) | No<br>Yes<br>Yes | Always |
-| Windows file sharing<br>Enable Windows file sharing<br>Disable Windows file sharing | Info (binary)<br>Action (button)<br>Action (button) | No<br>Yes<br>Yes | Always |
-| Mac file sharing<br>Enable Mac file sharing<br>Disable Mac file sharing | Info (binary)<br>Action (button)<br>Action (button) | No<br>Yes<br>Yes | Always |
-| FTP sharing<br>Enable FTP sharing<br>Disable FTP sharing | Info (binary)<br>Action (button)<br>Action (button) | No<br>Yes<br>Yes | Always |
-| Enable SMB2 - SMB3<br>Enable Enable SMB2 - SMB3<br>Disable Enable SMB2 - SMB3 | Info (binary)<br>Action (button)<br>Action (button) | No<br>Yes<br>Yes | Always |
-| Password<br>Enable Password<br>Disable Password | Info (binary)<br>Action (button)<br>Action (button) | No<br>Yes<br>Yes | Always |
-| Authorize guest access<br>Enable Authorize guest access<br>Disable Authorize guest access | Info (binary)<br>Action (button)<br>Action (button) | No<br>Yes<br>Yes | Always |
-| TFTP server<br>Enable TFTP server<br>Disable TFTP server | Info (binary)<br>Action (button)<br>Action (button) | No<br>Yes<br>Yes | Always |
+| Printer sharing<br>Enable / Disable Printer sharing | Info (binary)<br>Action (button) | No<br>Yes | Always |
+| Windows file sharing<br>Enable / Disable Windows file sharing | Info (binary)<br>Action (button) | No<br>Yes | Always |
+| Mac file sharing<br>Enable / Disable Mac file sharing | Info (binary)<br>Action (button) | No<br>Yes | Always |
+| FTP sharing<br>Enable / Disable FTP sharing | Info (binary)<br>Action (button) | No<br>Yes | Always |
+| Enable SMB2 - SMB3<br>Enable / Disable Enable SMB2 - SMB3 | Info (binary)<br>Action (button) | No<br>Yes | Always |
+| Password<br>Enable / Disable Password | Info (binary)<br>Action (button) | No<br>Yes | Always |
+| Authorize guest access<br>Enable / Disable Authorize guest access | Info (binary)<br>Action (button) | No<br>Yes | Always |
+| TFTP server<br>Enable / Disable TFTP server | Info (binary)<br>Action (button) | No<br>Yes | Always |
 | Workgroup | Info (text) | No | Always |
 | User name | Info (text) | No | Always |
 | Finder icon<br>Icon Finder Selection | Info (text)<br>Action (list) | No<br>Yes | Always |
@@ -223,7 +221,7 @@ One device per Player.
 | Player status<br>Player control | Info (text)<br>Action (list) | Yes<br>Yes | If the Player returns its status during the search |
 | Subtitles | Info (binary) | No | If the Player returns its status during the search |
 | Volume<br>Volume selection | Info (numeric)<br>Action (slider) | No<br>Yes | If the Player returns its status during the search |
-| Mute<br>Mute On<br>Mute Off | Info (binary)<br>Action (button)<br>Action (button) | No<br>Yes<br>Yes | If the Player returns its status during the search |
+| Mute<br>Mute On / Off | Info (binary)<br>Action (button) | No<br>Yes | If the Player returns its status during the search |
 | Restart | Action (button) | Yes | If the Player returns its status during the search |
 | Remote control button | Action (list) | Yes | If the Player returns its status during the search |
 | Player IPV4 address | Info (text) | No | Box in router mode only |
@@ -252,7 +250,7 @@ Always created.
 | Wifi type | Info (text) | No | Always |
 | box language<br>Language Selection | Info (text)<br>Action (list) | Yes<br>Yes | Always |
 | Standby mode available | Info (binary) | No | If the box supports standby mode |
-| Standby mode status<br>Standby mode Planning On<br>Standby mode Planning Off | Info (binary)<br>Action (button)<br>Action (button) | No<br>Yes<br>Yes | If the box supports standby mode |
+| Standby mode status<br>Standby mode Planning On / Off | Info (binary)<br>Action (button) | No<br>Yes | If the box supports standby mode |
 | Standby type status<br>Standby type choice | Info (text)<br>Action (list) | Yes<br>Yes | If the box supports standby mode |
 | Wifi standby mode | Info (binary) | No | If the box supports Eco-WiFi |
 | USB3 support | Info (text) | Yes | If the box gives the USB3 status |
@@ -261,7 +259,7 @@ Always created.
 | _name_ | Info (numeric) | Yes | One per fan |
 | _name_ | Info (numeric) | Yes | One per sensor |
 | Slot _no._ - _type_ | Info (binary) | No | One per expansion card slot |
-| 4G status<br>4G On<br>4G Off | Info (binary)<br>Action (button)<br>Action (button) | No<br>Yes<br>Yes | If a 4G card is present |
+| 4G status<br>4G On / Off | Info (binary)<br>Action (button) | No<br>Yes | If a 4G card is present |
 | 4G network status | Info (text) | Yes | If a 4G card is present |
 | 4G radio status | Info (binary) | Yes | If a 4G card is present |
 
@@ -352,15 +350,15 @@ Box in router mode.
 
 | Command | Type | Visible | Creation |
 | --- | --- | --- | --- |
-| Wifi status<br>Wifi On<br>Wifi Off | Info (binary)<br>Action (button)<br>Action (button) | No<br>Yes<br>Yes | Always |
+| Wifi status<br>Wifi On / Off | Info (binary)<br>Action (button) | No<br>Yes | Always |
 | Restart Wifi | Action (button) | Yes | Always |
-| Planning status<br>Wifi Planning On<br>Wifi Planning Off | Info (binary)<br>Action (button)<br>Action (button) | No<br>Yes<br>Yes | If the box does not support standby mode (old Wifi schedule) |
+| Planning status<br>Wifi Planning On / Off | Info (binary)<br>Action (button) | No<br>Yes | If the box does not support standby mode (old Wifi schedule) |
 | WPS status<br>Wifi Session WPS (all sessions) Off | Info (binary)<br>Action (button) | No<br>Yes | Always |
 | Mac Blanche list | Info (text) | Yes | Always |
 | MAC Black List | Info (text) | Yes | Always |
 | MAC filtering mode status<br>MAC filtering mode choice | Info (text)<br>Action (list) | Yes<br>Yes | Always |
 | Eco-WiFi mode support | Info (binary) | No | If the box supports Eco-WiFi |
-| Eco-WiFi mode status<br>Eco-WiFi mode On<br>Eco-WiFi mode Off | Info (binary)<br>Action (button)<br>Action (button) | No<br>Yes<br>Yes | If the box supports Eco-WiFi |
+| Eco-WiFi mode status<br>Eco-WiFi mode On / Off | Info (binary)<br>Action (button) | No<br>Yes | If the box supports Eco-WiFi |
 | Etat Mode Steering Wifi<br>Steering Mode Selection (Wi-Fi) | Info (numeric)<br>Action (list) | No<br>Yes | Freebox API v16 and later |
 | Wifi status _name_ | Info (text) | No | One per Wifi card |
 | List of devices connected to Wi-Fi _name_ | Info (text) | No | One per Wifi card |
@@ -378,13 +376,13 @@ To add the new commands of a device (new connected device, new disk...), open th
 
 Click the **_Parental Control Scan_** button; the plugin will create the various Freebox system devices.
 
-<p><span style="display:inline-flex;flex-direction:column;align-items:center;justify-content:center;width:130px;height:130px;background:rgb(232, 232, 234);color:rgb(115, 115, 115)"><i class="fas fa-user-shield" style="font-size:38px;font-weight:900;margin-bottom:20px;color:rgb(148, 202, 2) !important"></i><span style="font-size:14px;color:rgb(115, 115, 115)">Scan - Parental control</span></span></p>
+<p><span style="display:inline-flex;flex-direction:column;align-items:center;justify-content:flex-start;box-sizing:border-box;width:130px;height:130px;padding:22px 6px 0;text-align:center;vertical-align:top;background:rgb(232, 232, 234);color:rgb(115, 115, 115)"><i class="fas fa-user-shield" style="font-size:38px;font-weight:900;line-height:38px;margin-bottom:12px;color:rgb(148, 202, 2) !important"></i><span style="font-size:14px;line-height:18px;color:rgb(148, 202, 2)">Scan - Parental control</span></span></p>
 
 One device is created per profile, with the following commands:
 
 | Command | Type | Visible | Creation |
 | --- | --- | --- | --- |
-| State<br>Authorize<br>Block<br>Allow-Block Temporarily | Info (text)<br>Action (button)<br>Action (button)<br>Action (list) | Yes<br>Yes<br>Yes<br>Yes | Always |
+| State<br>Authorize / Block<br>Allow-Block Temporarily | Info (text)<br>Action (button)<br>Action (list) | Yes<br>Yes<br>Yes | Always |
 | Profile vacations | Info (text) | Yes | Always |
 | Devices associated with the profile | Info (text) | Yes | Always |
 | Scheduled breaks | Info (text) | Yes | Always |

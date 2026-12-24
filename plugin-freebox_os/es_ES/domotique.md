@@ -25,7 +25,7 @@ Los ajustes se hacen en el paso **Freebox Delta** del asistente de emparejamient
 
 Haga clic en el botón **_Scan - Tiles_** de la página del complemento (o en la tarjeta **Escaneo de los Tiles** del asistente de emparejamiento): se crearán los equipos y los comandos de los distintos equipos conectados.
 
-<p><span style="display:inline-flex;flex-direction:column;align-items:center;justify-content:center;width:130px;height:130px;background:rgb(232, 232, 234);color:rgb(115, 115, 115)"><i class="fas fa-home" style="font-size:38px;font-weight:900;margin-bottom:20px;color:rgb(148, 202, 2) !important"></i><span style="font-size:14px;color:rgb(115, 115, 115)">Escaneo - Tiles</span></span></p>
+<p><span style="display:inline-flex;flex-direction:column;align-items:center;justify-content:flex-start;box-sizing:border-box;width:130px;height:130px;padding:22px 6px 0;text-align:center;vertical-align:top;background:rgb(232, 232, 234);color:rgb(115, 115, 115)"><i class="fas fa-home" style="font-size:38px;font-weight:900;line-height:38px;margin-bottom:12px;color:rgb(148, 202, 2) !important"></i><span style="font-size:14px;line-height:18px;color:rgb(148, 202, 2)">Escaneo - Tiles</span></span></p>
 
 Los equipos creados aparecen en la parte **Mis equipos Home - Tiles** de la página del complemento. Sus comandos dependen de lo que la Freebox devuelve para cada equipo.
 
@@ -114,7 +114,7 @@ Para poder integrar los nuevos equipos, hay que:
 2. Reiniciar el demonio
 3. Hacer clic en el botón **_Debug Tiles_** de la página del complemento
 
-<p><span style="display:inline-flex;flex-direction:column;align-items:center;justify-content:center;width:130px;height:130px;background:rgb(232, 232, 234);color:rgb(115, 115, 115)"><i class="fas fa-question-circle" style="font-size:38px;font-weight:900;margin-bottom:20px;color:rgb(115, 115, 115) !important"></i><span style="font-size:14px;color:rgb(115, 115, 115)">Debug Tiles</span></span></p>
+<p><span style="display:inline-flex;flex-direction:column;align-items:center;justify-content:flex-start;box-sizing:border-box;width:130px;height:130px;padding:22px 6px 0;text-align:center;vertical-align:top;background:rgb(232, 232, 234);color:rgb(115, 115, 115)"><i class="fas fa-question-circle" style="font-size:38px;font-weight:900;line-height:38px;margin-bottom:12px;color:rgb(115, 115, 115) !important"></i><span style="font-size:14px;line-height:18px;color:rgb(115, 115, 115)">Debug Tiles</span></span></p>
 
 Abra un tema en el community (si ningún tema trata ya esta petición) y proporcione la siguiente información:
 

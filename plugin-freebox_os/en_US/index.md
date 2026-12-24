@@ -33,7 +33,9 @@ The information available from your Freebox Server on Jeedom is:
 
 ## Installation and Configuration
 
-Once the plugin is installed and active, no configuration is required.
+Once the plugin is installed and active, it must be paired with the Freebox: see the [Pairing]({{site.baseurl}}/plugin-freebox_os/en_US/appairage) page.
+
+<span style="color:red"><b>The daemon can only start (OK status) once the pairing is done.</b></span>
 
 ## Pairing (Authentication)
 
@@ -45,7 +47,7 @@ All the steps, the access rights to give in Freebox OS and troubleshooting are d
 
 Click the **_Scan Standard Devices_** button; the plugin will create the various standard Freebox devices.
 
-<p><span style="display:inline-flex;flex-direction:column;align-items:center;justify-content:center;width:130px;height:130px;background:rgb(232, 232, 234);color:rgb(115, 115, 115)"><i class="fas fa-bullseye" style="font-size:38px;font-weight:900;margin-bottom:20px;color:rgb(148, 202, 2) !important"></i><span style="font-size:14px;color:rgb(115, 115, 115)">Scan - standard equipment</span></span></p>
+<p><span style="display:inline-flex;flex-direction:column;align-items:center;justify-content:flex-start;box-sizing:border-box;width:130px;height:130px;padding:22px 6px 0;text-align:center;vertical-align:top;background:rgb(232, 232, 234);color:rgb(115, 115, 115)"><i class="fas fa-bullseye" style="font-size:38px;font-weight:900;line-height:38px;margin-bottom:12px;color:rgb(148, 202, 2) !important"></i><span style="font-size:14px;line-height:18px;color:rgb(148, 202, 2)">Scan - standard equipment</span></span></p>
 
 The following devices and commands will be created:
 
@@ -131,7 +133,7 @@ The following devices and commands will be created:
 
 Click the **_Parental Control Scan_** button; the plugin will create the various Freebox system devices.
 
-<p><span style="display:inline-flex;flex-direction:column;align-items:center;justify-content:center;width:130px;height:130px;background:rgb(232, 232, 234);color:rgb(115, 115, 115)"><i class="fas fa-user-shield" style="font-size:38px;font-weight:900;margin-bottom:20px;color:rgb(148, 202, 2) !important"></i><span style="font-size:14px;color:rgb(115, 115, 115)">Scan - Parental control</span></span></p>
+<p><span style="display:inline-flex;flex-direction:column;align-items:center;justify-content:flex-start;box-sizing:border-box;width:130px;height:130px;padding:22px 6px 0;text-align:center;vertical-align:top;background:rgb(232, 232, 234);color:rgb(115, 115, 115)"><i class="fas fa-user-shield" style="font-size:38px;font-weight:900;line-height:38px;margin-bottom:12px;color:rgb(148, 202, 2) !important"></i><span style="font-size:14px;line-height:18px;color:rgb(148, 202, 2)">Scan - Parental control</span></span></p>
 
 - The following devices and commands will be created:
   

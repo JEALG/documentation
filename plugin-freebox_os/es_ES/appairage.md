@@ -16,7 +16,7 @@ El emparejamiento conecta Jeedom con la Freebox: la Freebox autoriza la aplicaci
 
 En la página principal del plugin, hacer clic en **Emparejamiento**.
 
-<p><span style="display:inline-flex;flex-direction:column;align-items:center;justify-content:center;width:130px;height:130px;background:rgb(232, 232, 234);color:rgb(115, 115, 115)"><i class="fas fa-rss" style="font-size:38px;font-weight:900;margin-bottom:20px;color:rgb(115, 115, 115) !important"></i><span style="font-size:14px;color:rgb(115, 115, 115)">Emparejamiento</span></span></p>
+<p><span style="display:inline-flex;flex-direction:column;align-items:center;justify-content:flex-start;box-sizing:border-box;width:130px;height:130px;padding:22px 6px 0;text-align:center;vertical-align:top;background:rgb(232, 232, 234);color:rgb(115, 115, 115)"><i class="fas fa-rss" style="font-size:38px;font-weight:900;line-height:38px;margin-bottom:12px;color:rgb(115, 115, 115) !important"></i><span style="font-size:14px;line-height:18px;color:rgb(115, 115, 115)">Emparejamiento</span></span></p>
 
 ### Presentación del asistente
 

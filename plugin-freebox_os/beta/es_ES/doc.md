@@ -10,30 +10,28 @@ Este complemento permite recuperar la información de tu FreeboxOS (servidor Fre
 >
 > **Para que el complemento funcione, es necesario disponer de la Freebox Serveur en la versión {{ site.data.freebox_os.firmware_min }}**
 
-La información disponible de tu Freebox Servidor en Jeedom es la siguiente:
+La información y los comandos disponibles de su Freebox Server en Jeedom son (el detalle de los comandos de cada equipo está en la parte **Equipos estándar**):
 
-- **Información del sistema:**
-  - Desconectar el wifi
-  - Reiniciar tu Freebox
-  - Velocidades de Internet
-  - El estado de tu conexión
-  - Gestión del filtrado de llamadas
-- **Teléfono:** en las últimas 24 horas
-  - Número de llamadas perdidas
-  - El número de llamadas realizadas
-  - El número de llamadas recibidas
-  - Número de mensajes de voz
-- **Disco duro:**
-  - El espacio disponible en tus discos conectados al Freebox Servidor.
-- **Dispositivos conectados a la LAN y a la red Wi-Fi de invitados:**
-  - El estado de cada dispositivo DHCP
-  - Posibilidad de utilizar el comando **_Wake on LAN_** únicamente mediante escenarios
-- **Domótica (solo para el modelo DELTA):**
-  - Recopila la información de la casa conectada
+- **Sistema**: información de la box (modelo, firmware, IP, encendida desde...), temperaturas y ventiladores, idioma, reinicio, modo de espera y 4G _(si la box los admite)_
+- **Velocidades Freebox**: velocidades de subida y bajada, datos recibidos y enviados, estado y tipo de conexión, IPv4 / IPv6, información de fibra y xDSL 4G
+- **Wifi**: activar, apagar o reiniciar el Wifi, filtrado MAC (listas blanca y negra), sesiones WPS, Eco-WiFi y steering _(si la box los admite)_
+- **Pantalla LCD**: brillo, orientación, ocultar la clave Wifi, LED y tira LED _(si la box los admite)_
+- **Teléfono** (últimas 24 h): llamadas perdidas, recibidas y realizadas (número y lista), mensajes de voz, vaciar el registro o marcar todo como leído
+- **Disco duro**: ocupación de las particiones, temperatura, estado de los RAID
+- **Descargas**: número de tareas por estado, velocidades, modo de descarga, iniciar / detener
+- **Recursos compartidos en red**: compartir archivos Windows y Mac, FTP, impresora, servidor TFTP
+- **Dispositivos conectados** y **Dispositivos conectados Wifi Invitado**: presencia de cada dispositivo, Wake on LAN
+- **Gestión de redes**: IP fija, filtrado MAC, perfil del control parental, nombre y tipo de los dispositivos, opciones DHCP
+- **Player**: estado, canal, volumen, aplicaciones, teclas del mando a distancia
+- **Freeplug**, **VM** y **Air Média**: estado y comandos de cada equipo
+- **Control parental**: estado de cada perfil, autorizar, bloquear o bloquear temporalmente
+- **Domótica** _(solo Freebox Delta)_: alarma, detectores, cámaras, persianas, enchufes... ver la página [Domótica]({{site.baseurl}}/plugin-freebox_os/es_ES/domotique)
 
 ## Instalación y configuración
 
-Una vez instalado y activado el complemento, no es necesario realizar ninguna configuración.
+Una vez instalado y activado el complemento, hay que hacer el emparejamiento con la Freebox: ver la página [Emparejamiento]({{site.baseurl}}/plugin-freebox_os/es_ES/appairage).
+
+<span style="color:red"><b>El demonio solo podrá iniciarse (estado OK) una vez hecho el emparejamiento.</b></span>
 
 ## Emparejamiento (autenticación)
 
@@ -47,7 +45,7 @@ Haz clic en el botón **_Escanear equipos estándar_**; el complemento creará l
 
 > Hay un widget específico para cada equipo (casilla **"Plantilla de widget"** de la configuración avanzada del equipo). Para cambiar los colores o el diseño de los widgets, de los mosaicos de los dispositivos y de las ventanas del complemento: [Documentación CSS]({{site.baseurl}}/plugin-freebox_os/es_ES/css)
 
-<p><span style="display:inline-flex;flex-direction:column;align-items:center;justify-content:center;width:130px;height:130px;background:rgb(232, 232, 234);color:rgb(115, 115, 115)"><i class="fas fa-bullseye" style="font-size:38px;font-weight:900;margin-bottom:20px;color:rgb(148, 202, 2) !important"></i><span style="font-size:14px;color:rgb(115, 115, 115)">Escáner: equipos estándar</span></span></p>
+<p><span style="display:inline-flex;flex-direction:column;align-items:center;justify-content:flex-start;box-sizing:border-box;width:130px;height:130px;padding:22px 6px 0;text-align:center;vertical-align:top;background:rgb(232, 232, 234);color:rgb(115, 115, 115)"><i class="fas fa-bullseye" style="font-size:38px;font-weight:900;line-height:38px;margin-bottom:12px;color:rgb(148, 202, 2) !important"></i><span style="font-size:14px;line-height:18px;color:rgb(148, 202, 2)">Escáner: equipos estándar</span></span></p>
 
 Se crearán los siguientes equipos. Para cada equipo, la tabla indica sus comandos:
 
@@ -62,15 +60,15 @@ Siempre se crea.
 | Comando | Tipo | Visible | Creación |
 | --- | --- | --- | --- |
 | Estado: Brillo de la pantalla LCD<br>Brillo de la pantalla LCD | Info (numérico)<br>Acción (cursor) | No<br>Sí | Siempre |
-| Ocultar clave Wifi<br>Ocultar Wifi Clave On<br>Ocultar Wifi Key Off | Info (binario)<br>Acción (botón)<br>Acción (botón) | No<br>Sí<br>Sí | Siempre |
+| Ocultar clave Wifi<br>Ocultar Wifi Clave On / Key Off | Info (binario)<br>Acción (botón) | No<br>Sí | Siempre |
 | Orientación de estado<br>Orientación | Info (texto)<br>Acción (lista) | No<br>Sí | Si la box admite la orientación del texto |
-| Orientación de la fuerza<br>Forzar orientación On<br>Forzar Orientación Off | Info (binario)<br>Acción (botón)<br>Acción (botón) | No<br>Sí<br>Sí | Si la box admite la orientación del texto |
-| Panel LED apagado<br>Apagar LED Encendido<br>Encendido LED Apagado | Info (binario)<br>Acción (botón)<br>Acción (botón) | No<br>Sí<br>Sí | Si la box permite apagar el LED |
+| Orientación de la fuerza<br>Forzar orientación On / Orientación Off | Info (binario)<br>Acción (botón) | No<br>Sí | Si la box admite la orientación del texto |
+| Panel LED apagado<br>Apagar LED Encendido / Encendido LED Apagado | Info (binario)<br>Acción (botón) | No<br>Sí | Si la box permite apagar el LED |
 | Estado del ahorrador de pantalla<br>Ahorrador de pantalla | Info (texto)<br>Acción (lista) | No<br>Sí | Si la box tiene salvapantallas |
 | Animación de banners luminosos<br>Elección de la animación de la tira de iluminación | Info (texto)<br>Acción (lista) | No<br>Sí | Si la box tiene una tira LED |
 | Estado de luminosidad de la banda LED<br>Brillo de la tira LED | Info (numérico)<br>Acción (cursor) | No<br>Sí | Si la box tiene una tira LED |
-| Estado de las tiras de LED<br>Tira de LED Encendido<br>Banner LED Apagado | Info (binario)<br>Acción (botón)<br>Acción (botón) | No<br>Sí<br>Sí | Si la box tiene una tira LED |
-| Programación LED activada<br>Programación de encendido de LED<br>Programación de apagado de LED | Info (binario)<br>Acción (botón)<br>Acción (botón) | No<br>Sí<br>Sí | Si la box tiene una tira LED |
+| Estado de las tiras de LED<br>Tira de LED Encendido / Banner LED Apagado | Info (binario)<br>Acción (botón) | No<br>Sí | Si la box tiene una tira LED |
+| Programación LED activada<br>Programación de encendido de LED / apagado de LED | Info (binario)<br>Acción (botón) | No<br>Sí | Si la box tiene una tira LED |
 | Próximo cambio en la programación de las luces LED | Info (texto) | Sí | Si la box tiene una tira LED |
 
 ### Air Média
@@ -85,7 +83,7 @@ Box en modo router, y solo si la opción **Crear el equipo Air Media** está mar
 | Enviar contraseña | Acción (mensaje) | Sí | Siempre |
 | Inicio | Acción (botón) | Sí | Siempre |
 | Detener | Acción (botón) | Sí | Siempre |
-| Servidor AirMedia<br>Activar Servidor AirMedia<br>Desactivar Servidor AirMedia | Info (binario)<br>Acción (botón)<br>Acción (botón) | No<br>Sí<br>Sí | Siempre |
+| Servidor AirMedia<br>Activar / Desactivar Servidor AirMedia | Info (binario)<br>Acción (botón) | No<br>Sí | Siempre |
 | Contraseña del servidor AirMedia | Acción (mensaje) | Sí | Siempre |
 
 ### Dispositivos conectados y Dispositivos conectados Wifi Invitado
@@ -178,9 +176,9 @@ Box en modo router. Ver la sección **Gestión de redes** más abajo.
 | Pasarela IP | Info (texto) | No | Siempre |
 | Selección del control parental | Acción (lista) | No | Siempre |
 | Selección del filtrado MAC | Acción (lista) | No | Siempre |
-| Estado DHCP: asignación de IP fija por dispositivo<br>DHCP: asignación de una dirección IP fija por dispositivo On<br>DHCP: asignación de una dirección IP fija por dispositivo Off | Info (binario)<br>Acción (botón)<br>Acción (botón) | No<br>Sí<br>Sí | Siempre |
-| Estado: Forzar la respuesta en difusión<br>DHCP: Forzar la respuesta mediante difusión On<br>DHCP: Forzar la respuesta mediante difusión Off | Info (binario)<br>Acción (botón)<br>Acción (botón) | No<br>Sí<br>Sí | Siempre |
-| Estado Ignorar solicitudes fuera del rango<br>DHCP: ignorar las solicitudes fuera del rango On<br>DHCP: ignorar las solicitudes fuera del rango Off | Info (binario)<br>Acción (botón)<br>Acción (botón) | No<br>Sí<br>Sí | Siempre |
+| Estado DHCP: asignación de IP fija por dispositivo<br>DHCP: asignación de una dirección IP fija por dispositivo On / Off | Info (binario)<br>Acción (botón) | No<br>Sí | Siempre |
+| Estado: Forzar la respuesta en difusión<br>DHCP: Forzar la respuesta mediante difusión On / Off | Info (binario)<br>Acción (botón) | No<br>Sí | Siempre |
+| Estado Ignorar solicitudes fuera del rango<br>DHCP: ignorar las solicitudes fuera del rango On / Off | Info (binario)<br>Acción (botón) | No<br>Sí | Siempre |
 | Selección de dispositivos conectados | Acción (lista) | No | Siempre |
 
 ### Recursos compartidos en red
@@ -189,14 +187,14 @@ Siempre se crea.
 
 | Comando | Tipo | Visible | Creación |
 | --- | --- | --- | --- |
-| Compartir impresoras<br>Activar Compartir impresoras<br>Desactivar Compartir impresoras | Info (binario)<br>Acción (botón)<br>Acción (botón) | No<br>Sí<br>Sí | Siempre |
-| Uso compartido de archivos de Windows<br>Activar Uso compartido de archivos de Windows<br>Desactivar Uso compartido de archivos de Windows | Info (binario)<br>Acción (botón)<br>Acción (botón) | No<br>Sí<br>Sí | Siempre |
-| Compartir archivos en Mac<br>Activar Compartir archivos en Mac<br>Desactivar Compartir archivos en Mac | Info (binario)<br>Acción (botón)<br>Acción (botón) | No<br>Sí<br>Sí | Siempre |
-| Compartir FTP<br>Activar Compartir FTP<br>Desactivar Compartir FTP | Info (binario)<br>Acción (botón)<br>Acción (botón) | No<br>Sí<br>Sí | Siempre |
-| Activar SMB2 - SMB3<br>Activar Activar SMB2 - SMB3<br>Desactivar Activar SMB2 - SMB3 | Info (binario)<br>Acción (botón)<br>Acción (botón) | No<br>Sí<br>Sí | Siempre |
-| Contraseña<br>Activar Contraseña<br>Desactivar Contraseña | Info (binario)<br>Acción (botón)<br>Acción (botón) | No<br>Sí<br>Sí | Siempre |
-| Autorizar el acceso de invitados<br>Activar Autorizar el acceso de invitados<br>Desactivar Autorizar el acceso de invitados | Info (binario)<br>Acción (botón)<br>Acción (botón) | No<br>Sí<br>Sí | Siempre |
-| Servidor TFTP<br>Activar Servidor TFTP<br>Desactivar Servidor TFTP | Info (binario)<br>Acción (botón)<br>Acción (botón) | No<br>Sí<br>Sí | Siempre |
+| Compartir impresoras<br>Activar / Desactivar Compartir impresoras | Info (binario)<br>Acción (botón) | No<br>Sí | Siempre |
+| Uso compartido de archivos de Windows<br>Activar / Desactivar Uso compartido de archivos de Windows | Info (binario)<br>Acción (botón) | No<br>Sí | Siempre |
+| Compartir archivos en Mac<br>Activar / Desactivar Compartir archivos en Mac | Info (binario)<br>Acción (botón) | No<br>Sí | Siempre |
+| Compartir FTP<br>Activar / Desactivar Compartir FTP | Info (binario)<br>Acción (botón) | No<br>Sí | Siempre |
+| Activar SMB2 - SMB3<br>Activar / Desactivar Activar SMB2 - SMB3 | Info (binario)<br>Acción (botón) | No<br>Sí | Siempre |
+| Contraseña<br>Activar / Desactivar Contraseña | Info (binario)<br>Acción (botón) | No<br>Sí | Siempre |
+| Autorizar el acceso de invitados<br>Activar / Desactivar Autorizar el acceso de invitados | Info (binario)<br>Acción (botón) | No<br>Sí | Siempre |
+| Servidor TFTP<br>Activar / Desactivar Servidor TFTP | Info (binario)<br>Acción (botón) | No<br>Sí | Siempre |
 | Workgroup | Info (texto) | No | Siempre |
 | Nombre de usuario | Info (texto) | No | Siempre |
 | Buscador de iconos<br>Selección de iconos | Info (texto)<br>Acción (lista) | No<br>Sí | Siempre |
@@ -223,7 +221,7 @@ Un equipo por Player.
 | Estado del reproductor<br>Control del reproductor | Info (texto)<br>Acción (lista) | Sí<br>Sí | Si el Player devuelve su estado durante la búsqueda |
 | Subtítulos | Info (binario) | No | Si el Player devuelve su estado durante la búsqueda |
 | Volumen<br>Elección del volumen | Info (numérico)<br>Acción (cursor) | No<br>Sí | Si el Player devuelve su estado durante la búsqueda |
-| Silenciar<br>Silencio activado<br>Silencio desactivado | Info (binario)<br>Acción (botón)<br>Acción (botón) | No<br>Sí<br>Sí | Si el Player devuelve su estado durante la búsqueda |
+| Silenciar<br>Silencio activado / desactivado | Info (binario)<br>Acción (botón) | No<br>Sí | Si el Player devuelve su estado durante la búsqueda |
 | Reanudar | Acción (botón) | Sí | Si el Player devuelve su estado durante la búsqueda |
 | Botón del mando a distancia | Acción (lista) | Sí | Si el Player devuelve su estado durante la búsqueda |
 | Dirección IPV4 del reproductor | Info (texto) | No | Solo con la box en modo router |
@@ -252,7 +250,7 @@ Siempre se crea.
 | Tipo de Wifi | Info (texto) | No | Siempre |
 | lenguaje Box<br>Selección de idioma | Info (texto)<br>Acción (lista) | Sí<br>Sí | Siempre |
 | Modo de espera disponible | Info (binario) | No | Si la box admite el modo de espera |
-| Estado del modo de espera<br>Modo de espera Planificación On<br>Modo de espera Planificación Off | Info (binario)<br>Acción (botón)<br>Acción (botón) | No<br>Sí<br>Sí | Si la box admite el modo de espera |
+| Estado del modo de espera<br>Modo de espera Planificación On / Off | Info (binario)<br>Acción (botón) | No<br>Sí | Si la box admite el modo de espera |
 | Estado del tipo de espera<br>Elección del tipo de espera | Info (texto)<br>Acción (lista) | Sí<br>Sí | Si la box admite el modo de espera |
 | Modo de reposo Wifi | Info (binario) | No | Si la box admite Eco-WiFi |
 | Compatibilidad con USB3 | Info (texto) | Sí | Si la box da el estado del USB3 |
@@ -261,7 +259,7 @@ Siempre se crea.
 | _nombre_ | Info (numérico) | Sí | Uno por ventilador |
 | _nombre_ | Info (numérico) | Sí | Uno por sensor |
 | Ranura _n.º_ - _tipo_ | Info (binario) | No | Uno por ranura de tarjeta de expansión |
-| Estado 4G<br>4G Encendido<br>4G desactivado | Info (binario)<br>Acción (botón)<br>Acción (botón) | No<br>Sí<br>Sí | Si hay una tarjeta 4G |
+| Estado 4G<br>4G Encendido / desactivado | Info (binario)<br>Acción (botón) | No<br>Sí | Si hay una tarjeta 4G |
 | Estado de la red 4G | Info (texto) | Sí | Si hay una tarjeta 4G |
 | Estado de la radio 4G | Info (binario) | Sí | Si hay una tarjeta 4G |
 
@@ -352,15 +350,15 @@ Box en modo router.
 
 | Comando | Tipo | Visible | Creación |
 | --- | --- | --- | --- |
-| Estado Wifi<br>Wifi activado<br>Wifi apagado | Info (binario)<br>Acción (botón)<br>Acción (botón) | No<br>Sí<br>Sí | Siempre |
+| Estado Wifi<br>Wifi activado / apagado | Info (binario)<br>Acción (botón) | No<br>Sí | Siempre |
 | Reiniciar el Wifi | Acción (botón) | Sí | Siempre |
-| Estado de la planificación<br>Planificación Wifi On<br>Planificación Wifi Off | Info (binario)<br>Acción (botón)<br>Acción (botón) | No<br>Sí<br>Sí | Si la box no admite el modo de espera (antigua programación Wifi) |
+| Estado de la planificación<br>Planificación Wifi On / Off | Info (binario)<br>Acción (botón) | No<br>Sí | Si la box no admite el modo de espera (antigua programación Wifi) |
 | Estado de WPS<br>Sesión Wifi WPS (todas las sesiones) Apagado | Info (binario)<br>Acción (botón) | No<br>Sí | Siempre |
 | Lista Mac Blanche | Info (texto) | Sí | Siempre |
 | Lista negra de MAC | Info (texto) | Sí | Siempre |
 | Estado del modo de filtrado MAC<br>Elección del modo de filtrado MAC | Info (texto)<br>Acción (lista) | Sí<br>Sí | Siempre |
 | Compatible con el modo Eco-WiFi | Info (binario) | No | Si la box admite Eco-WiFi |
-| Estado del modo Eco-WiFi<br>Modo Eco-WiFi Activado<br>Modo Eco-WiFi Apagado | Info (binario)<br>Acción (botón)<br>Acción (botón) | No<br>Sí<br>Sí | Si la box admite Eco-WiFi |
+| Estado del modo Eco-WiFi<br>Modo Eco-WiFi Activado / Apagado | Info (binario)<br>Acción (botón) | No<br>Sí | Si la box admite Eco-WiFi |
 | Etat Mode Steering Wifi<br>Selección del modo de control Wi-Fi | Info (numérico)<br>Acción (lista) | No<br>Sí | API Freebox v16 y posteriores |
 | Estado Wifi _nombre_ | Info (texto) | No | Uno por tarjeta Wifi |
 | Lista de dispositivos conectados a la red wifi _nombre_ | Info (texto) | No | Uno por tarjeta Wifi |
@@ -378,13 +376,13 @@ Para añadir los nuevos comandos de un equipo (nuevo dispositivo conectado, nuev
 
 Haz clic en el botón **_Escanear control parental_**; el complemento creará los distintos dispositivos del sistema de la Freebox.
 
-<p><span style="display:inline-flex;flex-direction:column;align-items:center;justify-content:center;width:130px;height:130px;background:rgb(232, 232, 234);color:rgb(115, 115, 115)"><i class="fas fa-user-shield" style="font-size:38px;font-weight:900;margin-bottom:20px;color:rgb(148, 202, 2) !important"></i><span style="font-size:14px;color:rgb(115, 115, 115)">Escaneo - Control parental</span></span></p>
+<p><span style="display:inline-flex;flex-direction:column;align-items:center;justify-content:flex-start;box-sizing:border-box;width:130px;height:130px;padding:22px 6px 0;text-align:center;vertical-align:top;background:rgb(232, 232, 234);color:rgb(115, 115, 115)"><i class="fas fa-user-shield" style="font-size:38px;font-weight:900;line-height:38px;margin-bottom:12px;color:rgb(148, 202, 2) !important"></i><span style="font-size:14px;line-height:18px;color:rgb(148, 202, 2)">Escaneo - Control parental</span></span></p>
 
 Se crea un equipo por perfil, con los siguientes comandos:
 
 | Comando | Tipo | Visible | Creación |
 | --- | --- | --- | --- |
-| Estado<br>Autorizar<br>Bloque<br>Permitir-Bloquear Temporalmente | Info (texto)<br>Acción (botón)<br>Acción (botón)<br>Acción (lista) | Sí<br>Sí<br>Sí<br>Sí | Siempre |
+| Estado<br>Autorizar / Bloque<br>Permitir-Bloquear Temporalmente | Info (texto)<br>Acción (botón)<br>Acción (lista) | Sí<br>Sí<br>Sí | Siempre |
 | Vacaciones asociadas al perfil | Info (texto) | Sí | Siempre |
 | Dispositivos asociados al perfil | Info (texto) | Sí | Siempre |
 | Pausas programadas | Info (texto) | Sí | Siempre |
