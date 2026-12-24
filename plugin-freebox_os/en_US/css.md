@@ -2,249 +2,152 @@
 
 <img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/Freebox_OS_icon.png" class="pluginLogo" width="100" />
 
-## CSS Documentation
+## CSS documentation
 
-All of the plugin's styles are grouped into a single file: **`plugins/Freebox_OS/desktop/css/Freebox_OS.css`**.
+All the styles of the plugin are grouped in a single file: **`plugins/Freebox_OS/desktop/css/Freebox_OS.css`**.
 
 This file is used by:
 
-- the **dedicated widget** for devices (Dashboard and mobile), when the **Widget Template** checkbox is selected in the device's advanced settings;
-- the **network device tile** (Network Management / Guest Wi-Fi equipment);
-- the **Network Tool**, **Schedule** (Wi-Fi, downloads), and **Scheduled Breaks** (parental controls) windows.
+- the **dedicated widget** of the devices (Dashboard and mobile), when the **Widget template** box is checked in the advanced configuration of the device;
+- the **network device tile** (Network management / Guest Wifi devices);
+- the **Network tool**, **Planning** (Wifi, downloads) and **Scheduled pauses** (parental control) windows.
 
 > **Important**
 >
-> This file is replaced every time the plugin is updated: do not edit it directly, as your changes will be lost.
+> This file is replaced at each plugin update: do not modify it directly, your changes would be lost.
 >
-> Set your own rules in Jeedom's advanced customization: **Settings → System → Advanced Customization**, CSS tab (see the [Jeedom documentation on advanced customization](https://doc.jeedom.com/core/4.6/fr_FR/custom)). These rules are preserved during updates. If a rule isn't being applied, add `!important` at the end of the value.
+> Put your own rules in Jeedom's advanced customization: **Settings → System → Advanced customization**, CSS tab (see the [Jeedom documentation on advanced customization](https://doc.jeedom.com/core/4.6/en_US/custom)). They are kept during updates. If a rule is not applied, add `!important` at the end of the value.
 
-## Plugin Colors
+## The plugin colors
 
-| Example | Color | Value | Usage |
+| Example | Color | Value | Use |
 | :---: | --- | --- | --- |
-| <span style="display:inline-block;width:40px;height:18px;border-radius:4px;border:1px solid rgba(128,128,128,.4);background:rgb(150, 201, 39)"></SPAN> | Green | `rgb(150, 201, 39)` | "Apply" / "Start" buttons, active state, green checkmark, downward flow, sliders |
-| <span style="display:inline-block;width:40px;height:18px;border-radius:4px;border:1px solid rgba(128,128,128,.4);background:rgb(80, 140, 220)"></span> | Blue | `rgb(80, 140, 220)` | Upload speed, information badges, schedule button icons |
-| <span style="display:inline-block;width:40px;height:18px;border-radius:4px;border:1px solid rgba(128,128,128,.4);background:rgb(240, 160, 60)"></span> | Orange | `rgb(240, 160, 60)` | Warning (disk nearly full, pause name already in use) |
-| <span style="display:inline-block;width:40px;height:18px;border-radius:4px;border:1px solid rgba(128,128,128,.4);background:rgb(220, 70, 60)"></span> | Red | `rgb(220, 70, 60)` | Error, shutdown, disk full, alert value |
-| <span style="display:inline-block;width:40px;height:18px;border-radius:4px;border:1px solid rgba(128,128,128,.4);background:rgb(205, 30, 37)"></span> | Rouge Free | `rgb(205, 30, 37)` | Widget header icon |
-| <span style="display:inline-block;width:40px;height:18px;border-radius:4px;border:1px solid rgba(128,128,128,.4);background:rgb(190, 0, 0)"></span> | Jeedom Red | `var(--al-danger-color)` | "Stop," "Block," "Clear Call Log," and "Delete All Voicemails" buttons: red background from the Jeedom theme (light or dark), white text |
-| <span style="display:inline-block;width:40px;height:18px;border-radius:4px;border:1px solid rgba(128,128,128,.4);background:rgb(240, 173, 78)"></span> | Orange Jeedom | `var(--al-warning-color)` | "Restart" buttons: orange background from the Jeedom theme (light or dark), white text |
+| <span style="display:inline-block;width:40px;height:18px;border-radius:4px;border:1px solid rgba(128,128,128,.4);background:rgb(150, 201, 39)"></span> | Green | `rgb(150, 201, 39)` | "Apply" / "Start" buttons, active state, green check mark, download rate, sliders |
+| <span style="display:inline-block;width:40px;height:18px;border-radius:4px;border:1px solid rgba(128,128,128,.4);background:rgb(80, 140, 220)"></span> | Blue | `rgb(80, 140, 220)` | Upload rate, information badges, icon of the planning buttons |
+| <span style="display:inline-block;width:40px;height:18px;border-radius:4px;border:1px solid rgba(128,128,128,.4);background:rgb(240, 160, 60)"></span> | Orange | `rgb(240, 160, 60)` | Warning (disk almost full, pause name already used) |
+| <span style="display:inline-block;width:40px;height:18px;border-radius:4px;border:1px solid rgba(128,128,128,.4);background:rgb(220, 70, 60)"></span> | Red | `rgb(220, 70, 60)` | Error, stop, full disk, value in alert |
+| <span style="display:inline-block;width:40px;height:18px;border-radius:4px;border:1px solid rgba(128,128,128,.4);background:rgb(205, 30, 37)"></span> | Free red | `rgb(205, 30, 37)` | Icon of the widget header |
 
-Gray elements (lines, backgrounds, empty bars) automatically follow Jeedom's light or dark theme.
+### Button preview
 
-### Button Overview
-
-| Example | Class | Usage |
-| :---: | --- | --- |
-| <span style="display:inline-block;padding:4px 12px;border-radius:4px;font-size:13px;background:rgb(150, 201, 39);border:1px solid rgb(150, 201, 39);color:rgb(22, 26, 31)"><i class="fas fa-check"></i> Apply</span> | `fbx-apply`, `fbx-start` | Apply, start |
-| <span style="display:inline-block;padding:4px 12px;border-radius:4px;font-size:13px;background:rgb(190, 0, 0);border:1px solid rgb(190, 0, 0);color:rgb(255, 255, 255)"><i class="fas fa-stop"></i> Stop</span> | `fbx-danger` | Stop (VM, downloads, WPS session), clear call log, delete all voicemails |
-| <span style="display:inline-block;padding:4px 12px;border-radius:4px;font-size:13px;background:rgb(190, 0, 0);border:1px solid rgb(190, 0, 0);color:rgb(255, 255, 255)"><i class="fas fa-user-lock"></i> Block</span> | `fbx-block` | Block (parental controls) |
-| <span style="display:inline-block;padding:4px 12px;border-radius:4px;font-size:13px;background:rgb(240, 173, 78);border:1px solid rgb(240, 173, 78);color:rgb(255, 255, 255)"><i class="fas fa-sync"></i> Restart</span> | `fbx-warning` | Restart (Freebox, VM) |
-
-> The red color of the "Stop" button is the one used in the Jeedom theme: it's slightly different in dark mode (`rgb(185, 58, 62)`).
+| Example | Class | Use |
+| --- | --- | --- |
+| <span style="display:inline-block;padding:4px 12px;border-radius:4px;font-size:13px;background:rgb(150, 201, 39);border:1px solid rgb(150, 201, 39);color:rgb(22, 26, 31)"><i style="color:rgb(22, 26, 31) !important" class="fas fa-check"></i> Apply</span> | `fbx-apply`, `fbx-start` | Apply, start |
+| <span style="display:inline-block;padding:4px 12px;border-radius:4px;font-size:13px;background:rgb(190, 0, 0);border:1px solid rgb(190, 0, 0);color:rgb(255, 255, 255)"><i style="color:rgb(255, 255, 255) !important" class="fas fa-stop"></i> Stop</span> | `fbx-danger` | Stop (VM, downloads, WPS session), clear the call log, delete all voice messages |
+| <span style="display:inline-block;padding:4px 12px;border-radius:4px;font-size:13px;background:rgb(190, 0, 0);border:1px solid rgb(190, 0, 0);color:rgb(255, 255, 255)"><i style="color:rgb(255, 255, 255) !important" class="fas fa-user-lock"></i> Block</span> | `fbx-block` | Block (parental control) |
+| <span style="display:inline-block;padding:4px 12px;border-radius:4px;font-size:13px;background:rgb(240, 173, 78);border:1px solid rgb(240, 173, 78);color:rgb(255, 255, 255)"><i style="color:rgb(255, 255, 255) !important" class="fas fa-sync"></i> Restart</span> | `fbx-warning` | Restart (Freebox, VM) |
 
 ## The dedicated widget
 
-The widget is built using the **`fbx-widget`** class (and **`fbx-mobile`** as well on the mobile version).
+The widget is built from the **`fbx-widget`** class (plus **`fbx-mobile`** on the mobile version).
 
 | Element | Class | Description |
 | --- | --- | --- |
-| Body | `fbx-body` | Header followed by stacked sections |
-| Header | `fbx-head` | Icon or image, title, subtitle, and status badge |
-| Secondary text | `fbx-muted` | Subtitle, section title |
-| Section | `fbx-section` | Group of lines; `fbx-sep` adds a separator line |
-| Section title | `fbx-title` | Title on the left, tool buttons (`fbx-tool`) on the right, e.g., the calendar |
-| Schedule tool button | `fbx-planning` | Blue button icon that opens a schedule (Wi-Fi, parental control breaks) |
+| Body | `fbx-body` | Header then stacked parts |
+| Header | `fbx-head` | Icon or image, title, subtitle and status badge |
+| Secondary text | `fbx-muted` | Subtitle, part title |
+| Part | `fbx-section` | Group of lines; `fbx-sep` adds the separator line |
+| Part title | `fbx-title` | Title on the left, tool buttons (`fbx-tool`) on the right, e.g. the calendar |
+| Planning tool button | `fbx-planning` | Blue icon of the button that opens a planning (Wifi, parental control pauses) |
 | Info line | `fbx-info` | Label on the left, value on the right |
-| Alert value | `fbx-alert` | Value displayed in red |
-| Bar | `fbx-bar` | Bar below a line (data rates, disks); `fbx-up` = blue, `fbx-warn` = orange, `fbx-full` = red |
-| Switch | `fbx-switch` | Label on the left, toggle on the right: `fa-toggle-on` icon (green, `icon_green`) when enabled, `fa-toggle-off` (gray) when disabled |
+| Value in alert | `fbx-alert` | Value displayed in red |
+| Bar | `fbx-bar` | Bar under a line (rates, disks); `fbx-up` = blue, `fbx-warn` = orange, `fbx-full` = red |
+| Switch | `fbx-switch` | Label on the left, toggle on the right: `fa-toggle-on` icon (green, `icon_green`) if on, `fa-toggle-off` (grey) if off |
 | Line with control | `fbx-line` | Drop-down list or slider on the right |
-| Slider | `fbx-slider` | Thin track, green-filled section, value on the right |
-| Buttons | `fbx-buttons` | Side-by-side buttons (`fbx-vertical`: one below the other) |
-| Green button | `fbx-start`, `fbx-apply` | Start, Apply |
-| Stop Button | `fbx-danger` | Jeedom red background, white text: Stop (VM, downloads, WPS session), clear call log, delete all voicemails |
-| Block Button | `fbx-block` | Same colors as Stop: block (parental controls) |
-| Orange button | `fbx-warning` | Orange Jeedom background, white text: Restart (Freebox, VM) |
-| Drop-down list | `fbx-group`, `fbx-list` | Clickable title bar followed by items; `fbx-new` = new item (in bold) |
-| Item icon | `fbx-flag` | Green checkmark (`fbx-ok`) or red X in front of an item (scheduled pauses) |
-| Pending | `fbx-wait` | Command sent, waiting for a response from the Freebox |
+| Language flag | `fbx-langflag` | Flag of the chosen language in front of the "Language" list (System): `img` image |
+| Slider | `fbx-slider` | Thin track, filled part in green, value on the right |
+| Buttons | `fbx-buttons` | Buttons side by side (`fbx-vertical`: one below the other) |
+| Green button | `fbx-start`, `fbx-apply` | Start, apply |
+| Stop button | `fbx-danger` | Jeedom red background, white text: stop (VM, downloads, WPS session), clear the call log, delete all voice messages |
+| Block button | `fbx-block` | Same colors as Stop: block (parental control) |
+| Orange button | `fbx-warning` | Jeedom orange background, white text: restart (Freebox, VM) |
+| Collapsible list | `fbx-group`, `fbx-list` | Clickable title line then items; `fbx-new` = new item (in bold) |
+| Item icon | `fbx-flag` | Green check mark (`fbx-ok`) or red cross in front of an item (scheduled pauses) |
+| Remote control screen | `fbx-screen` | Player: channel number and name above the keys; `fbx-typing` = digits being typed (in green, larger) |
+| Keys | `fbx-keys` | Player: grid of remote control keys (channels, digits, volume, playback), number of columns given by the `--fbx-cols` variable; `fbx-key-empty` = empty cell |
+| Active key | `fbx-on` | Two-state key switched on (mute): icon in red |
+| Waiting | `fbx-wait` | Command sent, waiting for the Freebox answer |
 
-## A network device tile
+## The network device tile
 
 | Element | Class | Description |
 | --- | --- | --- |
-| Tile | `fbxNet-tile` | A device; `fbxNet-on` = connected (green border), `fbxNet-off` = disconnected (faded icon) |
-| Card | `fbxNet-card` | Rounded square containing the icon, name, and IP address |
-| Icon | `fbxNet-iconBox` | Image of the Freebox, or `fbxNet-fallback` if the box does not have one for this type |
-| Name | `fbxNet-name` | Up to two lines |
+| Tile | `fbxNet-tile` | One device; `fbxNet-on` = connected (green border), `fbxNet-off` = disconnected (faded icon) |
+| Card | `fbxNet-card` | Rounded square holding the icon, the name and the IP address |
+| Icon | `fbxNet-iconBox` | Freebox image, or `fbxNet-fallback` if the box has none for this type |
+| Name | `fbxNet-name` | Two lines at most |
 | IP address | `fbxNet-ip` | In italics, below the name |
-| Click | `fbxNet-click` | Dashboard: Opens the Network Tool window |
-| Category | `fbxNet-cat-…` | Device category assigned by the Freebox; see the table below |
+| Click | `fbxNet-click` | Dashboard: opens the Network tool window |
+| Category | `fbxNet-cat-…` | Device category given by the Freebox, see the table below |
 
-Each tile ports a class indicating the device category:
+Each tile has a class with the device category:
 
-| Class | Category | Device Types |
+| Class | Category | Device types |
 | --- | --- | --- |
 | `fbxNet-cat-personal_device` | Computers and mobile devices | Computer, Laptop, Smartphone, Tablet, Smartwatch |
-| `fbxNet-cat-multimedia` | Multimedia | Console, TV, Multimedia Device |
-| `fbxNet-cat-network` | Network | Printer, NAS, Network Device, IP Phone |
-| `fbxNet-cat-home` | Home | Camera, Lighting, Smart Plug, Appliances, Heating System, Shutters |
-| `fbxNet-cat-other` | Other | Other, Connected Vehicle |
+| `fbxNet-cat-multimedia` | Multimedia | Console, Television, Multimedia device |
+| `fbxNet-cat-network` | Network | Printer, NAS, Network device, IP phone |
+| `fbxNet-cat-home` | Home | Camera, Lighting, Smart plug, Household appliance, Heating system, Shutter |
+| `fbxNet-cat-other` | Other | Other, Connected vehicle |
+| `fbxNet-cat-none` | No category | Freebox Player, Freebox HD, Freebox Mini, Freebox Delta |
 
-| `fbxNet-cat-none` | Uncategorized | Freebox Player, Freebox HD, Freebox Mini, Freebox Delta |
+### The dedicated widget of connected devices
 
-### The dedicated widget for connected devices
-
-With the dedicated widget, the "Connected Devices" and "Guest Wi-Fi Connected Devices" sections group tiles by category. The tiles retain the categories listed above.
+With the dedicated widget, the "Connected devices" and "Guest Wifi connected devices" devices group the tiles by category. The tiles keep the classes above.
 
 | Element | Class | Description |
 | --- | --- | --- |
-| List | `fbxNet-list` | Widget body; ports the `--fbxNet-…` variables |
+| List | `fbxNet-list` | Body of the widget, holds the `--fbxNet-…` variables |
 | Search | `fbxNet-search` | "Search for new devices" button: full width, same style as the "Start" buttons (green background, `--fbxNet-search` variable) |
-| Category | `fbxNet-group` | One section per category, using the class `fbxNet-group-<category>` (e.g., `fbxNet-group-home`, `fbxNet-group-none` for unclassified) |
-| Category title | `fbxNet-groupHead` | Category icon and name on the left; background filled with green based on the percentage of connected devices (variables `--fbxNet-fill` and `--fbxNet-pct`) |
-| Number | `fbxNet-count` | Connected devices / devices in the category, to the right of the title |
-| Grid | `fbxNet-grid` | Grid of tiles in this category (64-px tiles, like the command widget) |
+| Category | `fbxNet-group` | One part per category, with the `fbxNet-group-<category>` class (e.g. `fbxNet-group-home`, `fbxNet-group-none` without category) |
+| Category title | `fbxNet-groupHead` | Icon and name of the category on the left; background filled in green according to the share of connected devices (`--fbxNet-fill` and `--fbxNet-pct` variables) |
+| Count | `fbxNet-count` | Connected devices / devices of the category, on the right of the title |
+| Grid | `fbxNet-grid` | Grid of the category tiles (64 px tiles, like the command widget) |
 
-## CSS variables
+## The CSS variables
 
-| Variable | Source | Role |
-| --- | --- | --- |
-| `--contrast-color` | Jeedom | Light/Dark Theme Gray |
-| `--logo-primary-color` | Jeedom | Primary theme color (border of a connected device, selected status in the schedule) |
-| `--fbx-pct` | Plugin | Section filled by a slider, calculated by the widget: do not modify it |
-| `--fbxNet-line` | Plugin | Network tile border |
-| `--fbxNet-soft` | Plugin | Network tile background |
-| `--fbxNet-hover` | Plugin | Background of a network tile on hover |
-| `--fbxNet-accent` | Plugin | Border of a connected device |
-| `--fbxNet-fill` | Plugin | Connected Devices widget: green fill for category title |
-| `--fbxNet-pct` | Plugin | Connected Devices Widget: percentage of connected devices in the category (calculated by the widget) |
-| `--fbxNet-accent-<category>` | Plugin | Border of a connected device in this category (default `--fbxNet-accent`) |
-| `--fbxNet-fill-<category>` | Plugin | Fills in the title of this category (default `--fbxNet-fill`) |
-| `--fbxNet-search` | Plugin | Connected Devices widget: background of the "Search for new devices" button (green, same as the "Start" buttons by default) |
-| `--fbxPlanning-…` | Plugin | Schedule box colors (see "Schedule Colors") |
-
-## Windows
-
-Each window has its own ID, which allows you to target specific elements without affecting other pages in Jeedom:
-
-| Window | Primary ID |
+| Variable | Role |
 | --- | --- |
-| Network Tool | `#table_hostInfo`, `#table_redir`, `#hostInfo_icon` |
-| Schedule (Wi-Fi, downloads) | `#fbxPlanning` (grid: `#fbxPlanning_grid`, legend: `#fbxPlanning_legend`) |
-| Scheduled Breaks | `#fbxPauses` (list: `#fbxPauses_table`, form: `#fbxPauses_form`) |
+| `--fbx-pct` | Filled part of a slider, computed by the widget: do not change it |
+| `--fbx-cols` | Number of columns of a key grid (player remote control), given by the widget: do not change it |
+| `--fbxNet-line` | Border of a network tile |
+| `--fbxNet-soft` | Background of a network tile |
+| `--fbxNet-hover` | Background of a network tile on hover |
+| `--fbxNet-accent` | Border of a connected device |
+| `--fbxNet-fill` | Connected devices widget: green filling of the category title |
+| `--fbxNet-pct` | Connected devices widget: share of connected devices in the category (computed by the widget) |
+| `--fbxNet-accent-<category>` | Border of a connected device of this category (default `--fbxNet-accent`) |
+| `--fbxNet-fill-<category>` | Filling of the title of this category (default `--fbxNet-fill`) |
+| `--fbxNet-search` | Connected devices widget: background of the "Search for new devices" button (green of the "Start" buttons by default) |
+| `--fbxPlanning-…` | Colors of the planning cells (see "Planning colors") |
 
-### Schedule Colors
+### Planning colors
 
-The colors of the schedule boxes (and the legend) are CSS variables and can be modified just like everything else:
+The colors of the planning cells (and of the legend) are CSS variables, which can be changed like the rest:
 
-| Example | Variable | Default value | Status |
+| Example | Variable | Default value | State |
 | :---: | --- | --- | --- |
-| <span style="display:inline-block;width:40px;height:18px;border-radius:4px;border:1px solid rgba(128,128,128,.4);background:rgb(76, 168, 52)"></SPAN> | `--fbxPlanning-wifi-on` | `rgb(76, 168, 52)` | Wi-Fi active |
-| <span style="display:inline-block;width:40px;height:18px;border-radius:4px;border:1px solid rgba(128,128,128,.4);background:rgb(190, 0, 0)"></span> | `--fbxPlanning-wifi-off` | Jeedom red `var(--al-danger-color)` | Wi-Fi in standby mode (same red as the "Stop" button) |
+| <span style="display:inline-block;width:40px;height:18px;border-radius:4px;border:1px solid rgba(128,128,128,.4);background:rgb(76, 168, 52)"></span> | `--fbxPlanning-wifi-on` | `rgb(76, 168, 52)` | Wifi on |
+| <span style="display:inline-block;width:40px;height:18px;border-radius:4px;border:1px solid rgba(128,128,128,.4);background:rgb(190, 0, 0)"></span> | `--fbxPlanning-wifi-off` | `var(--al-danger-color)` | Wifi in standby |
 | <span style="display:inline-block;width:40px;height:18px;border-radius:4px;border:1px solid rgba(128,128,128,.4);background:rgb(150, 201, 39)"></span> | `--fbxPlanning-dl-normal` | `rgb(150, 201, 39)` | Downloads: normal |
 | <span style="display:inline-block;width:40px;height:18px;border-radius:4px;border:1px solid rgba(128,128,128,.4);background:rgb(240, 160, 60)"></span> | `--fbxPlanning-dl-slow` | `rgb(240, 160, 60)` | Downloads: slow |
-| <span style="display:inline-block;width:40px;height:18px;border-radius:4px;border:1px solid rgba(128,128,128,.4);background:rgb(220, 70, 60)"></span> | `--fbxPlanning-dl-hibernate` | `rgb(220, 70, 60)` | Downloads: Off |
+| <span style="display:inline-block;width:40px;height:18px;border-radius:4px;border:1px solid rgba(128,128,128,.4);background:rgb(220, 70, 60)"></span> | `--fbxPlanning-dl-hibernate` | `rgb(220, 70, 60)` | Downloads: stopped |
 
-> Redefine these variables on `body` (rather than on `:root`) so that they take precedence over the plugin's variables.
+> Redefine these variables on `body` (and not on `:root`) so that they take precedence over the plugin ones.
 
-## Examples
+## Customizing the CSS
 
-Copy the rules below into **Settings → System → Advanced Customization**, CSS tab (see the [Jeedom documentation on advanced customization](https://doc.jeedom.com/core/4.6/fr_FR/custom)).
+To write and apply your own rules, see the [Jeedom documentation on advanced customization](https://doc.jeedom.com/core/4.6/en_US/custom).
 
-- **Change the color of the downward flow bars**
+## Jeedom core rules that take precedence over the plugin ones
 
-```css
-.fbx-widget .fbx-bar > span { background: rgb(0, 150, 136); }
-```
+The Jeedom core applies its own styles to the widgets. The plugin overrides some of them: good to know if one of your rules is not applied.
 
-- **Blue "Apply" and "Start" buttons**
-
-```css
-.fbx-widget .btn.fbx-start, .fbx-widget .btn.fbx-apply { background: rgb(80, 140, 220) !important; border-color: rgb(80, 140, 220) !important; }
-```
-
-- **Larger network tiles**
-
-```css
-.eqLogic-widget .cmds:has(.fbxNet-tile) { grid-template-columns: repeat(auto-fill, 100px); }
-.fbxNet-card { width: 100px; height: 110px; }
-```
-
-- **Network tiles: blue border for connected home devices**
-
-```css
-.fbxNet-cat-home.fbxNet-on .fbxNet-card { border-color: rgb(80, 140, 220); }
-```
-
-- **Connected devices: Title in blue and name in lowercase**
-
-```css
-.fbx-widget .fbxNet-list { --fbxNet-fill: rgba(80, 140, 220, .35); }
-.fbx-widget .fbxNet-groupHead { text-transform: none; }
-```
-
-- **Smart devices: one color per category**
-
-Each category has its own variables, which are not defined by default (same color for all): `--fbxNet-accent-<category>` (border of a connected device) and `--fbxNet-fill-<category>` (title fill), where `<category>` = `personal_device`, `network`, `multimedia`, `home`, `other`, or `none`. Example for the "Home" category in orange:
-
-```css
-body { --fbxNet-accent-home: rgb(240, 160, 60); --fbxNet-fill-home: rgba(240, 160, 60, .35); }
-```
-
-- **Wi-Fi Schedule: Standby mode shown in gray instead of red**
-
-```css
-body { --fbxPlanning-wifi-off: rgb(140, 140, 140); }
-```
-
-- **Switches: Toggle switch on (blue), toggle switch off (red)**
-
-```css
-.fbx-widget .fbx-switch .fa-toggle-on { color: rgb(80, 140, 220) !important; }
-.fbx-widget .fbx-switch .fa-toggle-off { color: rgb(220, 70, 60) !important; }
-```
-
-- **Larger switches**
-
-```css
-.fbx-widget .fbx-switch > i { font-size: 24px; }
-```
-
-- **Orange border for connected devices**
-
-```css
-.eqLogic-widget .cmds:has(.fbxNet-tile) { --fbxNet-accent: rgb(240, 160, 60); }
-```
-
-- **Button text in bold (like other Jeedom widgets)**
-
-The plugin displays button text in a non-bold font (`.fbx-widget .btn { font-weight: normal !important; }`). To revert to the core's bold font:
-
-```css
-.fbx-widget .btn { font-weight: bold !important; }
-```
-
-- **Button text color on the Dashboard**
-
-On the Dashboard, the Jeedom theme overrides the link color for all widget buttons, using a rule that starts with an ID (`#div_displayObject .btn`). A rule that starts only with classes will not take precedence, even with `!important`. So add `#div_displayObject` at the beginning, while also keeping the version without the ID for views, design, and mobile:
-
-```css
-.fbx-widget .btn.fbx-start,
-#div_displayObject .fbx-widget .btn.fbx-start,
-#div_displayObject .fbx-widget .btn.fbx-start:hover { color: rgb(255, 255, 255) !important; }
-```
-
-## Jeedom core rules that take precedence over those of the plugin
-
-The Jeedom core applies its own styles to widgets. The plugin overrides some of these styles—this is something to keep in mind if one of your rules isn't being applied.
-
-| Core Rule | Effect | What the plugin does |
+| Core rule | Effect | What the plugin does |
 | --- | --- | --- |
-| `.eqLogic-widget .btn:not(.btn-circle)` | Button text in bold | Reset to normal: `.fbx-widget .btn { font-weight: normal !important; }` |
-| `#div_displayObject .btn` (theme) | Button text in link color on the Dashboard | All plugin buttons (`fbx-start`, `fbx-apply`, `fbx-danger`, `fbx-block`, `fbx-warning`, `fbxNet-search`): rules combined with `#div_displayObject` to preserve their background and text colors in both light and dark themes |
-| `.eqLogic.eqLogic-widget .btn` (theme) | Button text in the same color as links on other pages | Plugin button colors with `!important` |
-| `.eqLogic-widget .btn` (theme) | Gray button backgrounds | Plugin button backgrounds (`fbx-start`, `fbx-apply`, `fbx-danger`, `fbx-block`, `fbx-warning`) with `!important` |
+| `.eqLogic-widget .btn:not(.btn-circle)` | Button text in bold | Set back to normal: `.fbx-widget .btn { font-weight: normal !important; }` |
+| `#div_displayObject .btn` (theme) | Button text in the link color, on the Dashboard | All the plugin buttons (`fbx-start`, `fbx-apply`, `fbx-danger`, `fbx-block`, `fbx-warning`, `fbxNet-search`): rules doubled with `#div_displayObject` to keep their background and text color, in light and dark theme |
+| `.eqLogic.eqLogic-widget .btn` (theme) | Button text in the link color, in the other pages | Colors of the plugin buttons with `!important` |
+| `.eqLogic-widget .btn` (theme) | Grey button background | Backgrounds of the plugin buttons (`fbx-start`, `fbx-apply`, `fbx-danger`, `fbx-block`, `fbx-warning`) with `!important` |
 
-> General rule: When two rules have `!important`, the one that contains an identifier (`#…`) takes precedence over the one that only has classes (`.…`). Inspect the element in the browser (right-click → Inspect) to see which rule takes precedence.
+> General rule: when two rules have `!important`, the one containing an identifier (`#…`) takes precedence over the one with only classes (`.…`). Inspect the element in the browser (right-click → Inspect) to see which rule wins.

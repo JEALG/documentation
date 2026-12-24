@@ -27,21 +27,15 @@ Ce fichier est utilisé par :
 | <span style="display:inline-block;width:40px;height:18px;border-radius:4px;border:1px solid rgba(128,128,128,.4);background:rgb(240, 160, 60)"></span> | Orange | `rgb(240, 160, 60)` | Attention (disque bientôt plein, nom de pause déjà utilisé) |
 | <span style="display:inline-block;width:40px;height:18px;border-radius:4px;border:1px solid rgba(128,128,128,.4);background:rgb(220, 70, 60)"></span> | Rouge | `rgb(220, 70, 60)` | Erreur, arrêt, disque plein, valeur en alerte |
 | <span style="display:inline-block;width:40px;height:18px;border-radius:4px;border:1px solid rgba(128,128,128,.4);background:rgb(205, 30, 37)"></span> | Rouge Free | `rgb(205, 30, 37)` | Icône de l'en-tête du widget |
-| <span style="display:inline-block;width:40px;height:18px;border-radius:4px;border:1px solid rgba(128,128,128,.4);background:rgb(190, 0, 0)"></span> | Rouge Jeedom | `var(--al-danger-color)` | Boutons "Arrêter", "Bloquer", "Vider le journal d'appels" et "Effacer tous les messages vocaux" : fond au rouge du thème Jeedom (clair ou sombre), texte blanc |
-| <span style="display:inline-block;width:40px;height:18px;border-radius:4px;border:1px solid rgba(128,128,128,.4);background:rgb(240, 173, 78)"></span> | Orange Jeedom | `var(--al-warning-color)` | Boutons "Redémarrer" : fond à l'orange du thème Jeedom (clair ou sombre), texte blanc |
-
-Les gris (traits, fonds, barres vides) suivent automatiquement le thème clair ou sombre de Jeedom.
 
 ### Aperçu des boutons
 
 | Exemple | Classe | Utilisation |
-| :---: | --- | --- |
-| <span style="display:inline-block;padding:4px 12px;border-radius:4px;font-size:13px;background:rgb(150, 201, 39);border:1px solid rgb(150, 201, 39);color:rgb(22, 26, 31)"><i class="fas fa-check"></i> Appliquer</span> | `fbx-apply`, `fbx-start` | Appliquer, démarrer |
-| <span style="display:inline-block;padding:4px 12px;border-radius:4px;font-size:13px;background:rgb(190, 0, 0);border:1px solid rgb(190, 0, 0);color:rgb(255, 255, 255)"><i class="fas fa-stop"></i> Arrêter</span> | `fbx-danger` | Arrêter (VM, téléchargements, session WPS), vider le journal d'appels, effacer tous les messages vocaux |
-| <span style="display:inline-block;padding:4px 12px;border-radius:4px;font-size:13px;background:rgb(190, 0, 0);border:1px solid rgb(190, 0, 0);color:rgb(255, 255, 255)"><i class="fas fa-user-lock"></i> Bloquer</span> | `fbx-block` | Bloquer (contrôle parental) |
-| <span style="display:inline-block;padding:4px 12px;border-radius:4px;font-size:13px;background:rgb(240, 173, 78);border:1px solid rgb(240, 173, 78);color:rgb(255, 255, 255)"><i class="fas fa-sync"></i> Redémarrer</span> | `fbx-warning` | Redémarrer (Freebox, VM) |
-
-> Le rouge du bouton "Arrêter" est celui du thème Jeedom : un peu différent en thème sombre (`rgb(185, 58, 62)`).
+| --- | --- | --- |
+| <span style="display:inline-block;padding:4px 12px;border-radius:4px;font-size:13px;background:rgb(150, 201, 39);border:1px solid rgb(150, 201, 39);color:rgb(22, 26, 31)"><i style="color:rgb(22, 26, 31) !important" class="fas fa-check"></i> Appliquer</span> | `fbx-apply`, `fbx-start` | Appliquer, démarrer |
+| <span style="display:inline-block;padding:4px 12px;border-radius:4px;font-size:13px;background:rgb(190, 0, 0);border:1px solid rgb(190, 0, 0);color:rgb(255, 255, 255)"><i style="color:rgb(255, 255, 255) !important" class="fas fa-stop"></i> Arrêter</span> | `fbx-danger` | Arrêter (VM, téléchargements, session WPS), vider le journal d'appels, effacer tous les messages vocaux |
+| <span style="display:inline-block;padding:4px 12px;border-radius:4px;font-size:13px;background:rgb(190, 0, 0);border:1px solid rgb(190, 0, 0);color:rgb(255, 255, 255)"><i style="color:rgb(255, 255, 255) !important" class="fas fa-user-lock"></i> Bloquer</span> | `fbx-block` | Bloquer (contrôle parental) |
+| <span style="display:inline-block;padding:4px 12px;border-radius:4px;font-size:13px;background:rgb(240, 173, 78);border:1px solid rgb(240, 173, 78);color:rgb(255, 255, 255)"><i style="color:rgb(255, 255, 255) !important" class="fas fa-sync"></i> Redémarrer</span> | `fbx-warning` | Redémarrer (Freebox, VM) |
 
 ## Le widget dédié
 
@@ -95,7 +89,6 @@ Chaque tuile porte une classe avec la catégorie de l'appareil :
 | `fbxNet-cat-network` | Réseau | Imprimante, NAS, Périphérique réseau, Téléphone IP |
 | `fbxNet-cat-home` | Maison | Caméra, Éclairage, Prise connectée, Électroménager, Système thermique, Volet |
 | `fbxNet-cat-other` | Autres | Autre, Véhicule connecté |
-
 | `fbxNet-cat-none` | Sans catégorie | Freebox Player, Freebox HD, Freebox Mini, Freebox Delta |
 
 ### Le widget dédié des appareils connectés
@@ -113,32 +106,20 @@ Avec le widget dédié, les équipements "Appareils connectés" et "Appareils co
 
 ## Les variables CSS
 
-| Variable | Origine | Rôle |
-| --- | --- | --- |
-| `--contrast-color` | Jeedom | Gris du thème clair / sombre |
-| `--logo-primary-color` | Jeedom | Couleur principale du thème (bordure d'un appareil connecté, état choisi dans le planning) |
-| `--fbx-pct` | Plugin | Partie remplie d'un curseur, calculée par le widget : ne pas la modifier |
-| `--fbx-cols` | Plugin | Nombre de colonnes d'une grille de touches (télécommande du player), donné par le widget : ne pas la modifier |
-| `--fbxNet-line` | Plugin | Bordure d'une tuile réseau |
-| `--fbxNet-soft` | Plugin | Fond d'une tuile réseau |
-| `--fbxNet-hover` | Plugin | Fond d'une tuile réseau au survol |
-| `--fbxNet-accent` | Plugin | Bordure d'un appareil connecté |
-| `--fbxNet-fill` | Plugin | Widget Appareils connectés : vert de remplissage du titre de catégorie |
-| `--fbxNet-pct` | Plugin | Widget Appareils connectés : part des appareils connectés de la catégorie (calculée par le widget) |
-| `--fbxNet-accent-<catégorie>` | Plugin | Bordure d'un appareil connecté de cette catégorie (par défaut `--fbxNet-accent`) |
-| `--fbxNet-fill-<catégorie>` | Plugin | Remplissage du titre de cette catégorie (par défaut `--fbxNet-fill`) |
-| `--fbxNet-search` | Plugin | Widget Appareils connectés : fond du bouton "Rechercher les nouveaux appareils" (vert des boutons "Démarrer" par défaut) |
-| `--fbxPlanning-…` | Plugin | Couleurs des cases du planning (voir "Couleurs du planning") |
-
-## Les fenêtres
-
-Chaque fenêtre a son propre identifiant, ce qui permet de cibler ses éléments sans toucher aux autres pages de Jeedom :
-
-| Fenêtre | Identifiant principal |
+| Variable | Rôle |
 | --- | --- |
-| Outil réseau | `#table_hostInfo`, `#table_redir`, `#hostInfo_icon` |
-| Planning (Wifi, téléchargements) | `#fbxPlanning` (grille : `#fbxPlanning_grid`, légende : `#fbxPlanning_legend`) |
-| Pauses planifiées | `#fbxPauses` (liste : `#fbxPauses_table`, formulaire : `#fbxPauses_form`) |
+| `--fbx-pct` | Partie remplie d'un curseur, calculée par le widget : ne pas la modifier |
+| `--fbx-cols` | Nombre de colonnes d'une grille de touches (télécommande du player), donné par le widget : ne pas la modifier |
+| `--fbxNet-line` | Bordure d'une tuile réseau |
+| `--fbxNet-soft` | Fond d'une tuile réseau |
+| `--fbxNet-hover` | Fond d'une tuile réseau au survol |
+| `--fbxNet-accent` | Bordure d'un appareil connecté |
+| `--fbxNet-fill` | Widget Appareils connectés : vert de remplissage du titre de catégorie |
+| `--fbxNet-pct` | Widget Appareils connectés : part des appareils connectés de la catégorie (calculée par le widget) |
+| `--fbxNet-accent-<catégorie>` | Bordure d'un appareil connecté de cette catégorie (par défaut `--fbxNet-accent`) |
+| `--fbxNet-fill-<catégorie>` | Remplissage du titre de cette catégorie (par défaut `--fbxNet-fill`) |
+| `--fbxNet-search` | Widget Appareils connectés : fond du bouton "Rechercher les nouveaux appareils" (vert des boutons "Démarrer" par défaut) |
+| `--fbxPlanning-…` | Couleurs des cases du planning (voir "Couleurs du planning") |
 
 ### Couleurs du planning
 
@@ -147,99 +128,16 @@ Les couleurs des cases du planning (et de la légende) sont des variables CSS, m
 | Exemple | Variable | Valeur par défaut | État |
 | :---: | --- | --- | --- |
 | <span style="display:inline-block;width:40px;height:18px;border-radius:4px;border:1px solid rgba(128,128,128,.4);background:rgb(76, 168, 52)"></span> | `--fbxPlanning-wifi-on` | `rgb(76, 168, 52)` | Wifi actif |
-| <span style="display:inline-block;width:40px;height:18px;border-radius:4px;border:1px solid rgba(128,128,128,.4);background:rgb(190, 0, 0)"></span> | `--fbxPlanning-wifi-off` | rouge Jeedom `var(--al-danger-color)` | Wifi en veille (même rouge que le bouton "Arrêter") |
+| <span style="display:inline-block;width:40px;height:18px;border-radius:4px;border:1px solid rgba(128,128,128,.4);background:rgb(190, 0, 0)"></span> | `--fbxPlanning-wifi-off` | `var(--al-danger-color)` | Wifi en veille |
 | <span style="display:inline-block;width:40px;height:18px;border-radius:4px;border:1px solid rgba(128,128,128,.4);background:rgb(150, 201, 39)"></span> | `--fbxPlanning-dl-normal` | `rgb(150, 201, 39)` | Téléchargements : normal |
 | <span style="display:inline-block;width:40px;height:18px;border-radius:4px;border:1px solid rgba(128,128,128,.4);background:rgb(240, 160, 60)"></span> | `--fbxPlanning-dl-slow` | `rgb(240, 160, 60)` | Téléchargements : lent |
 | <span style="display:inline-block;width:40px;height:18px;border-radius:4px;border:1px solid rgba(128,128,128,.4);background:rgb(220, 70, 60)"></span> | `--fbxPlanning-dl-hibernate` | `rgb(220, 70, 60)` | Téléchargements : arrêt |
 
 > Redéfinissez ces variables sur `body` (et non sur `:root`) pour qu'elles passent avant celles du plugin.
 
-## Exemples
+## Personnaliser le CSS
 
-Les règles ci-dessous sont à copier dans **Réglages → Système → Personnalisation avancée**, onglet CSS (voir la [documentation Jeedom de la personnalisation avancée](https://doc.jeedom.com/core/4.6/fr_FR/custom)).
-
-- **Changer la couleur des barres de débit descendant**
-
-```css
-.fbx-widget .fbx-bar > span { background: rgb(0, 150, 136); }
-```
-
-- **Boutons "Appliquer" et "Démarrer" en bleu**
-
-```css
-.fbx-widget .btn.fbx-start, .fbx-widget .btn.fbx-apply { background: rgb(80, 140, 220) !important; border-color: rgb(80, 140, 220) !important; }
-```
-
-- **Tuiles réseau plus grandes**
-
-```css
-.eqLogic-widget .cmds:has(.fbxNet-tile) { grid-template-columns: repeat(auto-fill, 100px); }
-.fbxNet-card { width: 100px; height: 110px; }
-```
-
-- **Tuiles réseau : bordure bleue pour les appareils de la maison connectés**
-
-```css
-.fbxNet-cat-home.fbxNet-on .fbxNet-card { border-color: rgb(80, 140, 220); }
-```
-
-- **Appareils connectés : remplissage du titre en bleu et nom en minuscules**
-
-```css
-.fbx-widget .fbxNet-list { --fbxNet-fill: rgba(80, 140, 220, .35); }
-.fbx-widget .fbxNet-groupHead { text-transform: none; }
-```
-
-- **Appareils connectés : une couleur par catégorie**
-
-Chaque catégorie a ses propres variables, non définies par défaut (même couleur pour toutes) : `--fbxNet-accent-<catégorie>` (bordure d'un appareil connecté) et `--fbxNet-fill-<catégorie>` (remplissage du titre), avec `<catégorie>` = `personal_device`, `network`, `multimedia`, `home`, `other` ou `none`. Exemple pour la catégorie Maison en orange :
-
-```css
-body { --fbxNet-accent-home: rgb(240, 160, 60); --fbxNet-fill-home: rgba(240, 160, 60, .35); }
-```
-
-- **Planning Wifi : veille en gris au lieu du rouge**
-
-```css
-body { --fbxPlanning-wifi-off: rgb(140, 140, 140); }
-```
-
-- **Interrupteurs : bascule activée en bleu, bascule désactivée en rouge**
-
-```css
-.fbx-widget .fbx-switch .fa-toggle-on { color: rgb(80, 140, 220) !important; }
-.fbx-widget .fbx-switch .fa-toggle-off { color: rgb(220, 70, 60) !important; }
-```
-
-- **Interrupteurs plus grands**
-
-```css
-.fbx-widget .fbx-switch > i { font-size: 24px; }
-```
-
-- **Bordure orange pour les appareils connectés**
-
-```css
-.eqLogic-widget .cmds:has(.fbxNet-tile) { --fbxNet-accent: rgb(240, 160, 60); }
-```
-
-- **Texte des boutons en gras (comme les autres widgets de Jeedom)**
-
-Le plugin affiche le texte des boutons sans gras (`.fbx-widget .btn { font-weight: normal !important; }`). Pour revenir au gras du core :
-
-```css
-.fbx-widget .btn { font-weight: bold !important; }
-```
-
-- **Couleur du texte d'un bouton sur le Dashboard**
-
-Sur le Dashboard, le thème de Jeedom impose la couleur des liens au texte de tous les boutons des widgets, avec une règle qui commence par un identifiant (`#div_displayObject .btn`). Une règle qui ne commence que par des classes ne passe pas avant, même avec `!important`. Ajoutez donc `#div_displayObject` devant, en gardant aussi la version sans identifiant pour les vues, le design et le mobile :
-
-```css
-.fbx-widget .btn.fbx-start,
-#div_displayObject .fbx-widget .btn.fbx-start,
-#div_displayObject .fbx-widget .btn.fbx-start:hover { color: rgb(255, 255, 255) !important; }
-```
+Pour écrire et appliquer vos propres règles, voir la [documentation Jeedom de la personnalisation avancée](https://doc.jeedom.com/core/4.6/fr_FR/custom).
 
 ## Règles du core Jeedom qui passent avant celles du plugin
 
