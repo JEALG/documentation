@@ -8,7 +8,7 @@
 
 > **_Zur Erinnerung_**: Wenn keine Informationen zum Update vorliegen, bedeutet dies, dass es sich ausschließlich um Aktualisierungen der Dokumentation, Übersetzungen oder Korrekturen kleinerer Fehler handelt.
 >
-> **Achtung: Damit das Plugin funktioniert, muss die Freebox-Server-Version 4.8.18 installiert sein.**
+> **Achtung: Damit das Plugin funktioniert, muss die Freebox-Server-Version {{ site.data.freebox_os.firmware_min }} installiert sein.**
 
 ### Newsfeed
 

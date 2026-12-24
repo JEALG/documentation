@@ -8,7 +8,7 @@
 
 > **_Please note_**: If there is no information about the update, it means that the update consists solely of documentation updates, translations, or minor bug fixes.
 >
-> **Note: You must have Freebox Server version 4.8.18 for the plugin to work.**
+> **Note: You must have Freebox Server version {{ site.data.freebox_os.firmware_min }} for the plugin to work.**
 
 ### News Feed
 

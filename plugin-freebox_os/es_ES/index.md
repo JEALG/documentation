@@ -8,7 +8,7 @@
 Este complemento permite recuperar la información de tu FreeboxOS (servidor Freebox Révolution, 4K, DELTA, POP o Ultra) e interactuar con él a través de widgets o escenarios que incorporan los comandos creados.
 
 >
-> **Para que el complemento funcione, es necesario disponer de la Freebox Serveur en la versión 4.12.1**
+> **Para que el complemento funcione, es necesario disponer de la Freebox Serveur en la versión {{ site.data.freebox_os.firmware_min }}**
 
 La información disponible de tu Freebox Servidor en Jeedom es la siguiente:
 
@@ -235,51 +235,9 @@ Es necesario rellenar los siguientes campos
 
 Esta gestión se realiza a través de la interfaz desde el widget de dispositivos conectados o desde un escenario.
 
-## Freebox Delta
+## Freebox Delta "Domótica"
 
-> La Freebox Delta ofrece un paquete de seguridad y permite conectarse a determinados dispositivos.
-
-Haz clic en el botón **_Scan Tiles_**; se crearán los dispositivos y los controles de los distintos dispositivos conectados.
-
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/recherche_tiles.png" alt="Búsqueda de equipos específicos de Freebox Delta" width="60" /></p>
-
-### Estado de la alarma
-
-> El complemento muestra el estado de la alarma mediante el comando «Estado de la alarma».
-
-![Estado de la alarma]({{site.baseurl}}/plugin-freebox_os/{{site.img}}/alarme_statut.png)
-Los valores posibles son:
-
-> **inactivo** = Alarma desactivada
-> **alarm_1_arming** = La alarma principal está activada; se trata de una cuenta atrás en la que solo los sensores que no se encuentran en la zona pueden activar la alerta
-> **alarm_2_arming** = La alarma parcial está activada; se trata de una cuenta atrás en la que solo los sensores que no se encuentran en la zona pueden activar la alerta
-> **alarm_1_armed** = Alarma general activada
-> **alarm_2_armed** = Alarma parcial activada
-> **alarm1_alert_timer** = La alarma principal se ha activado mediante un sensor en la zona horaria y la sirena sonará tras una cuenta atrás
-> **alarm2_alert_timer** = La alarma nocturna se ha activado mediante un sensor en la zona horaria y la sirena sonará tras una cuenta atrás
-> **alerta** = Suena la sirena
-
-> El sistema de alarma es compatible con Homebridge y la aplicación móvil: no es necesario realizar ninguna configuración.
-> Para facilitar la integración, se han añadido comandos de información que permiten interactuar con el complemento «Alarma».
->
-> - **Activo** = Información binaria (1 = Alarma activada)
-> - **Estado** = Información binaria (1 = Sirena activa)
-
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/alarme_dashboard.png" alt="Estado de la alarma" width="250" /></p>
-
-### Estado del mando a distancia
-
-> El complemento registra el historial del mando a distancia y muestra la última acción realizada con él.
-
-- Los valores posibles son:
-  > **null** o **0** = Sin estado
-  > **1** = Alarma principal
-  > **2** = Desactivación
-  > **3** = Alarma secundaria
-
-### Las cámaras
-
-> Las cámaras se crean automáticamente si está instalado el complemento de cámara
+La parte de domótica de la Freebox Delta (Tiles, alarma, mando a distancia, cámaras, Home Adapters) se describe en su propia página: [Domótica]({{site.baseurl}}/plugin-freebox_os/es_ES/domotique).
 
 ## Tiempo de actualización (Cron) de los equipos
 
@@ -294,58 +252,4 @@ Los valores posibles son:
   >
   > Cuanto más corto sea el tiempo, mayor será la carga sobre la CPU de la Freebox.
 
-- Desde la versión 20210507 del complemento, para la **sección de domótica**
-  > Por defecto, hay una tarea Cron de actualización global activada
-  >
-  > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/cron_tiles.png" alt="Tiempo de actualización" width="800" /></p>
-  >
-  > Si esta opción está desactivada, el **Cron se configurará en 1 minuto**
-
-## Los tiles
-
-*No todos los dispositivos están necesariamente integrados en el sistema, dada la evolución de la Freebox*S
-
-- Para poder integrar los nuevos sistemas, es necesario:
-
-  > Poner el complemento en modo de depuración
-  > Reiniciar el demonio
-  > Crear **_Debug Tiles_**
-
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/debug.png" alt="Debug Tiles" width="60" /></p>
-
-Abre un tema (si aún no hay ninguno que trate esta consulta) en la comunidad y facilita la siguiente información:
-
-- Hacer una captura de pantalla del equipo
-
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/tiles1.png" alt="Equipamiento tiles 1" width="800" /></p>
-
-- Hacer una captura de pantalla de los controles del equipo
-
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/tiles2.png" alt="Equipo tiles 2" width="800" /></p>
-
-- Proporciona los registros en formato de texto y no una captura de pantalla
-  > [Ver el apartado **11**. Formatear correctamente](https://community.jeedom.com/t/comment-nous-aider-a-vous-aider-ou-comment-poser-une-bonne-question/34932)
-
-```
-    [2020-08-24 07:37:41][DEBUG] : ┌───────── Commande trouvée pour l'équipement FREEBOX : FREEBOX - Eclairage Canapé -- Pièce : Salon (Node ID 9)
-[2020-08-24 07:37:41][DEBUG] : │ Label : Enclenché -- Name : switch_state
-[2020-08-24 07:37:41][DEBUG] : │ Type (eq) : light -- Action (eq): intensity_picker
-[2020-08-24 07:37:41][DEBUG] : │ Index : 0 -- Value Type : bool -- Access : rw
-[2020-08-24 07:37:41][DEBUG] : │ Valeur actuelle :
-[2020-08-24 07:37:41][DEBUG] : │ Range : ----- -- Range color : -
-[2020-08-24 07:37:41][DEBUG] : │ Name: Etat -- Type : info -- LogicalID : 0 -- Template Widget / Ligne : core::light/0-- Type de générique : LIGHT_STATE -- Inverser : 0 -- Icône :  -- Min/Max : default/default
-[2020-08-24 07:37:41][DEBUG] : │ No Repeat pour l'info avec le nom : Etat
-[2020-08-24 07:37:41][DEBUG] : │ Name: On -- Type : action -- LogicalID : PB_On -- Template Widget / Ligne : core::light/1-- Type de générique : LIGHT_ON -- Inverser : 0 -- Icône :  -- Min/Max : default/default
-[2020-08-24 07:37:41][DEBUG] : │ Name: Off -- Type : action -- LogicalID : PB_Off -- Template Widget / Ligne : core::light/0-- Type de générique : LIGHT_OFF -- Inverser : 0 -- Icône :  -- Min/Max : default/default
-[2020-08-24 07:37:41][DEBUG] : └─────────
-[2020-08-24 07:37:41][DEBUG] : ┌───────── Commande trouvée pour l'équipement FREEBOX : FREEBOX - Eclairage Canapé -- Pièce : Salon (Node ID 9)
-[2020-08-24 07:37:41][DEBUG] : │ Label : Luminosité -- Name : luminosity
-[2020-08-24 07:37:41][DEBUG] : │ Type (eq) : light -- Action (eq): intensity_picker
-[2020-08-24 07:37:41][DEBUG] : │ Index : 2 -- Value Type : int -- Access : rw
-[2020-08-24 07:37:41][DEBUG] : │ Valeur actuelle : 254
-[2020-08-24 07:37:41][DEBUG] : │ Range : ----- -- Range color : -
-[2020-08-24 07:37:41][DEBUG] : │ Name: Etat Luminosité -- Type : info -- LogicalID : 2 -- Template Widget / Ligne : /0-- Type de générique : LIGHT_COLOR -- Inverser : 0 -- Icône :  -- Min/Max : 0/255
-[2020-08-24 07:37:41][DEBUG] : │ No Repeat pour l'info avec le nom : Etat Luminosité
-[2020-08-24 07:37:41][DEBUG] : │ Name: Luminosité -- Type : action -- LogicalID : 2 -- Template Widget / Ligne : default/0-- Type de générique : LIGHT_SET_COLOR -- Inverser : 0 -- Icône :  -- Min/Max : 0/255
-[2020-08-24 07:37:41][DEBUG] : └─────────
-```
+- Para la **parte de domótica** de la Freebox Delta: ver la página [Domótica]({{site.baseurl}}/plugin-freebox_os/es_ES/domotique).

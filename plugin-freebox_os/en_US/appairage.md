@@ -8,7 +8,7 @@ Pairing links Jeedom to the Freebox: the Freebox authorizes the plugin applicati
 
 > **Prerequisites**
 >
-> - The Freebox must have the minimum firmware indicated at the beginning of the changelog.
+> - The Freebox Server must be at least version **{{ site.data.freebox_os.firmware_min }}**.
 > - Jeedom must have a name (**Settings → System → Configuration**, **General** tab): without a name, pairing cannot continue.
 > - You must be able to reach the Freebox during pairing: the authorization request has to be confirmed on the Freebox screen, within a short time.
 
@@ -184,4 +184,4 @@ If there is a problem, set the plugin log to **Debug** mode and provide the **Fr
 0018|[2024-10-11 18:53:59] INFO  ──────────▶︎ Étape : end
 ```
 
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/debug_log.png" alt="Enabling the debug log" width="300" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/debug_log.png" alt="Enabling the debug log" width="600" /></p>

@@ -8,7 +8,7 @@
 Ce plugin permet de récupérer les informations de votre FreeboxOS (Serveur Freebox Révolution ou 4K ou DELTA ou POP ou Ultra) et d’interagir avec via des widgets ou des scénarios reprenant les commandes créées.
 
 >
-> **Il est nécessaire d'avoir la Freebox Serveur en version 4.12.1 pour que le plugin fonctionne**
+> **Il est nécessaire d'avoir la Freebox Serveur en version {{ site.data.freebox_os.firmware_min }} pour que le plugin fonctionne**
 
 Les informations disponibles de votre Freebox Serveur sur Jeedom sont :
 
@@ -49,87 +49,384 @@ Cliquer sur le bouton **_Scan équipements standards_**, le plugin va créer les
 
 <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/recherche_systeme.png" alt="Recherche des équipements systèmes" width="60" /></p>
 
-Les équipements et les commandes suivants vont être créés :
+Les équipements suivants vont être créés. Pour chaque équipement, le tableau donne ses commandes :
 
-- **Afficheur LCD**
-  - Réglage de la luminosité
-  - Réglage de l'orientation du texte
-  - Cacher la clef Wifi
-  - Gestion des bandeaux luminieux (si la box est compatible)
-  - Eteindre la LED (si la box est compatible)
-- **Air Média** (seulement si l'option **Créer l'équipement Air Média** est cochée dans les réglages)
-  - Choix du player et du type de média (photo, vidéo) pris en charge par ce player
-  - URL de la vidéo ou chemin de la photo sur la Freebox, mot de passe du player s'il est protégé
-  - AirMedia Start / Stop
-  - Serveur AirMedia de la Freebox : état, activation / désactivation, mot de passe
-- **Appareils connectés** et **Appareils connectés Wifi Invité**
-  - Ensemble des appareils connectés à la Freebox
-  - Possibilité d'utiliser la commande **_Wake on LAN_** (uniquement par scénario)
-- **Disque Dur**
-  - Occupation du disque
-  - Température
-  - Type de raid (uniquement pour les Freebox compatible)
-- **Freebox Débits**
-  - Freebox rate down, rate up, bandwidth up, bandwidth down
-  - Freebox media
-  - Freebox state
-  - Type de connexion
-  - État de la connexion
-  - IP
-  - Réponse au ping
-- **Player**
-  - Mac
-  - Type
-  - Modèle
-  - Version
-  - API disponible
-  - Disponible sur le réseau
-  - État (allumé ou éteint)
-    > La commande est créée uniquement si le Player renvoie son état et possède un ID.
-    > **Il faut absolument que le Player soit sous tension et pas en veille prolongée (Révolution) lors de la recherche**
-    > Les Player mini4K/POP sont disponibles mais ils ne remontent pas l'état
-- **Partage Windows - Mac**
-  - Activer / Désactiver le Partage de fichiers Mac, Windows, FTP
-  - Activer / Désactiver le Partage Imprimante (disponible uniquement si SMBv2 n'est pas actif)
-- **Système**
-  - Update
-  - Reboot
-  - Freebox firmware version
-  - Mac
-  - IP v4/v6
-  - Vitesse ventilateur
-  - Températures _(temp sw, temp cpub, temp cpum)_
-  - Allumée depuis
-  - board name
-  - serial
-  - 4G si la carte est présente dans la Freebox
-- **Téléphone** sur les dernières 24h
-  - Nombre Appels Manqués / Reçus / Passés
-  - Liste Appels Manqués / Reçus / Passés
-  - Le nombre de message vocal
-  - Liste des messages vocaux Lu et nouveau
-- **Téléchargements**
-  - Nombre de tâches
-  - Nombre de tâches actives, en extraction, en réparation, en vérification, en attente, en erreur, stoppées, terminées, de flux RSS, de flux RSS non lus
-  - Téléchargement en cours
-  - Vitesse réception, émission
-  - Start, Stop
-  - Mode de téléchargement
-  - État du planning
-  - État connexion
-- **VM** (uniquement pour les Freebox compatible)
-  - Statut
-  - Action possible : Stop, Redémarrer, Start
-  - info : Nb de CPU, Adresse Mac, Mémoire, Port USB, Écran Virtuel, Type de Disque
-- **Wifi**
-  - Statut du wifi
-  - Wifi On Off
-  - Gestion du filtrage des appels
-  - État du planning
-  - Session WPS ON/OFF
-  - Liste mac noire
-  - Liste mac blanche
-  - État carte wifi
+- **Visible** : affichage de la commande sur le widget à la création (modifiable ensuite dans l'onglet Commandes de l'équipement)
+- **Création** : condition de création de la commande. Les commandes qui dépendent de la box ne sont créées que si la box gère la fonction
+- les textes en _italique_ sont remplacés par les informations de la Freebox (nom, numéro de série...)
+
+### Afficheur LCD
+
+Toujours créé.
+
+| Commande | Type | Visible | Création |
+| --- | --- | --- | --- |
+| Etat Luminosité écran LCD | Info (numérique) | Non | Toujours |
+| Luminosité écran LCD | Action (curseur) | Oui | Toujours |
+| Cacher Clef Wifi | Info (binaire) | Non | Toujours |
+| Cacher Clef Wifi On | Action (bouton) | Oui | Toujours |
+| Cacher Clef Wifi Off | Action (bouton) | Oui | Toujours |
+| Etat Orientation | Info (texte) | Non | Si la box gère l'orientation du texte |
+| Orientation | Action (liste) | Oui | Si la box gère l'orientation du texte |
+| Forcer Orientation | Info (binaire) | Non | Si la box gère l'orientation du texte |
+| Forcer Orientation On | Action (bouton) | Oui | Si la box gère l'orientation du texte |
+| Forcer Orientation Off | Action (bouton) | Oui | Si la box gère l'orientation du texte |
+| Bandeau LED Eteint | Info (binaire) | Non | Si la box permet d'éteindre la LED |
+| Eteindre LED On | Action (bouton) | Oui | Si la box permet d'éteindre la LED |
+| Allumer LED Off | Action (bouton) | Oui | Si la box permet d'éteindre la LED |
+| Etat Economiseur écran | Info (texte) | Non | Si la box a un économiseur d'écran |
+| Economiseur écran | Action (liste) | Oui | Si la box a un économiseur d'écran |
+| Animation du bandeau lumineux | Info (texte) | Non | Si la box a un bandeau LED |
+| Choix animation du bandeau lumineux | Action (liste) | Oui | Si la box a un bandeau LED |
+| Etat Luminosité du bandeau LED | Info (numérique) | Non | Si la box a un bandeau LED |
+| Luminosité du bandeau LED | Action (curseur) | Oui | Si la box a un bandeau LED |
+| Etat du bandeau de LED | Info (binaire) | Non | Si la box a un bandeau LED |
+| Bandeau LED On | Action (bouton) | Oui | Si la box a un bandeau LED |
+| Bandeau LED Off | Action (bouton) | Oui | Si la box a un bandeau LED |
+| Planning LED activé | Info (binaire) | Non | Si la box a un bandeau LED |
+| Planning LED On | Action (bouton) | Oui | Si la box a un bandeau LED |
+| Planning LED Off | Action (bouton) | Oui | Si la box a un bandeau LED |
+| Prochain changement du planning LED | Info (texte) | Oui | Si la box a un bandeau LED |
+
+### Air Média
+
+Box en mode routeur, et seulement si l'option **Créer l'équipement Air Média** est cochée dans les réglages.
+
+| Commande | Type | Visible | Création |
+| --- | --- | --- | --- |
+| Choix du Player AirMedia | Action (liste) | Oui | Toujours |
+| Choix du Media | Action (liste) | Oui | Toujours |
+| Envoyer URL | Action (message) | Oui | Toujours |
+| Envoyer Mot de passe | Action (message) | Oui | Toujours |
+| Start | Action (bouton) | Oui | Toujours |
+| Stop | Action (bouton) | Oui | Toujours |
+| Serveur AirMedia | Info (binaire) | Non | Toujours |
+| Activer Serveur AirMedia | Action (bouton) | Oui | Toujours |
+| Désactiver Serveur AirMedia | Action (bouton) | Oui | Toujours |
+| Mot de passe Serveur AirMedia | Action (message) | Oui | Toujours |
+
+### Appareils connectés et Appareils connectés Wifi Invité
+
+Box en mode routeur. Une commande par appareil : voir la partie **Le widget des appareils connectés** plus bas.
+
+| Commande | Type | Visible | Création |
+| --- | --- | --- | --- |
+| Rechercher les nouveaux appareils | Action (bouton) | Oui | Toujours |
+| _Nom de l'appareil_ | Info (binaire) | Selon l'option | Une par appareil (présence sur le réseau) |
+
+### Disque Dur
+
+Seulement si un disque est présent et actif.
+
+| Commande | Type | Visible | Création |
+| --- | --- | --- | --- |
+| Disque [_n° de série_] Temperature | Info (numérique) | Oui | Si la box donne la température du disque |
+| Disque [_n° de série_] Tourne | Info (binaire) | Oui | Si le disque a un numéro de série |
+| _Nom de la partition_ - _type_ - _système de fichiers_ | Info (numérique) | Oui | Une par partition (occupation) |
+| Raid _nom_ state | Info (texte) | Oui | Un par RAID |
+| Raid _nom_ sync_action | Info (texte) | Oui | Un par RAID |
+| Raid _nom_ degraded | Info (binaire) | Oui | Un par RAID |
+| Etat Role Disque _n° de série_ | Info (texte) | Oui | Un par disque du RAID |
+
+### Freebox débits
+
+Toujours créé.
+
+| Commande | Type | Visible | Création |
+| --- | --- | --- | --- |
+| Débit descendant | Info (numérique) | Oui | Toujours |
+| Débit montant | Info (numérique) | Oui | Toujours |
+| Débit descendant (max) | Info (numérique) | Oui | Toujours |
+| Débit montant (max) | Info (numérique) | Oui | Toujours |
+| Reçu | Info (numérique) | Oui | Toujours |
+| Émis | Info (numérique) | Oui | Toujours |
+| Type de connexion | Info (texte) | Oui | Toujours |
+| Etat de la connexion | Info (texte) | Oui | Toujours |
+| IPv4 | Info (texte) | Oui | Toujours |
+| IPv6 | Info (texte) | Oui | Toujours |
+| Réponse Ping | Info (binaire) | Oui | Toujours |
+| Proxy Wake on Lan | Info (binaire) | Oui | Toujours |
+| Type de connexion Fibre | Info (texte) | Oui | Connexion fibre, si la box donne le type de lien |
+| Module Fibre présent | Info (binaire) | Oui | Connexion fibre |
+| Signal Fibre présent | Info (binaire) | Oui | Connexion fibre |
+| Etat Alimentation | Info (binaire) | Oui | Connexion fibre |
+| Puissance transmise | Info (numérique) | Oui | Connexion fibre |
+| Puissance reçue | Info (numérique) | Oui | Connexion fibre |
+| Débit xDSL Descendant | Info (numérique) | Oui | Si la box a la 4G |
+| Débit xDSL Montant | Info (numérique) | Oui | Si la box a la 4G |
+| Débit xDSL Descendant (max) | Info (numérique) | Non | Si la box a la 4G |
+| Débit xDSL Montant (max) | Info (numérique) | Non | Si la box a la 4G |
+| Etat de la connexion xDSL 4G | Info (texte) | Oui | Si la box a la 4G |
+
+### Freeplug
+
+Un équipement par Freeplug.
+
+| Commande | Type | Visible | Création |
+| --- | --- | --- | --- |
+| Redémarrer | Action (bouton) | Oui | Toujours |
+| Rôle | Info (texte) | Oui | Toujours |
+| Modèle | Info (texte) | Oui | Toujours |
+| Statut Ethernet | Info (texte) | Oui | Toujours |
+| Freeplug connecté | Info (texte) | Oui | Toujours |
+| Débit réception | Info (numérique) | Oui | Toujours |
+| Débit émission | Info (numérique) | Oui | Toujours |
+| Vitesse Ethernet | Info (numérique) | Oui | Toujours |
+| Ethernet full duplex | Info (binaire) | Non | Toujours |
+| Branché sur la Freebox | Info (binaire) | Oui | Toujours |
+| Inactif depuis | Info (numérique) | Oui | Toujours |
+| Réseau CPL | Info (texte) | Non | Toujours |
+
+### Gestion réseau
+
+Box en mode routeur. Voir la partie **Gestion réseau** plus bas.
+
+| Commande | Type | Visible | Création |
+| --- | --- | --- | --- |
+| Sélection Type de périphérique | Action (liste) | Non | Toujours |
+| Sélection modification Appareil | Action (liste) | Non | Toujours |
+| Choix IP | Action (message) | Non | Toujours |
+| Nom Appareil | Action (message) | Non | Toujours |
+| Commentaire | Action (message) | Non | Toujours |
+| Modifier Appareil | Action (bouton) | Non | Toujours |
+| Baux statiques | Info (texte) | Non | Toujours |
+| Début plage adresse IP | Info (texte) | Non | Toujours |
+| Fin plage adresse IP | Info (texte) | Non | Toujours |
+| Gateway IP | Info (texte) | Non | Toujours |
+| Sélection du contrôle parental | Action (liste) | Non | Toujours |
+| Sélection du filtrage MAC | Action (liste) | Non | Toujours |
+| Etat DHCP Assignation IP fixe par machine | Info (binaire) | Non | Toujours |
+| DHCP Assignation IP fixe par machine On | Action (bouton) | Oui | Toujours |
+| DHCP Assignation IP fixe par machine Off | Action (bouton) | Oui | Toujours |
+| Etat Forcer la réponse en broadcast | Info (binaire) | Non | Toujours |
+| DHCP Forcer la réponse en broadcast On | Action (bouton) | Oui | Toujours |
+| DHCP Forcer la réponse en broadcast Off | Action (bouton) | Oui | Toujours |
+| Etat Ignorer les requêtes hors de la plage | Info (binaire) | Non | Toujours |
+| DHCP Ignorer les requêtes hors de la plage On | Action (bouton) | Oui | Toujours |
+| DHCP Ignorer les requêtes hors de la plage Off | Action (bouton) | Oui | Toujours |
+| Sélection appareil connecté | Action (liste) | Non | Toujours |
+
+### Partages réseau
+
+Toujours créé.
+
+| Commande | Type | Visible | Création |
+| --- | --- | --- | --- |
+| Partage Imprimante | Info (binaire) | Non | Toujours |
+| Activer Partage Imprimante | Action (bouton) | Oui | Toujours |
+| Désactiver Partage Imprimante | Action (bouton) | Oui | Toujours |
+| Partage de fichiers Windows | Info (binaire) | Non | Toujours |
+| Activer Partage de fichiers Windows | Action (bouton) | Oui | Toujours |
+| Désactiver Partage de fichiers Windows | Action (bouton) | Oui | Toujours |
+| Partage de fichiers Mac | Info (binaire) | Non | Toujours |
+| Activer Partage de fichiers Mac | Action (bouton) | Oui | Toujours |
+| Désactiver Partage de fichiers Mac | Action (bouton) | Oui | Toujours |
+| Partage FTP | Info (binaire) | Non | Toujours |
+| Activer Partage FTP | Action (bouton) | Oui | Toujours |
+| Désactiver Partage FTP | Action (bouton) | Oui | Toujours |
+| Activer SMB2 - SMB3 | Info (binaire) | Non | Toujours |
+| Activer Activer SMB2 - SMB3 | Action (bouton) | Oui | Toujours |
+| Désactiver Activer SMB2 - SMB3 | Action (bouton) | Oui | Toujours |
+| Mot de passe | Info (binaire) | Non | Toujours |
+| Activer Mot de passe | Action (bouton) | Oui | Toujours |
+| Désactiver Mot de passe | Action (bouton) | Oui | Toujours |
+| Autoriser les accès invité | Info (binaire) | Non | Toujours |
+| Activer Autoriser les accès invité | Action (bouton) | Oui | Toujours |
+| Désactiver Autoriser les accès invité | Action (bouton) | Oui | Toujours |
+| Serveur TFTP | Info (binaire) | Non | Toujours |
+| Activer Serveur TFTP | Action (bouton) | Oui | Toujours |
+| Désactiver Serveur TFTP | Action (bouton) | Oui | Toujours |
+| Workgroup | Info (texte) | Non | Toujours |
+| Nom Utilisateur | Info (texte) | Non | Toujours |
+| Icône finder | Info (texte) | Non | Toujours |
+| Choix Icône finder | Action (liste) | Oui | Toujours |
+| Utilisateur Mac | Info (texte) | Non | Toujours |
+
+### Player
+
+Un équipement par Player.
+
+> **Il faut absolument que le Player soit sous tension et pas en veille prolongée (Révolution) lors de la recherche**, sinon seules les commandes **Toujours** sont créées.
+>
+> Les Player mini4K/POP sont disponibles mais ils ne remontent pas l'état.
+
+| Commande | Type | Visible | Création |
+| --- | --- | --- | --- |
+| Mac | Info (texte) | Non | Toujours |
+| Type | Info (texte) | Non | Toujours |
+| Modèle | Info (texte) | Non | Toujours |
+| Version | Info (texte) | Non | Si la version de l'API du Player est connue |
+| Etat | Info (texte) | Oui | Si le Player renvoie son état lors de la recherche |
+| Nom de la chaîne | Info (texte) | Oui | Si le Player renvoie son état lors de la recherche |
+| Numéro de chaîne | Info (numérique) | Non | Si le Player renvoie son état lors de la recherche |
+| Choix de la chaîne | Action (curseur) | Oui | Si le Player renvoie son état lors de la recherche |
+| Nom Application | Info (texte) | Non | Si le Player renvoie son état lors de la recherche |
+| Lancer Application | Action (liste) | Oui | Si le Player renvoie son état lors de la recherche |
+| Etat du player | Info (texte) | Oui | Si le Player renvoie son état lors de la recherche |
+| Sous-titres | Info (binaire) | Non | Si le Player renvoie son état lors de la recherche |
+| Contrôle player | Action (liste) | Oui | Si le Player renvoie son état lors de la recherche |
+| Volume | Info (numérique) | Non | Si le Player renvoie son état lors de la recherche |
+| Choix du Volume | Action (curseur) | Oui | Si le Player renvoie son état lors de la recherche |
+| Mute | Info (binaire) | Non | Si le Player renvoie son état lors de la recherche |
+| Mute On | Action (bouton) | Oui | Si le Player renvoie son état lors de la recherche |
+| Mute Off | Action (bouton) | Oui | Si le Player renvoie son état lors de la recherche |
+| Redémarrage | Action (bouton) | Oui | Si le Player renvoie son état lors de la recherche |
+| Touche télécommande | Action (liste) | Oui | Si le Player renvoie son état lors de la recherche |
+| Adresse IPV4 du player | Info (texte) | Non | Box en mode routeur seulement |
+| Disponible sur le réseau | Info (binaire) | Oui | Toujours |
+| Disponible depuis le | Info (texte) | Oui | Toujours |
+| API Disponible | Info (binaire) | Oui | Toujours |
+
+### Système
+
+Toujours créé.
+
+| Commande | Type | Visible | Création |
+| --- | --- | --- | --- |
+| Nom Freebox | Info (texte) | Oui | Toujours |
+| Mode Freebox | Info (texte) | Oui | Toujours |
+| Ip | Info (texte) | Oui | Toujours |
+| Freebox firmware version | Info (texte) | Oui | Toujours |
+| Mac | Info (texte) | Non | Toujours |
+| Modele de Freebox | Info (texte) | Oui | Toujours |
+| Allumée depuis | Info (texte) | Oui | Toujours |
+| Board name | Info (texte) | Non | Toujours |
+| Numéro de série | Info (texte) | Non | Toujours |
+| Status du disque | Info (texte) | Oui | Toujours |
+| Info mise à jour Freebox Server | Info (texte) | Non | Toujours |
+| Type de Freebox | Info (texte) | Oui | Toujours |
+| Type de Wifi | Info (texte) | Non | Toujours |
+| langue de la Box | Info (texte) | Oui | Toujours |
+| Choix Langue | Action (liste) | Oui | Toujours |
+| Mode Standby disponible | Info (binaire) | Non | Si la box gère le mode de veille |
+| Etat Mode de veille | Info (binaire) | Non | Si la box gère le mode de veille |
+| Mode de veille Planning On | Action (bouton) | Oui | Si la box gère le mode de veille |
+| Mode de veille Planning Off | Action (bouton) | Oui | Si la box gère le mode de veille |
+| Etat Type de mise en veille | Info (texte) | Oui | Si la box gère le mode de veille |
+| Choix Type de mise en veille | Action (liste) | Oui | Si la box gère le mode de veille |
+| Mode Veille Wifi | Info (binaire) | Non | Si la box gère l'Éco-WiFi |
+| Support USB3 | Info (texte) | Oui | Si la box donne l'état de l'USB3 |
+| Redémarrage | Action (bouton) | Oui | Toujours |
+| _nom_ | Info (numérique) | Oui | Une par sonde de température |
+| _nom_ | Info (numérique) | Oui | Une par ventilateur |
+| _nom_ | Info (numérique) | Oui | Une par capteur |
+| Slot _n°_ - _type_ | Info (binaire) | Non | Une par emplacement de carte d'extension |
+| Etat 4G | Info (binaire) | Non | Si une carte 4G est présente |
+| 4G On | Action (bouton) | Oui | Si une carte 4G est présente |
+| 4G Off | Action (bouton) | Oui | Si une carte 4G est présente |
+| Etat du réseau 4G | Info (texte) | Oui | Si une carte 4G est présente |
+| Etat de la radio 4G | Info (binaire) | Oui | Si une carte 4G est présente |
+
+### Téléchargements
+
+Box en mode routeur, et seulement si un disque est présent et actif.
+
+| Commande | Type | Visible | Création |
+| --- | --- | --- | --- |
+| Nb de tâche(s) | Info (numérique) | Oui | Toujours |
+| Nb de tâche(s) active | Info (numérique) | Oui | Toujours |
+| Nb de tâche(s) en extraction | Info (numérique) | Oui | Toujours |
+| Nb de tâche(s) en réparation | Info (numérique) | Oui | Toujours |
+| Nb de tâche(s) en vérification | Info (numérique) | Oui | Toujours |
+| Nb de tâche(s) en attente | Info (numérique) | Oui | Toujours |
+| Nb de tâche(s) en erreur | Info (numérique) | Oui | Toujours |
+| Nb de tâche(s) stoppée(s) | Info (numérique) | Oui | Toujours |
+| Nb de tâche(s) terminée(s) | Info (numérique) | Oui | Toujours |
+| Nb de flux RSS | Info (numérique) | Oui | Toujours |
+| Nb de flux RSS Non Lu | Info (numérique) | Oui | Toujours |
+| Etat connexion | Info (binaire) | Oui | Toujours |
+| Etat Planning | Info (binaire) | Oui | Toujours |
+| Téléchargement en cours | Info (numérique) | Oui | Toujours |
+| Vitesse réception | Info (numérique) | Oui | Toujours |
+| Vitesse émission | Info (numérique) | Oui | Toujours |
+| Mode Téléchargement | Info (texte) | Oui | Toujours |
+| Choix Mode Téléchargement | Action (liste) | Oui | Toujours |
+| Start Téléchargement | Action (bouton) | Oui | Toujours |
+| Stop Téléchargement | Action (bouton) | Oui | Toujours |
+
+### Téléphone
+
+Toujours créé. Les appels sont ceux des dernières 24h.
+
+| Commande | Type | Visible | Création |
+| --- | --- | --- | --- |
+| Nb Manqués | Info (numérique) | Oui | Toujours |
+| Liste Manqués | Info (texte) | Oui | Toujours |
+| Nb Reçus | Info (numérique) | Oui | Toujours |
+| Liste Reçus | Info (texte) | Oui | Toujours |
+| Nb Manqués (nouveau) | Info (numérique) | Non | Toujours |
+| Liste Manqués (nouveau) | Info (texte) | Non | Toujours |
+| Nb Reçus (nouveau) | Info (numérique) | Non | Toujours |
+| Liste Reçus (nouveau) | Info (texte) | Non | Toujours |
+| Nb Emis | Info (numérique) | Oui | Toujours |
+| Liste Emis | Info (texte) | Oui | Toujours |
+| Vider le journal d appels | Action (bouton) | Oui | Toujours |
+| Tout marquer comme lu | Action (bouton) | Oui | Toujours |
+| Nb de message vocal | Info (numérique) | Oui | Toujours |
+| Liste des messages vocaux | Info (texte) | Non | Toujours |
+| Liste des messages vocaux (nouveau) | Info (texte) | Non | Toujours |
+| Effacer tous les messages vocaux | Action (bouton) | Oui | Toujours |
+| Marquer tous les messages vocaux comme lu | Action (bouton) | Oui | Toujours |
+
+### VM
+
+Un équipement par VM, seulement si la box est compatible.
+
+| Commande | Type | Visible | Création |
+| --- | --- | --- | --- |
+| Status | Info (texte) | Oui | Toujours |
+| Start | Action (bouton) | Oui | Toujours |
+| Arrêt propre (ACPI) | Action (bouton) | Oui | Toujours |
+| Arrêt forcé | Action (bouton) | Oui | Toujours |
+| Redémarrer | Action (bouton) | Oui | Toujours |
+| CPU(s) | Info (numérique) | Oui | Toujours |
+| Mac | Info (texte) | Non | Toujours |
+| Mémoire | Info (numérique) | Oui | Toujours |
+| USB | Info (texte) | Oui | Toujours |
+| Ecran virtuel | Info (binaire) | Oui | Toujours |
+| Nom | Info (texte) | Non | Toujours |
+| Type de disque | Info (texte) | Non | Toujours |
+| OS | Info (texte) | Non | Toujours |
+| cloudinit_hostname | Info (texte) | Non | Toujours |
+| cloud-init_user-data | Info (texte) | Non | Toujours |
+| Adresse IP | Info (texte) | Oui | Toujours |
+| cloud-init | Info (binaire) | Non | Toujours |
+| Chemin du disque | Info (texte) | Non | Toujours |
+| Chemin du CD-ROM | Info (texte) | Non | Toujours |
+| Mémoire utilisée (VM) | Info (numérique) | Oui | Toujours |
+| Mémoire totale (VM) | Info (numérique) | Oui | Toujours |
+| vCPU utilisés (VM) | Info (numérique) | Oui | Toujours |
+| vCPU au total (VM) | Info (numérique) | Oui | Toujours |
+| USB utilisé par une VM | Info (binaire) | Non | Toujours |
+
+### Wifi
+
+Box en mode routeur.
+
+| Commande | Type | Visible | Création |
+| --- | --- | --- | --- |
+| Etat Wifi | Info (binaire) | Non | Toujours |
+| Wifi On | Action (bouton) | Oui | Toujours |
+| Wifi Off | Action (bouton) | Oui | Toujours |
+| Redémarrer le Wifi | Action (bouton) | Oui | Toujours |
+| Etat Planning | Info (binaire) | Non | Si la box ne gère pas le mode de veille (ancien planning Wifi) |
+| Wifi Planning On | Action (bouton) | Oui | Si la box ne gère pas le mode de veille (ancien planning Wifi) |
+| Wifi Planning Off | Action (bouton) | Oui | Si la box ne gère pas le mode de veille (ancien planning Wifi) |
+| Etat WPS | Info (binaire) | Non | Toujours |
+| Wifi Session WPS (toutes les sessions) Off | Action (bouton) | Oui | Toujours |
+| Liste Mac Blanche | Info (texte) | Oui | Toujours |
+| Liste MAC Noire | Info (texte) | Oui | Toujours |
+| Etat Mode filtrage MAC | Info (texte) | Oui | Toujours |
+| Choix Mode filtrage MAC | Action (liste) | Oui | Toujours |
+| Support Mode Éco-WiFi | Info (binaire) | Non | Si la box gère l'Éco-WiFi |
+| Etat Mode Éco-WiFi | Info (binaire) | Non | Si la box gère l'Éco-WiFi |
+| Mode Éco-WiFi On | Action (bouton) | Oui | Si la box gère l'Éco-WiFi |
+| Mode Éco-WiFi Off | Action (bouton) | Oui | Si la box gère l'Éco-WiFi |
+| Etat Mode Steering Wifi | Info (numérique) | Non | API Freebox v16 et plus |
+| Choix Mode Steering Wifi | Action (liste) | Oui | API Freebox v16 et plus |
+| Etat Wifi _nom_ | Info (texte) | Non | Une par carte Wifi |
+| Liste appareils connectés sur le Wifi _nom_ | Info (texte) | Non | Une par carte Wifi |
+| Wifi Session WPS (_nom du réseau_) On | Action (bouton) | Oui | Une par réseau Wifi |
 
 ## Le contrôle parental
 
@@ -139,13 +436,19 @@ Cliquer sur le bouton **_Scan Contrôle parental_**, le plugin va créer les dif
 
 <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/recherche_parental.png" alt="Recherche des contrôles parentaux" width="60" /></p>
 
-- Les équipements et les commandes suivants vont être créés :
-  
-  > - État
-  > - Bloquer
-  > - Autoriser
-  > - Bloquer 30min/1h/2h
+Un équipement est créé par profil, avec les commandes suivantes :
 
+| Commande | Type | Visible | Création |
+| --- | --- | --- | --- |
+| Etat | Info (texte) | Oui | Toujours |
+| Autoriser | Action (bouton) | Oui | Toujours |
+| Bloquer | Action (bouton) | Oui | Toujours |
+| Autoriser-Bloquer Temporairement | Action (liste) | Oui | Toujours |
+| Vacances associées au profil | Info (texte) | Oui | Toujours |
+| Appareils associées au profil | Info (texte) | Oui | Toujours |
+| Pauses planifiées | Info (texte) | Oui | Toujours |
+| Fin du mode temporaire | Info (numérique) | Oui | Toujours |
+| Icône du profil | Action (liste) | Oui | Toujours |
 
 <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/recherche_commandes.png" alt="Recherche des équipements spécifiques" width="800" /></p>
 
@@ -236,58 +539,7 @@ Depuis le widget d'un appareil connecté, la fenêtre "Outils réseau" permet au
 
 ## Freebox Delta "Domotique"
 
-> La Freebox Delta permet d'avoir un pack de sécurité ainsi que la connexion avec certains équipements.
-
-Cliquer sur le bouton **_Scan Tiles_**,les équipements et les commandes des différents équipements connectés vont être créés
-
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/recherche_tiles.png" alt="Recherche des équipements spécifiques Freebox delta" width="60" /></p>
-
-### Spécificité de Home Adapters (Uniquement Freebox Delta), Appareils connectés, Disque Dur et système
-
-Ces quatre équipements sont vides par défaut lors de leur création sauf pour le système qui intègre les infos communes à toutes les Freebox.
-
-Ouvrir chaque équipement et cliquer sur le bouton "Rechercher"
-
-> Le plugin recherchera et créera les différentes commandes associées
-
-
-### Statut Alarme
-
-> Le plugin remonte l'état de l'alarme par la commande "État de l’alarme"
-
-![État de l'alarme]({{site.baseurl}}/plugin-freebox_os/{{site.img}}/alarme_statut.png)
-Les valeurs possibles sont :
-
-> **idle** = Alarme désactivée
-> **alarm_1_arming** = L'alarme principale est activée, c'est un compte à rebours lorsque seuls les capteurs ne se trouvant pas dans la zone peuvent déclencher l'alerte
-> **alarm_2_arming** = L'alarme partielle est activée, c'est un compte à rebours lorsque seuls les capteurs ne se trouvant pas dans la zone peuvent déclencher l'alerte
-> **alarm_1_armed** = Alarme totale activée
-> **alarm_2_armed** = Alarme partielle activée
-> **alarm1_alert_timer** = L'alarme principale a été déclenchée par un capteur dans le fuseau horaire et la sirène sonnera après un compte à rebours
-> **alarm2_alert_timer** = L'alarme de nuit a été déclenchée par un capteur dans le fuseau horaire et la sirène sonnera après un compte à rebours
-> **alert** = La sirène sonne
-
-> le système d'alarme est compatible avec Homebridge et l'application mobile : aucune configuration n'est à faire.
-> Pour permettre l'intégration, des commandes d'infos ont été ajoutées pour permettre d'interagir avec le plugin Alarme.
->
-> - **Actif** = Info Binaire (1 = Alarme Activée)
-> - **Statut** = Info Binaire (1 = Sirène active)
-
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/alarme_dashboard.png" alt="Statut de l'alarme" width="250" /></p>
-
-### Statut de la télécommande
-
-> Le plugin remonte l'historique de la télécommande, il affichera la dernière action faite par la télécommande.
-
-- Les valeurs possibles sont :
-  > **null** ou **0** = Aucun état
-  > **1** = Alarme principale
-  > **2** = Désactivation
-  > **3** = Alarme secondaire
-
-### Les caméras
-
-> les caméras sont créées automatiquement si le plugin caméra est installé
+La partie domotique de la Freebox Delta (Tiles, alarme, télécommande, caméras, Home Adapters) est décrite dans la page dédiée : [Domotique]({{site.baseurl}}/plugin-freebox_os/fr_FR/domotique).
 
 ## Temps de rafraichissement (Cron) des équipements
 
@@ -302,58 +554,4 @@ Les valeurs possibles sont :
   >
   > Plus le temps est court, plus il y aura de la charge sur la CPU de la Freebox.
 
-- Depuis la version du plugin 20210507, pour la **partie domotique**
-  > Un Cron d'actualisation global est activé par défaut
-  >
-  > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/cron_tiles.png" alt="Temps de rafraichissement" width="800" /></p>
-  >
-  > si cette option est désactivé, le **Cron sera réglé à 1 minute**
-
-## Les tiles
-
-*Chaque équipement n'est pas forcément intégré dans le système vue l'évolution de la Freebox*S
-
-- Afin de pouvoir intégrer les nouveaux systèmes, il faut :
-
-  > Mettre le plugin en mode débug
-  > Redémarrer le Démon
-  > Faire **_Debug Tiles_**
-
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/debug.png" alt="Debug Tiles" width="60" /></p>
-
-Ouvrir un sujet (si aucun sujet ne traite pas déjà cette demande) sur le community et fournir les infos suivantes
-
-- Faire une copie d'écran de l'équipement
-
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/tiles1.png" alt="Équipement tiles 1" width="800" /></p>
-
-- Faire une copie d'écran des commandes de l'équipement
-
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/tiles2.png" alt="Équipement tiles 2" width="800" /></p>
-
-- Fournir les logs sous forme de texte et non une copie d'écran
-  > [Voir le paragraphe **11** Formatez correctement](https://community.jeedom.com/t/comment-nous-aider-a-vous-aider-ou-comment-poser-une-bonne-question/34932)
-
-```
-    [2020-08-24 07:37:41][DEBUG] : ┌───────── Commande trouvée pour l'équipement FREEBOX : FREEBOX - Eclairage Canapé -- Pièce : Salon (Node ID 9)
-[2020-08-24 07:37:41][DEBUG] : │ Label : Enclenché -- Name : switch_state
-[2020-08-24 07:37:41][DEBUG] : │ Type (eq) : light -- Action (eq): intensity_picker
-[2020-08-24 07:37:41][DEBUG] : │ Index : 0 -- Value Type : bool -- Access : rw
-[2020-08-24 07:37:41][DEBUG] : │ Valeur actuelle :
-[2020-08-24 07:37:41][DEBUG] : │ Range : ----- -- Range color : -
-[2020-08-24 07:37:41][DEBUG] : │ Name: Etat -- Type : info -- LogicalID : 0 -- Template Widget / Ligne : core::light/0-- Type de générique : LIGHT_STATE -- Inverser : 0 -- Icône :  -- Min/Max : default/default
-[2020-08-24 07:37:41][DEBUG] : │ No Repeat pour l'info avec le nom : Etat
-[2020-08-24 07:37:41][DEBUG] : │ Name: On -- Type : action -- LogicalID : PB_On -- Template Widget / Ligne : core::light/1-- Type de générique : LIGHT_ON -- Inverser : 0 -- Icône :  -- Min/Max : default/default
-[2020-08-24 07:37:41][DEBUG] : │ Name: Off -- Type : action -- LogicalID : PB_Off -- Template Widget / Ligne : core::light/0-- Type de générique : LIGHT_OFF -- Inverser : 0 -- Icône :  -- Min/Max : default/default
-[2020-08-24 07:37:41][DEBUG] : └─────────
-[2020-08-24 07:37:41][DEBUG] : ┌───────── Commande trouvée pour l'équipement FREEBOX : FREEBOX - Eclairage Canapé -- Pièce : Salon (Node ID 9)
-[2020-08-24 07:37:41][DEBUG] : │ Label : Luminosité -- Name : luminosity
-[2020-08-24 07:37:41][DEBUG] : │ Type (eq) : light -- Action (eq): intensity_picker
-[2020-08-24 07:37:41][DEBUG] : │ Index : 2 -- Value Type : int -- Access : rw
-[2020-08-24 07:37:41][DEBUG] : │ Valeur actuelle : 254
-[2020-08-24 07:37:41][DEBUG] : │ Range : ----- -- Range color : -
-[2020-08-24 07:37:41][DEBUG] : │ Name: Etat Luminosité -- Type : info -- LogicalID : 2 -- Template Widget / Ligne : /0-- Type de générique : LIGHT_COLOR -- Inverser : 0 -- Icône :  -- Min/Max : 0/255
-[2020-08-24 07:37:41][DEBUG] : │ No Repeat pour l'info avec le nom : Etat Luminosité
-[2020-08-24 07:37:41][DEBUG] : │ Name: Luminosité -- Type : action -- LogicalID : 2 -- Template Widget / Ligne : default/0-- Type de générique : LIGHT_SET_COLOR -- Inverser : 0 -- Icône :  -- Min/Max : 0/255
-[2020-08-24 07:37:41][DEBUG] : └─────────
-```
+- Pour la **partie domotique** de la Freebox Delta : voir la page [Domotique]({{site.baseurl}}/plugin-freebox_os/fr_FR/domotique).

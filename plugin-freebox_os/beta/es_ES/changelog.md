@@ -8,7 +8,7 @@
 
 > **_Recordatorio_**: si no hay información sobre la actualización, es porque esta se refiere únicamente a la actualización de la documentación, a traducciones o a correcciones de errores menores.
 >
-> **Atención: Es necesario disponer de la Freebox Server en la versión 4.8.18 para que el complemento funcione.**
+> **Atención: Es necesario disponer de la Freebox Server en la versión {{ site.data.freebox_os.firmware_min }} para que el complemento funcione.**
 
 ### Noticias
 

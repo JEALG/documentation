@@ -8,7 +8,7 @@ Die Kopplung verbindet Jeedom mit der Freebox: Die Freebox autorisiert die Anwen
 
 > **Voraussetzungen**
 >
-> - Die Freebox muss die am Anfang des Changelogs angegebene Mindest-Firmware haben.
+> - Der Freebox Server muss mindestens die Version **{{ site.data.freebox_os.firmware_min }}** haben.
 > - Jeedom muss einen Namen haben (**Einstellungen → System → Konfiguration**, Reiter **Allgemein**): Ohne Namen kann die Kopplung nicht fortgesetzt werden.
 > - Die Freebox muss während der Kopplung erreichbar sein: Die Autorisierungsanfrage wird auf dem Display der Freebox bestätigt, innerhalb kurzer Zeit.
 
@@ -184,4 +184,4 @@ Bei einem Problem das Log des Plugins auf **Debug** stellen und das Log **Freebo
 0018|[2024-10-11 18:53:59] INFO  ──────────▶︎ Étape : end
 ```
 
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/debug_log.png" alt="Debug-Log aktivieren" width="300" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/debug_log.png" alt="Debug-Log aktivieren" width="600" /></p>

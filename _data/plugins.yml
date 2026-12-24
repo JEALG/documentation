@@ -17,6 +17,11 @@ pages:
     icon: "fas fa-link"
     fr_FR: "Appairage"
     en_US: "Pairing"
+  domotique:
+    path: "#LANG#/domotique"
+    icon: "fas fa-home"
+    fr_FR: "Domotique"
+    en_US: "Home automation"
   changelog:
     path: "#LANG#/changelog"
     icon: "fas fa-edit"
@@ -62,7 +67,7 @@ plugins:
     market_id: 1666
     description:
       fr_FR: "Ce plugin permet de récupérer les informations disponibles sur les box Freebox Révolution/Delta/Pop/Ultra.<br/>Pour les Freebox Delta, il permet aussi de récupérer les équipements connectés (Domotique).<br/>Compatible V4 et Debian Buster (11/12)"
-    pages: [index, appairage, changelog, faq, troubleshotting, css, beta_doc, beta_changelog]
+    pages: [index, appairage, domotique, changelog, faq, troubleshotting, css, beta_doc, beta_changelog]
 
   - id: horoscope
     name: "Horoscope"

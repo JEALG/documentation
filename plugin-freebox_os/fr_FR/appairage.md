@@ -8,7 +8,7 @@ L'appairage relie Jeedom à la Freebox : la Freebox autorise l'application du pl
 
 > **Prérequis**
 >
-> - La Freebox doit avoir le firmware minimum indiqué au début du changelog.
+> - Le Freebox Server doit être en version **{{ site.data.freebox_os.firmware_min }}** minimum.
 > - Jeedom doit avoir un nom (**Réglages → Système → Configuration**, onglet **Général**) : sans nom, l'appairage ne peut pas continuer.
 > - Il faut pouvoir accéder à la Freebox pendant l'appairage : la demande d'autorisation est à valider sur l'écran de la Freebox, dans un délai court.
 
@@ -184,4 +184,4 @@ En cas de problème, passer le log du plugin en mode **Debug** et fournir le log
 0018|[2024-10-11 18:53:59] INFO  ──────────▶︎ Étape : end
 ```
 
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/debug_log.png" alt="Activation du log en debug" width="300" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/debug_log.png" alt="Activation du log en debug" width="600" /></p>

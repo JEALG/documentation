@@ -8,7 +8,7 @@ El emparejamiento conecta Jeedom con la Freebox: la Freebox autoriza la aplicaci
 
 > **Requisitos previos**
 >
-> - La Freebox debe tener el firmware mínimo indicado al principio del changelog.
+> - El Freebox Server debe tener como mínimo la versión **{{ site.data.freebox_os.firmware_min }}**.
 > - Jeedom debe tener un nombre (**Ajustes → Sistema → Configuración**, pestaña **General**): sin nombre, el emparejamiento no puede continuar.
 > - Hay que poder acceder a la Freebox durante el emparejamiento: la solicitud de autorización se valida en la pantalla de la Freebox, en un plazo corto.
 
@@ -184,4 +184,4 @@ En caso de problema, poner el log del plugin en modo **Debug** y facilitar el lo
 0018|[2024-10-11 18:53:59] INFO  ──────────▶︎ Étape : end
 ```
 
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/debug_log.png" alt="Activación del log en debug" width="300" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/debug_log.png" alt="Activación del log en debug" width="600" /></p>

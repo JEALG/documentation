@@ -8,7 +8,7 @@
 This plugin allows you to retrieve information from your FreeboxOS (Freebox Revolution, 4K, DELTA, POP, or Ultra server) and interact with it via widgets or scenarios that use the commands you’ve created.
 
 >
-> **You must have Freebox Server version 4.12.1 for the plugin to work**
+> **You must have Freebox Server version {{ site.data.freebox_os.firmware_min }} for the plugin to work**
 
 The information available from your Freebox Server on Jeedom is:
 
@@ -235,51 +235,9 @@ The following fields must be filled in
 
 This is managed via the app from the connected devices widget or from a scenario.
 
-## Freebox Delta
+## Freebox Delta "Home Automation"
 
-> The Freebox Delta offers a security package and the ability to connect to certain devices.
-
-Click the **_Scan Tiles_** button, and the devices and commands for the various connected devices will be created
-
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/recherche_tiles.png" alt="Search for specific Freebox Delta devices" width="60" /></p>
-
-### Alarm Status
-
-> The plugin reports the alarm status via the "Alarm Status" command
-
-![Alarm status]({{site.baseurl}}/plugin-freebox_os/{{site.img}}/alarme_statut.png)
-Possible values are:
-
-> **idle** = Alarm disabled
-> **alarm_1_arming** = The main alarm is armed; this is a countdown during which only sensors located outside the zone can trigger the alert
-> **alarm_2_arming** = The partial alarm is activated; this is a countdown during which only sensors outside the zone can trigger the alert
-> **alarm_1_armed** = Full alarm activated
-> **alarm_2_armed** = Partial alarm activated
-> **alarm1_alert_timer** = The main alarm was triggered by a sensor in the time zone, and the siren will sound after a countdown
-> **alarm2_alert_timer** = The night alarm was triggered by a sensor in this time zone, and the siren will sound after a countdown
-> **alert** = The siren is sounding
-
-> The alarm system is compatible with Homebridge and the mobile app: no setup is required.
-> To enable integration, info commands have been added to allow interaction with the Alarm plugin.
->
-> - **Active** = Binary Information (1 = Alarm Activated)
-> - **Status** = Binary Info (1 = Siren active)
-
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/alarme_dashboard.png" alt="Alarm status" width="250" /></p>
-
-### Remote Control Status
-
-> The plugin tracks the remote control's history and displays the last action performed by the remote control.
-
-- Possible values are:
-  > **null** or **0** = No status
-  > **1** = Main alarm
-  > **2** = Disable
-  > **3** = Secondary alarm
-
-### Cameras
-
-> Cameras are created automatically if the camera plugin is installed
+The home automation part of the Freebox Delta (Tiles, alarm, remote control, cameras, Home Adapters) is described on its own page: [Home automation]({{site.baseurl}}/plugin-freebox_os/en_US/domotique).
 
 ## Refresh time (Cron) for devices
 
@@ -294,58 +252,4 @@ Possible values are:
   >
   > The shorter the time, the greater the load on the Freebox's CPU.
 
-- Starting with plugin version 20210507, for the **home automation section**
-  > A global update Cron job is enabled by default
-  >
-  > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/cron_tiles.png" alt="Refresh rate" width="800" /></p>
-  >
-  > If this option is disabled, **Cron will be set to 1 minute**
-
-## Tiles
-
-*Not all devices are necessarily integrated into the system due to updates to the Freebox*S*
-
-- To integrate the new systems, you must:
-
-  > Set the plugin to debug mode
-  > Restart the Daemon
-  > Create **_Debug Tiles_**
-
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/debug.png" alt="Debug Tiles" width="60" /></p>
-
-Start a thread (if there isn't already one covering this request) on the community and provide the following information
-
-- Take a screenshot of the equipment
-
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/tiles1.png" alt="Tiles 1 Equipment" width="800" /></p>
-
-- Take a screenshot of the device commands
-
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/tiles2.png" alt="Tiles 2 equipment" width="800" /></p>
-
-- Please provide the logs as text, not as a screenshot
-  > [See paragraph **11**: Format correctly](https://community.jeedom.com/t/comment-nous-aider-a-vous-aider-ou-comment-poser-une-bonne-question/34932)
-
-```
-    [2020-08-24 07:37:41][DEBUG] : ┌───────── Commande trouvée pour l'équipement FREEBOX : FREEBOX - Eclairage Canapé -- Pièce : Salon (Node ID 9)
-[2020-08-24 07:37:41][DEBUG] : │ Label : Enclenché -- Name : switch_state
-[2020-08-24 07:37:41][DEBUG] : │ Type (eq) : light -- Action (eq): intensity_picker
-[2020-08-24 07:37:41][DEBUG] : │ Index : 0 -- Value Type : bool -- Access : rw
-[2020-08-24 07:37:41][DEBUG] : │ Valeur actuelle :
-[2020-08-24 07:37:41][DEBUG] : │ Range : ----- -- Range color : -
-[2020-08-24 07:37:41][DEBUG] : │ Name: Etat -- Type : info -- LogicalID : 0 -- Template Widget / Ligne : core::light/0-- Type de générique : LIGHT_STATE -- Inverser : 0 -- Icône :  -- Min/Max : default/default
-[2020-08-24 07:37:41][DEBUG] : │ No Repeat pour l'info avec le nom : Etat
-[2020-08-24 07:37:41][DEBUG] : │ Name: On -- Type : action -- LogicalID : PB_On -- Template Widget / Ligne : core::light/1-- Type de générique : LIGHT_ON -- Inverser : 0 -- Icône :  -- Min/Max : default/default
-[2020-08-24 07:37:41][DEBUG] : │ Name: Off -- Type : action -- LogicalID : PB_Off -- Template Widget / Ligne : core::light/0-- Type de générique : LIGHT_OFF -- Inverser : 0 -- Icône :  -- Min/Max : default/default
-[2020-08-24 07:37:41][DEBUG] : └─────────
-[2020-08-24 07:37:41][DEBUG] : ┌───────── Commande trouvée pour l'équipement FREEBOX : FREEBOX - Eclairage Canapé -- Pièce : Salon (Node ID 9)
-[2020-08-24 07:37:41][DEBUG] : │ Label : Luminosité -- Name : luminosity
-[2020-08-24 07:37:41][DEBUG] : │ Type (eq) : light -- Action (eq): intensity_picker
-[2020-08-24 07:37:41][DEBUG] : │ Index : 2 -- Value Type : int -- Access : rw
-[2020-08-24 07:37:41][DEBUG] : │ Valeur actuelle : 254
-[2020-08-24 07:37:41][DEBUG] : │ Range : ----- -- Range color : -
-[2020-08-24 07:37:41][DEBUG] : │ Name: Etat Luminosité -- Type : info -- LogicalID : 2 -- Template Widget / Ligne : /0-- Type de générique : LIGHT_COLOR -- Inverser : 0 -- Icône :  -- Min/Max : 0/255
-[2020-08-24 07:37:41][DEBUG] : │ No Repeat pour l'info avec le nom : Etat Luminosité
-[2020-08-24 07:37:41][DEBUG] : │ Name: Luminosité -- Type : action -- LogicalID : 2 -- Template Widget / Ligne : default/0-- Type de générique : LIGHT_SET_COLOR -- Inverser : 0 -- Icône :  -- Min/Max : 0/255
-[2020-08-24 07:37:41][DEBUG] : └─────────
-```
+- For the **home automation part** of the Freebox Delta: see the [Home automation]({{site.baseurl}}/plugin-freebox_os/en_US/domotique) page.

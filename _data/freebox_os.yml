@@ -1,0 +1,5 @@
+# Valeurs communes à toutes les pages de la documentation du plugin Freebox_OS
+# Utilisation dans une page : {{ site.data.freebox_os.firmware_min }}
+
+# Version minimale du Freebox Server pour que le plugin fonctionne
+firmware_min: "4.3.12"
