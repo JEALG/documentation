@@ -45,7 +45,7 @@ Alle Schritte, die in Freebox OS zu vergebenden Zugriffsrechte und die Fehlerbeh
 
 Klicken Sie auf die Schaltfläche **_Standardgeräte scannen_**. Das Plugin erstellt daraufhin die verschiedenen Standardgeräte der Freebox.
 
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/recherche_systeme.png" alt="Suche nach Systemgeräten" width="60" /></p>
+<p><span style="display:inline-flex;flex-direction:column;align-items:center;justify-content:center;width:130px;height:130px;background:rgb(232, 232, 234);color:rgb(115, 115, 115)"><i class="fas fa-bullseye" style="font-size:38px;font-weight:900;margin-bottom:20px;color:rgb(148, 202, 2) !important"></i><span style="font-size:14px;color:rgb(115, 115, 115)">Scan – Standardausstattung</span></span></p>
 
 Die folgenden Geräte und Steuerungen werden angelegt:
 
@@ -131,9 +131,7 @@ Die folgenden Geräte und Steuerungen werden angelegt:
 
 Klicken Sie auf die Schaltfläche **_Kindersicherung scannen_**. Das Plugin erstellt daraufhin die verschiedenen Systemkomponenten der Freebox.
 
-> Diese Steuerungsfunktionen wurden mit Version 4.2 der Freebox eingeführt.
-
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/recherche_parental.png" alt="Suche nach Kindersicherung" width="60" /></p>
+<p><span style="display:inline-flex;flex-direction:column;align-items:center;justify-content:center;width:130px;height:130px;background:rgb(232, 232, 234);color:rgb(115, 115, 115)"><i class="fas fa-user-shield" style="font-size:38px;font-weight:900;margin-bottom:20px;color:rgb(148, 202, 2) !important"></i><span style="font-size:14px;color:rgb(115, 115, 115)">Scan – Kindersicherung</span></span></p>
 
 - Die folgenden Geräte und Steuerungen werden angelegt:
   

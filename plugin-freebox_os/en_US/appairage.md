@@ -56,7 +56,11 @@ Buttons:
   - **IP Freebox**: mafreebox.freebox.fr;
   - **Name of connected equipment**: current name of Jeedom (useful if Jeedom was renamed since the last pairing);
   - **Freebox API version**: default version of the plugin;
+  - **Freebox server application name**: Plugin Freebox OS;
+  - **Id of Freebox server application**: plugin.freebox.jeedom;
   - the detected box type is cleared, it will be read again during the device search.
+
+  The values are saved immediately (no need to click **Save**). The pairing is kept: there is no need to authenticate again. The default object, the Air Media option, the Freebox Delta settings and the devices are not changed.
 
 ### Step 3: Authentication
 

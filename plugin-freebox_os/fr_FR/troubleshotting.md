@@ -23,15 +23,16 @@
 
 - **J'ai le message "Version d’API inconnue"**
 
-  > **Il est nécessaire d'avoir la Freebox en version 4.7 minimum pour que le plugin fonctionne**
+  > **Il est nécessaire d'avoir le Freebox Server en version {{ site.data.freebox_os.firmware_min }} minimum pour que le plugin fonctionne**
 
-  > - Une détection automatique de la version API de la Freebox est lancée une fois par semaine.
-  > - Il est possible de le lancer directement depuis l'écran d'Appairage
-  > - Il est actuellement obligatoire de faire le reset de la clef API à chaque mise à jour
+  > - La version de l'API de la Freebox est détectée automatiquement : chaque jour, et à chaque scan des équipements standards. Un message Jeedom est ajouté si elle a changé.
+  > - La version utilisée est affichée dans l'étape **Réglages** de l'assistant d'appairage (champ **Version API de la Freebox**, non modifiable).
+  > - Pour forcer une nouvelle détection, relancer le **Scan des équipements standards** (étape **Scan des équipements** de l'assistant d'appairage, ou bouton **Scan - équipements standards** de la page du plugin).
+  > - Si le message persiste, mettre à jour le Freebox Server puis relancer le scan.
   >
-  > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/reset_api1.png" alt="Reset API Freebox" width="500" /></p>
+  > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_reglage.png" alt="Version API de la Freebox" width="500" /></p>
   >
-  > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/reset_api2.png" alt="Reset API Freebox" width="500" /></p>
+  > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_scan.png" alt="Scan des équipements" width="500" /></p>
 
 - **J'ai le message "unknown host, use IP address or maFreebox.Freebox.fr" et le Demon NOK**
 
@@ -84,17 +85,17 @@
   > - **"Ajouter supprimer IP Fixe"** pour les équipements *Appareils connectés* et *Appareils connectés Wifi Invité*
   > - **"Wake on LAN"** pour les équipements *Appareils connectés* et *Appareils connectés Wifi Invité*
 
-- **A quoi corresponde les différents moteurs de tâches**
+- **A quoi correspondent les différents moteurs de tâches**
 
-  > - **RefreshToken** : Permet de rafraichir l'accès à la Freebox
+  > - **FreeboxPUT** : envoie les actions vers la Freebox. Démarré avec le démon.
   >
-  > - **FreeboxPUT** : Permet de faire les actions sur la Freebox
+  > - **Freebox_WebSocket** : reçoit en direct les événements de la Freebox (appareils connectés, VM). Démarré avec le démon, seulement si la box est compatible.
   >
-  > - **FreeboxAPI** :
-    > Permet de tester de vérifier la dernière version de l'API de la Freebox
-    > un contrôle est fait une fois par semaine
+  > - **FreeboxGET** : actualise les commandes info de la partie domotique (Freebox Delta). Démarré avec le démon, seulement si l'option **Actualisation Globale des Tiles** est cochée.
   >
-  > - **FreeboxGET** : Permet de récupérer les données de type info de la partie domotique
+  > - **FreeboxUpdate** : applique les modifications des équipements 2 minutes après une mise à jour du plugin, puis se supprime.
+  >
+  > La version de l'API de la Freebox est vérifiée chaque jour par la tâche journalière de Jeedom : il n'y a plus de moteur de tâches **FreeboxAPI**, ni **RefreshToken**.
 
 - **L'état du Player ne remonte pas**
 
@@ -113,8 +114,9 @@
 
   > Le démon sera autorisé a démaré uniquement si l'authentification et les droits sont OK. Cela se fait depuis le menu "appairage"
 
-- **Le changelog indique : Attention : Il est nécessaire d’avoir la Freebox serveur en version x.x.x pour que le plugin fonctionne.**
+- **Quelle est la version minimale du Freebox Server ?**
 
- > Le plugin pour fonctionner nécessite d'avoir un firmware minimum.
- > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/firmware.png" alt="Firmware Freebox" width="800" /></p> 
- > Le firmware minimum est indiqué sur le changelog au début et au début de cette documentation
+ > Le plugin nécessite le Freebox Server en version **{{ site.data.freebox_os.firmware_min }}** minimum.
+ >
+ > La version de votre Freebox est affichée dans Freebox OS :
+ > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/firmware.png" alt="Firmware Freebox" width="800" /></p>

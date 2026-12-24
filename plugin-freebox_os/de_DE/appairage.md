@@ -56,7 +56,11 @@ Schaltflächen:
   - **IP Freebox**: mafreebox.freebox.fr;
   - **Name des angeschlossenen Geräts**: aktueller Name von Jeedom (nützlich, wenn Jeedom seit der letzten Kopplung umbenannt wurde);
   - **API-Version der Freebox**: Standardversion des Plugins;
+  - **Name der Anwendung Freebox Server**: Plugin Freebox OS;
+  - **Id der Anwendung Freebox Server**: plugin.freebox.jeedom;
   - der erkannte Box-Typ wird gelöscht, er wird bei der Gerätesuche neu gelesen.
+
+  Die Werte werden sofort gespeichert (kein Klick auf **Speichern** nötig). Die Kopplung bleibt erhalten: die Authentifizierung muss nicht wiederholt werden. Das Standardobjekt, die Air-Media-Option, die Einstellungen der Freebox Delta und die Geräte werden nicht geändert.
 
 ### Schritt 3: Authentifizierung
 

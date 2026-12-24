@@ -45,9 +45,9 @@ Alle Schritte, die in Freebox OS zu vergebenden Zugriffsrechte und die Fehlerbeh
 
 Klicken Sie auf die Schaltfläche **_Standardgeräte scannen_**. Das Plugin erstellt daraufhin die verschiedenen Standardgeräte der Freebox.
 
-> Für jedes Gerät steht ein eigenes Widget zur Verfügung (Feld **„Widget-Vorlage“** in den erweiterten Einstellungen des Geräts). So ändern Sie die Farben oder das Layout: [CSS-Dokumentation]({{site.baseurl}}/plugin-freebox_os/fr_FR/css)
+> Für jedes Gerät steht ein eigenes Widget zur Verfügung (Kästchen **"Widget-Vorlage"** in den erweiterten Einstellungen des Geräts). So ändern Sie die Farben oder das Layout der Widgets, der Geräte-Kacheln und der Fenster des Plugins: [CSS-Dokumentation]({{site.baseurl}}/plugin-freebox_os/de_DE/css)
 
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/recherche_systeme.png" alt="Suche nach Systemgeräten" width="60" /></p>
+<p><span style="display:inline-flex;flex-direction:column;align-items:center;justify-content:center;width:130px;height:130px;background:rgb(232, 232, 234);color:rgb(115, 115, 115)"><i class="fas fa-bullseye" style="font-size:38px;font-weight:900;margin-bottom:20px;color:rgb(148, 202, 2) !important"></i><span style="font-size:14px;color:rgb(115, 115, 115)">Scan – Standardausstattung</span></span></p>
 
 Die folgenden Geräte werden erstellt. Für jedes Gerät zeigt die Tabelle seine Befehle:
 
@@ -61,31 +61,16 @@ Wird immer erstellt.
 
 | Befehl | Typ | Sichtbar | Erstellung |
 | --- | --- | --- | --- |
-| Status der LCD-Bildschirmhelligkeit | Info (numerisch) | Nein | Immer |
-| Helligkeit des LCD-Bildschirms | Aktion (Schieberegler) | Ja | Immer |
-| Wifi-Schlüssel verstecken | Info (binär) | Nein | Immer |
-| Wifi-Schlüssel verstecken Ein | Aktion (Taste) | Ja | Immer |
-| Wifi-Schlüssel verstecken Aus | Aktion (Taste) | Ja | Immer |
-| Staat Orientierung | Info (Text) | Nein | Wenn die Box die Textausrichtung unterstützt |
-| Orientierung | Aktion (Liste) | Ja | Wenn die Box die Textausrichtung unterstützt |
-| Orientierung erzwingen | Info (binär) | Nein | Wenn die Box die Textausrichtung unterstützt |
-| Orientierung erzwingen Ein | Aktion (Taste) | Ja | Wenn die Box die Textausrichtung unterstützt |
-| Ausrichtung erzwingen Aus | Aktion (Taste) | Ja | Wenn die Box die Textausrichtung unterstützt |
-| LED-Streifen Aus | Info (binär) | Nein | Wenn die Box die LED ausschalten kann |
-| Ausschalten LED Ein | Aktion (Taste) | Ja | Wenn die Box die LED ausschalten kann |
-| Einschalten LED Aus | Aktion (Taste) | Ja | Wenn die Box die LED ausschalten kann |
-| Status: Bildschirmsparmodus | Info (Text) | Nein | Wenn die Box einen Bildschirmschoner hat |
-| Bildschirmschoner | Aktion (Liste) | Ja | Wenn die Box einen Bildschirmschoner hat |
-| Animation des Lichtbandes | Info (Text) | Nein | Wenn die Box einen LED-Streifen hat |
-| Auswahl Animation des Lichtbandes | Aktion (Liste) | Ja | Wenn die Box einen LED-Streifen hat |
-| Status der LED-Leiste | Info (numerisch) | Nein | Wenn die Box einen LED-Streifen hat |
-| Helligkeit des LED-Streifens | Aktion (Schieberegler) | Ja | Wenn die Box einen LED-Streifen hat |
-| Status der LED-Leiste | Info (binär) | Nein | Wenn die Box einen LED-Streifen hat |
-| LED-Streifen Ein | Aktion (Taste) | Ja | Wenn die Box einen LED-Streifen hat |
-| LED-Streifen Aus | Aktion (Taste) | Ja | Wenn die Box einen LED-Streifen hat |
-| LED-Zeitplan aktiviert | Info (binär) | Nein | Wenn die Box einen LED-Streifen hat |
-| LED-Zeitplan "Ein" | Aktion (Taste) | Ja | Wenn die Box einen LED-Streifen hat |
-| LED-Zeitplan "Aus" | Aktion (Taste) | Ja | Wenn die Box einen LED-Streifen hat |
+| Status der LCD-Bildschirmhelligkeit<br>Helligkeit des LCD-Bildschirms | Info (numerisch)<br>Aktion (Schieberegler) | Nein<br>Ja | Immer |
+| Wifi-Schlüssel verstecken<br>Wifi-Schlüssel verstecken Ein<br>Wifi-Schlüssel verstecken Aus | Info (binär)<br>Aktion (Taste)<br>Aktion (Taste) | Nein<br>Ja<br>Ja | Immer |
+| Staat Orientierung<br>Orientierung | Info (Text)<br>Aktion (Liste) | Nein<br>Ja | Wenn die Box die Textausrichtung unterstützt |
+| Orientierung erzwingen<br>Orientierung erzwingen Ein<br>Ausrichtung erzwingen Aus | Info (binär)<br>Aktion (Taste)<br>Aktion (Taste) | Nein<br>Ja<br>Ja | Wenn die Box die Textausrichtung unterstützt |
+| LED-Streifen Aus<br>Ausschalten LED Ein<br>Einschalten LED Aus | Info (binär)<br>Aktion (Taste)<br>Aktion (Taste) | Nein<br>Ja<br>Ja | Wenn die Box die LED ausschalten kann |
+| Status: Bildschirmsparmodus<br>Bildschirmschoner | Info (Text)<br>Aktion (Liste) | Nein<br>Ja | Wenn die Box einen Bildschirmschoner hat |
+| Animation des Lichtbandes<br>Auswahl Animation des Lichtbandes | Info (Text)<br>Aktion (Liste) | Nein<br>Ja | Wenn die Box einen LED-Streifen hat |
+| Status der LED-Leiste<br>Helligkeit des LED-Streifens | Info (numerisch)<br>Aktion (Schieberegler) | Nein<br>Ja | Wenn die Box einen LED-Streifen hat |
+| Status der LED-Leiste<br>LED-Streifen Ein<br>LED-Streifen Aus | Info (binär)<br>Aktion (Taste)<br>Aktion (Taste) | Nein<br>Ja<br>Ja | Wenn die Box einen LED-Streifen hat |
+| LED-Zeitplan aktiviert<br>LED-Zeitplan "Ein"<br>LED-Zeitplan "Aus" | Info (binär)<br>Aktion (Taste)<br>Aktion (Taste) | Nein<br>Ja<br>Ja | Wenn die Box einen LED-Streifen hat |
 | Nächste Änderung des LED-Zeitplans | Info (Text) | Ja | Wenn die Box einen LED-Streifen hat |
 
 ### Air Média
@@ -100,9 +85,7 @@ Box im Router-Modus, und nur wenn die Option **Air-Media-Gerät erstellen** in d
 | Passwort senden | Aktion (Nachricht) | Ja | Immer |
 | Start | Aktion (Taste) | Ja | Immer |
 | STOP | Aktion (Taste) | Ja | Immer |
-| AirMedia-Server | Info (binär) | Nein | Immer |
-| Aktivieren AirMedia-Server | Aktion (Taste) | Ja | Immer |
-| Deactivate AirMedia-Server | Aktion (Taste) | Ja | Immer |
+| AirMedia-Server<br>Aktivieren AirMedia-Server<br>Deactivate AirMedia-Server | Info (binär)<br>Aktion (Taste)<br>Aktion (Taste) | Nein<br>Ja<br>Ja | Immer |
 | Passwort für den AirMedia-Server | Aktion (Nachricht) | Ja | Immer |
 
 ### Vernetzte Geräte und Vernetzte Geräte Gast-WLAN
@@ -195,15 +178,9 @@ Box im Router-Modus. Siehe den Abschnitt **Netzwerkverwaltung** weiter unten.
 | IP-Gateway | Info (Text) | Nein | Immer |
 | Auswahl der Kindersicherung | Aktion (Liste) | Nein | Immer |
 | Auswahl der MAC-Filterung | Aktion (Liste) | Nein | Immer |
-| DHCP-Status: Feste IP-Zuweisung pro Gerät | Info (binär) | Nein | Immer |
-| DHCP – Zuweisung einer festen IP-Adresse pro Gerät On | Aktion (Taste) | Ja | Immer |
-| DHCP – Zuweisung einer festen IP-Adresse pro Gerät Off | Aktion (Taste) | Ja | Immer |
-| Status: Antwort per Broadcast erzwingen | Info (binär) | Nein | Immer |
-| DHCP: Broadcast-Antwort erzwingen On | Aktion (Taste) | Ja | Immer |
-| DHCP: Broadcast-Antwort erzwingen Off | Aktion (Taste) | Ja | Immer |
-| Status: Anfragen außerhalb des Bereichs ignorieren | Info (binär) | Nein | Immer |
-| DHCP: Anfragen außerhalb des Bereichs ignorieren On | Aktion (Taste) | Ja | Immer |
-| DHCP: Anfragen außerhalb des Bereichs ignorieren Off | Aktion (Taste) | Ja | Immer |
+| DHCP-Status: Feste IP-Zuweisung pro Gerät<br>DHCP – Zuweisung einer festen IP-Adresse pro Gerät On<br>DHCP – Zuweisung einer festen IP-Adresse pro Gerät Off | Info (binär)<br>Aktion (Taste)<br>Aktion (Taste) | Nein<br>Ja<br>Ja | Immer |
+| Status: Antwort per Broadcast erzwingen<br>DHCP: Broadcast-Antwort erzwingen On<br>DHCP: Broadcast-Antwort erzwingen Off | Info (binär)<br>Aktion (Taste)<br>Aktion (Taste) | Nein<br>Ja<br>Ja | Immer |
+| Status: Anfragen außerhalb des Bereichs ignorieren<br>DHCP: Anfragen außerhalb des Bereichs ignorieren On<br>DHCP: Anfragen außerhalb des Bereichs ignorieren Off | Info (binär)<br>Aktion (Taste)<br>Aktion (Taste) | Nein<br>Ja<br>Ja | Immer |
 | Auswahl angeschlossenes Gerät | Aktion (Liste) | Nein | Immer |
 
 ### Netzwerkfreigaben
@@ -212,34 +189,17 @@ Wird immer erstellt.
 
 | Befehl | Typ | Sichtbar | Erstellung |
 | --- | --- | --- | --- |
-| Druckerfreigabe | Info (binär) | Nein | Immer |
-| Aktivieren Druckerfreigabe | Aktion (Taste) | Ja | Immer |
-| Deactivate Druckerfreigabe | Aktion (Taste) | Ja | Immer |
-| Windows File Sharing | Info (binär) | Nein | Immer |
-| Aktivieren Windows File Sharing | Aktion (Taste) | Ja | Immer |
-| Deactivate Windows File Sharing | Aktion (Taste) | Ja | Immer |
-| Mac-Dateifreigabe | Info (binär) | Nein | Immer |
-| Aktivieren Mac-Dateifreigabe | Aktion (Taste) | Ja | Immer |
-| Deactivate Mac-Dateifreigabe | Aktion (Taste) | Ja | Immer |
-| FTP-Freigabe | Info (binär) | Nein | Immer |
-| Aktivieren FTP-Freigabe | Aktion (Taste) | Ja | Immer |
-| Deactivate FTP-Freigabe | Aktion (Taste) | Ja | Immer |
-| SMB2 - SMB3 aktivieren | Info (binär) | Nein | Immer |
-| Aktivieren SMB2 - SMB3 aktivieren | Aktion (Taste) | Ja | Immer |
-| Deactivate SMB2 - SMB3 aktivieren | Aktion (Taste) | Ja | Immer |
-| Passwort | Info (binär) | Nein | Immer |
-| Aktivieren Passwort | Aktion (Taste) | Ja | Immer |
-| Deactivate Passwort | Aktion (Taste) | Ja | Immer |
-| Gastzugang zulassen | Info (binär) | Nein | Immer |
-| Aktivieren Gastzugang zulassen | Aktion (Taste) | Ja | Immer |
-| Deactivate Gastzugang zulassen | Aktion (Taste) | Ja | Immer |
-| TFTP-Server | Info (binär) | Nein | Immer |
-| Aktivieren TFTP-Server | Aktion (Taste) | Ja | Immer |
-| Deactivate TFTP-Server | Aktion (Taste) | Ja | Immer |
+| Druckerfreigabe<br>Aktivieren Druckerfreigabe<br>Deactivate Druckerfreigabe | Info (binär)<br>Aktion (Taste)<br>Aktion (Taste) | Nein<br>Ja<br>Ja | Immer |
+| Windows File Sharing<br>Aktivieren Windows File Sharing<br>Deactivate Windows File Sharing | Info (binär)<br>Aktion (Taste)<br>Aktion (Taste) | Nein<br>Ja<br>Ja | Immer |
+| Mac-Dateifreigabe<br>Aktivieren Mac-Dateifreigabe<br>Deactivate Mac-Dateifreigabe | Info (binär)<br>Aktion (Taste)<br>Aktion (Taste) | Nein<br>Ja<br>Ja | Immer |
+| FTP-Freigabe<br>Aktivieren FTP-Freigabe<br>Deactivate FTP-Freigabe | Info (binär)<br>Aktion (Taste)<br>Aktion (Taste) | Nein<br>Ja<br>Ja | Immer |
+| SMB2 - SMB3 aktivieren<br>Aktivieren SMB2 - SMB3 aktivieren<br>Deactivate SMB2 - SMB3 aktivieren | Info (binär)<br>Aktion (Taste)<br>Aktion (Taste) | Nein<br>Ja<br>Ja | Immer |
+| Passwort<br>Aktivieren Passwort<br>Deactivate Passwort | Info (binär)<br>Aktion (Taste)<br>Aktion (Taste) | Nein<br>Ja<br>Ja | Immer |
+| Gastzugang zulassen<br>Aktivieren Gastzugang zulassen<br>Deactivate Gastzugang zulassen | Info (binär)<br>Aktion (Taste)<br>Aktion (Taste) | Nein<br>Ja<br>Ja | Immer |
+| TFTP-Server<br>Aktivieren TFTP-Server<br>Deactivate TFTP-Server | Info (binär)<br>Aktion (Taste)<br>Aktion (Taste) | Nein<br>Ja<br>Ja | Immer |
 | Workgroup | Info (Text) | Nein | Immer |
 | Name des Benutzers | Info (Text) | Nein | Immer |
-| Symbol-Finder | Info (Text) | Nein | Immer |
-| Auswahl über den Icon-Finder | Aktion (Liste) | Ja | Immer |
+| Symbol-Finder<br>Auswahl über den Icon-Finder | Info (Text)<br>Aktion (Liste) | Nein<br>Ja | Immer |
 | Mac-Nutzer | Info (Text) | Nein | Immer |
 
 ### Player
@@ -258,18 +218,12 @@ Ein Gerät pro Player.
 | Version | Info (Text) | Nein | Wenn die API-Version des Players bekannt ist |
 | Zustand | Info (Text) | Ja | Wenn der Player bei der Suche seinen Status liefert |
 | Name des Kanals | Info (Text) | Ja | Wenn der Player bei der Suche seinen Status liefert |
-| Kanalnummer | Info (numerisch) | Nein | Wenn der Player bei der Suche seinen Status liefert |
-| Auswahl des Kanals | Aktion (Schieberegler) | Ja | Wenn der Player bei der Suche seinen Status liefert |
-| Name Anwendung | Info (Text) | Nein | Wenn der Player bei der Suche seinen Status liefert |
-| Anwendung starten | Aktion (Liste) | Ja | Wenn der Player bei der Suche seinen Status liefert |
-| Status des Players | Info (Text) | Ja | Wenn der Player bei der Suche seinen Status liefert |
+| Kanalnummer<br>Auswahl des Kanals | Info (numerisch)<br>Aktion (Schieberegler) | Nein<br>Ja | Wenn der Player bei der Suche seinen Status liefert |
+| Name Anwendung<br>Anwendung starten | Info (Text)<br>Aktion (Liste) | Nein<br>Ja | Wenn der Player bei der Suche seinen Status liefert |
+| Status des Players<br>Playersteuerung | Info (Text)<br>Aktion (Liste) | Ja<br>Ja | Wenn der Player bei der Suche seinen Status liefert |
 | Untertitel | Info (binär) | Nein | Wenn der Player bei der Suche seinen Status liefert |
-| Playersteuerung | Aktion (Liste) | Ja | Wenn der Player bei der Suche seinen Status liefert |
-| Lautstärke | Info (numerisch) | Nein | Wenn der Player bei der Suche seinen Status liefert |
-| Auswahl der Lautstärke | Aktion (Schieberegler) | Ja | Wenn der Player bei der Suche seinen Status liefert |
-| Stummschaltung | Info (binär) | Nein | Wenn der Player bei der Suche seinen Status liefert |
-| Stummschaltung Ein | Aktion (Taste) | Ja | Wenn der Player bei der Suche seinen Status liefert |
-| Stummschaltung Aus | Aktion (Taste) | Ja | Wenn der Player bei der Suche seinen Status liefert |
+| Lautstärke<br>Auswahl der Lautstärke | Info (numerisch)<br>Aktion (Schieberegler) | Nein<br>Ja | Wenn der Player bei der Suche seinen Status liefert |
+| Stummschaltung<br>Stummschaltung Ein<br>Stummschaltung Aus | Info (binär)<br>Aktion (Taste)<br>Aktion (Taste) | Nein<br>Ja<br>Ja | Wenn der Player bei der Suche seinen Status liefert |
 | Wiederaufnahme | Aktion (Taste) | Ja | Wenn der Player bei der Suche seinen Status liefert |
 | Taste auf der Fernbedienung | Aktion (Liste) | Ja | Wenn der Player bei der Suche seinen Status liefert |
 | IPV4-Adresse des Players | Info (Text) | Nein | Nur mit der Box im Router-Modus |
@@ -296,14 +250,10 @@ Wird immer erstellt.
 | Info Update Freebox Server | Info (Text) | Nein | Immer |
 | Art der Freebox | Info (Text) | Ja | Immer |
 | Wifi-Typ | Info (Text) | Nein | Immer |
-| sprache der Box | Info (Text) | Ja | Immer |
-| Sprachauswahl | Aktion (Liste) | Ja | Immer |
+| sprache der Box<br>Sprachauswahl | Info (Text)<br>Aktion (Liste) | Ja<br>Ja | Immer |
 | Standby-Modus verfügbar | Info (binär) | Nein | Wenn die Box den Standby-Modus unterstützt |
-| Status Standby-Modus | Info (binär) | Nein | Wenn die Box den Standby-Modus unterstützt |
-| Standby-Modus Zeitplan Ein | Aktion (Taste) | Ja | Wenn die Box den Standby-Modus unterstützt |
-| Standby-Modus Zeitplan Aus | Aktion (Taste) | Ja | Wenn die Box den Standby-Modus unterstützt |
-| Status Standby-Typ | Info (Text) | Ja | Wenn die Box den Standby-Modus unterstützt |
-| Auswahl Standby-Typ | Aktion (Liste) | Ja | Wenn die Box den Standby-Modus unterstützt |
+| Status Standby-Modus<br>Standby-Modus Zeitplan Ein<br>Standby-Modus Zeitplan Aus | Info (binär)<br>Aktion (Taste)<br>Aktion (Taste) | Nein<br>Ja<br>Ja | Wenn die Box den Standby-Modus unterstützt |
+| Status Standby-Typ<br>Auswahl Standby-Typ | Info (Text)<br>Aktion (Liste) | Ja<br>Ja | Wenn die Box den Standby-Modus unterstützt |
 | Wifi-Standby-Modus | Info (binär) | Nein | Wenn die Box Eco-WiFi unterstützt |
 | USB3-Unterstützung | Info (Text) | Ja | Wenn die Box den USB3-Status liefert |
 | Wiederaufnahme | Aktion (Taste) | Ja | Immer |
@@ -311,9 +261,7 @@ Wird immer erstellt.
 | _Name_ | Info (numerisch) | Ja | Einer pro Lüfter |
 | _Name_ | Info (numerisch) | Ja | Einer pro Sensor |
 | Slot _Nr._ - _Typ_ | Info (binär) | Nein | Einer pro Steckplatz für Erweiterungskarten |
-| Staat 4G | Info (binär) | Nein | Wenn eine 4G-Karte vorhanden ist |
-| 4G Ein | Aktion (Taste) | Ja | Wenn eine 4G-Karte vorhanden ist |
-| 4G Aus | Aktion (Taste) | Ja | Wenn eine 4G-Karte vorhanden ist |
+| Staat 4G<br>4G Ein<br>4G Aus | Info (binär)<br>Aktion (Taste)<br>Aktion (Taste) | Nein<br>Ja<br>Ja | Wenn eine 4G-Karte vorhanden ist |
 | Status des 4G-Netzwerks | Info (Text) | Ja | Wenn eine 4G-Karte vorhanden ist |
 | Status des 4G-Funks | Info (binär) | Ja | Wenn eine 4G-Karte vorhanden ist |
 
@@ -339,8 +287,7 @@ Box im Router-Modus, und nur wenn eine Festplatte vorhanden und aktiv ist.
 | Herunterladen in Arbeit | Info (numerisch) | Ja | Immer |
 | Empfangsgeschwindigkeit | Info (numerisch) | Ja | Immer |
 | Sendegeschwindigkeit | Info (numerisch) | Ja | Immer |
-| Download-Modus | Info (Text) | Ja | Immer |
-| Auswahl Download-Modus | Aktion (Liste) | Ja | Immer |
+| Download-Modus<br>Auswahl Download-Modus | Info (Text)<br>Aktion (Liste) | Ja<br>Ja | Immer |
 | Start Herunterladen | Aktion (Taste) | Ja | Immer |
 | Stop Herunterladen | Aktion (Taste) | Ja | Immer |
 
@@ -405,54 +352,44 @@ Box im Router-Modus.
 
 | Befehl | Typ | Sichtbar | Erstellung |
 | --- | --- | --- | --- |
-| Wifi-Status | Info (binär) | Nein | Immer |
-| Wifi Ein | Aktion (Taste) | Ja | Immer |
-| Wifi Aus | Aktion (Taste) | Ja | Immer |
+| Wifi-Status<br>Wifi Ein<br>Wifi Aus | Info (binär)<br>Aktion (Taste)<br>Aktion (Taste) | Nein<br>Ja<br>Ja | Immer |
 | Wifi neu starten | Aktion (Taste) | Ja | Immer |
-| Status Planung | Info (binär) | Nein | Wenn die Box den Standby-Modus nicht unterstützt (alter WLAN-Zeitplan) |
-| WLAN-Zeitplan Ein | Aktion (Taste) | Ja | Wenn die Box den Standby-Modus nicht unterstützt (alter WLAN-Zeitplan) |
-| WLAN-Zeitplan Aus | Aktion (Taste) | Ja | Wenn die Box den Standby-Modus nicht unterstützt (alter WLAN-Zeitplan) |
-| WPS-Status | Info (binär) | Nein | Immer |
-| Wifi Session WPS (alle Sitzungen) Aus | Aktion (Taste) | Ja | Immer |
+| Status Planung<br>WLAN-Zeitplan Ein<br>WLAN-Zeitplan Aus | Info (binär)<br>Aktion (Taste)<br>Aktion (Taste) | Nein<br>Ja<br>Ja | Wenn die Box den Standby-Modus nicht unterstützt (alter WLAN-Zeitplan) |
+| WPS-Status<br>Wifi Session WPS (alle Sitzungen) Aus | Info (binär)<br>Aktion (Taste) | Nein<br>Ja | Immer |
 | Weiße Mac-Liste | Info (Text) | Ja | Immer |
 | Schwarze MAC-Liste | Info (Text) | Ja | Immer |
-| Status MAC-Filtermodus | Info (Text) | Ja | Immer |
-| Auswahl MAC-Filtermodus | Aktion (Liste) | Ja | Immer |
+| Status MAC-Filtermodus<br>Auswahl MAC-Filtermodus | Info (Text)<br>Aktion (Liste) | Ja<br>Ja | Immer |
 | Unterstützung Eco-WiFi-Modus | Info (binär) | Nein | Wenn die Box Eco-WiFi unterstützt |
-| Status Eco-WiFi-Modus | Info (binär) | Nein | Wenn die Box Eco-WiFi unterstützt |
-| Eco-WiFi-Modus Ein | Aktion (Taste) | Ja | Wenn die Box Eco-WiFi unterstützt |
-| Eco-WiFi-Modus Aus | Aktion (Taste) | Ja | Wenn die Box Eco-WiFi unterstützt |
-| Etat Mode Steering Wifi | Info (numerisch) | Nein | Freebox-API v16 und höher |
-| Auswahl des WLAN-Steuerungsmodus | Aktion (Liste) | Ja | Freebox-API v16 und höher |
+| Status Eco-WiFi-Modus<br>Eco-WiFi-Modus Ein<br>Eco-WiFi-Modus Aus | Info (binär)<br>Aktion (Taste)<br>Aktion (Taste) | Nein<br>Ja<br>Ja | Wenn die Box Eco-WiFi unterstützt |
+| Etat Mode Steering Wifi<br>Auswahl des WLAN-Steuerungsmodus | Info (numerisch)<br>Aktion (Liste) | Nein<br>Ja | Freebox-API v16 und höher |
 | Wifi-Status _Name_ | Info (Text) | Nein | Einer pro WLAN-Karte |
 | Liste der mit dem WLAN verbundenen Geräte _Name_ | Info (Text) | Nein | Einer pro WLAN-Karte |
 | WLAN-WPS-Sitzung (_Netzwerkname_) On | Aktion (Taste) | Ja | Einer pro WLAN-Netzwerk |
+
+### Suche nach neuen Befehlen
+
+Um die neuen Befehle eines Geräts hinzuzufügen (neues vernetztes Gerät, neue Festplatte...), das Gerät öffnen und auf die Schaltfläche **Suche nach Befehlen** klicken.
+
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/recherche_commandes.png" alt="Suche nach Befehlen" width="800" /></p>
+
+> Für die Geräte **Vernetzte Geräte**, **Vernetzte Geräte Gast-WLAN** und **Festplatte** wird diese Suche außerdem jede Nacht automatisch durchgeführt (1:02 Uhr).
 
 ## Kindersicherung
 
 Klicken Sie auf die Schaltfläche **_Kindersicherung scannen_**. Das Plugin erstellt daraufhin die verschiedenen Systemkomponenten der Freebox.
 
-> Diese Steuerungsfunktionen wurden mit Version 4.2 der Freebox eingeführt.
-
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/recherche_parental.png" alt="Suche nach Kindersicherung" width="60" /></p>
+<p><span style="display:inline-flex;flex-direction:column;align-items:center;justify-content:center;width:130px;height:130px;background:rgb(232, 232, 234);color:rgb(115, 115, 115)"><i class="fas fa-user-shield" style="font-size:38px;font-weight:900;margin-bottom:20px;color:rgb(148, 202, 2) !important"></i><span style="font-size:14px;color:rgb(115, 115, 115)">Scan – Kindersicherung</span></span></p>
 
 Pro Profil wird ein Gerät mit den folgenden Befehlen erstellt:
 
 | Befehl | Typ | Sichtbar | Erstellung |
 | --- | --- | --- | --- |
-| Zustand | Info (Text) | Ja | Immer |
-| Zulassen | Aktion (Taste) | Ja | Immer |
-| Blockieren | Aktion (Taste) | Ja | Immer |
-| Erlauben-Blockieren Temporär | Aktion (Liste) | Ja | Immer |
+| Zustand<br>Zulassen<br>Blockieren<br>Erlauben-Blockieren Temporär | Info (Text)<br>Aktion (Taste)<br>Aktion (Taste)<br>Aktion (Liste) | Ja<br>Ja<br>Ja<br>Ja | Immer |
 | Mit dem Profil verknüpfte Ferien | Info (Text) | Ja | Immer |
 | Mit dem Profil verknüpfte Geräte | Info (Text) | Ja | Immer |
 | Geplante Pausen | Info (Text) | Ja | Immer |
 | Beendigung des temporären Modus | Info (numerisch) | Ja | Immer |
 | Profil-Symbol | Aktion (Liste) | Ja | Immer |
-
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/recherche_commandes.png" alt="Suche nach bestimmten Geräten" width="800" /></p>
-
-> Ein täglicher Cron-Job sorgt dafür, dass automatisch nach neuen Geräten gesucht wird
 
 ### Das Widget für vernetzte Geräte
 
@@ -461,8 +398,6 @@ Die Geräte „Vernetzte Geräte“ und „Vernetzte Geräte (Gast-WLAN)“ verf
 > - Die Geräte sind nach Kategorien geordnet (Computer und Mobilgeräte, Netzwerk, Multimedia, Haus, Sonstiges), mit Angabe der Anzahl der verbundenen Geräte
 > - Es werden nur die Geräte angezeigt, deren Steuerung angezeigt wird. Mit der Option **„Nur verbundene Geräte anzeigen“** werden nicht verbundene Geräte ausgeblendet, zählen aber weiterhin zur Gesamtzahl ihrer Kategorie.
 > - Auf dem Dashboard öffnet sich durch einen Klick auf ein Gerät das Fenster „Netzwerk-Tools“
-
-> So ändern Sie die Farben oder das Erscheinungsbild des Widgets: [CSS-Dokumentation]({{site.baseurl}}/plugin-freebox_os/fr_FR/css)
 
 ## Netzwerkverwaltung
 
@@ -478,8 +413,6 @@ Mit dieser Anlage ist es für jedes Gerät im Netzwerk möglich, Folgendes zu tu
 ### Das Widget
 
 Ein spezielles Widget ist auf dem Dashboard und auf dem Smartphone verfügbar. Es ist standardmäßig aktiviert und kann über das Kontrollkästchen **„Widget-Vorlage“** in den erweiterten Einstellungen des Geräts deaktiviert werden.
-
-> So ändern Sie die Farben oder das Erscheinungsbild des Widgets, der Geräte-Kacheln und der Fenster: [CSS-Dokumentation]({{site.baseurl}}/plugin-freebox_os/fr_FR/css)
 
 - **Gerät**: Suchen Sie das Gerät anhand seines Namens, seiner MAC-Adresse oder seiner IP-Adresse und wählen Sie es anschließend aus der Liste aus.
   > Die Geräteinformationen werden in Echtzeit angezeigt: Verbindung, MAC-Adresse, IP-Adresse, feste IP-Adresse, Kindersicherungsprofil und MAC-Filterliste

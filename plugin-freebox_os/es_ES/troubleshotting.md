@@ -23,15 +23,16 @@
 
 - **Me aparece el mensaje «Versión de API desconocida»**
 
-  > **Para que el complemento funcione, es necesario tener la Freebox en la versión 4.7 como mínimo**
+  > **Para que el complemento funcione, es necesario tener el Freebox Server en la versión {{ site.data.freebox_os.firmware_min }} como mínimo**
 
-  > - Una vez a la semana se ejecuta una comprobación automática de la versión de la API de Freebox.
-  > - Se puede iniciar directamente desde la pantalla de emparejamiento
-  > - Actualmente es obligatorio restablecer la clave API cada vez que se realiza una actualización
+  > - La versión de la API de la Freebox se detecta automáticamente: cada día y en cada escaneo de los equipos estándar. Se añade un mensaje de Jeedom si ha cambiado.
+  > - La versión utilizada se muestra en el paso **Ajustes** del asistente de emparejamiento (campo **Versión API de la Freebox**, no modificable).
+  > - Para forzar una nueva detección, vuelva a lanzar el **escaneo de los equipos estándar** (paso **Escaneo de los equipos** del asistente de emparejamiento, o botón **Escaneo de equipos estándar** de la página del complemento).
+  > - Si el mensaje persiste, actualice el Freebox Server y vuelva a lanzar el escaneo.
   >
-  > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/reset_api1.png" alt="Restablecer API de Freebox" width="500" /></p>
+  > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_reglage.png" alt="Versión API de la Freebox" width="500" /></p>
   >
-  > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/reset_api2.png" alt="Restablecer API de Freebox" width="500" /></p>
+  > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_scan.png" alt="Escaneo de los equipos" width="500" /></p>
 
 - **Me aparece el mensaje «host desconocido, utiliza la dirección IP o maFreebox.Freebox.fr» y el demonio no funciona**
 
@@ -86,15 +87,15 @@
 
 - **¿A qué corresponden los distintos motores de tareas?**
 
-  > - **RefreshToken**: Permite actualizar el acceso a la Freebox
+  > - **FreeboxPUT**: envía las acciones a la Freebox. Se inicia con el demonio.
   >
-  > - **FreeboxPUT**: Permite realizar acciones en el Freebox
+  > - **Freebox_WebSocket**: recibe en directo los eventos de la Freebox (dispositivos conectados, VM). Se inicia con el demonio, solo si la box es compatible.
   >
-  > - **FreeboxAPI**:
-    > Permite probar y comprobar la última versión de la API de Freebox
-    > Se realiza una comprobación una vez a la semana
+  > - **FreeboxGET**: actualiza los comandos info de la parte de domótica (Freebox Delta). Se inicia con el demonio, solo si la opción **Actualización global de los Tiles** está marcada.
   >
-  > - **FreeboxGET**: Permite recuperar datos informativos relacionados con la domótica
+  > - **FreeboxUpdate**: aplica los cambios de los equipos 2 minutos después de una actualización del complemento y después se elimina.
+  >
+  > La versión de la API de la Freebox se comprueba cada día con la tarea diaria de Jeedom: ya no existen los motores de tareas **FreeboxAPI** ni **RefreshToken**.
 
 - **El estado del reproductor no se actualiza**
 
@@ -113,8 +114,9 @@
 
   > El demonio solo podrá iniciarse si la autenticación y los permisos son correctos. Esto se configura desde el menú «emparejamiento».
 
-- **El registro de cambios indica: Atención: es necesario tener la Freebox servidor en la versión x.x.x para que el complemento funcione.**
+- **¿Cuál es la versión mínima del Freebox Server?**
 
- > Para que el complemento funcione, es necesario disponer de una versión mínima de firmware.
+ > El complemento necesita el Freebox Server en la versión **{{ site.data.freebox_os.firmware_min }}** como mínimo.
+ >
+ > La versión de su Freebox se muestra en Freebox OS:
  > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/firmware.png" alt="Firmware de Freebox" width="800" /></p>
- > La versión mínima del firmware se indica en el registro de cambios, al principio y al inicio de esta documentación.

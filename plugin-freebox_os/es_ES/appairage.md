@@ -56,7 +56,11 @@ Botones:
   - **Freebox IP**: mafreebox.freebox.fr;
   - **Nombre del equipo conectado**: nombre actual de Jeedom (útil si Jeedom se ha renombrado desde el último emparejamiento);
   - **Versión API de Freebox**: versión por defecto del plugin;
+  - **Nombre de la aplicación del servidor Freebox**: Plugin Freebox OS;
+  - **Id de la aplicación del servidor Freebox**: plugin.freebox.jeedom;
   - el tipo de box detectado se borra, se volverá a leer durante la búsqueda de equipos.
+
+  Los valores se guardan inmediatamente (no hace falta hacer clic en **Guardar**). El emparejamiento se conserva: no es necesario volver a hacer la autenticación. El objeto por defecto, la opción Air Media, los ajustes de la Freebox Delta y los equipos no se modifican.
 
 ### Paso 3: Autenticación
 

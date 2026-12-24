@@ -56,7 +56,11 @@ Boutons :
   - **IP Freebox** : mafreebox.freebox.fr ;
   - **Nom de l'équipement connecté** : nom actuel de Jeedom (utile si Jeedom a été renommé depuis le dernier appairage) ;
   - **Version API de la Freebox** : version par défaut du plugin ;
+  - **Nom de l'application Freebox serveur** : Plugin Freebox OS ;
+  - **Id de l'application Freebox serveur** : plugin.freebox.jeedom ;
   - le type de box détecté est effacé, il sera relu lors de la recherche des équipements.
+
+  Les valeurs sont enregistrées tout de suite (pas besoin de cliquer sur **Sauvegarder**). L'appairage est conservé : il n'est pas nécessaire de refaire l'authentification. L'objet par défaut, l'option Air Média, les réglages de la Freebox Delta et les équipements ne sont pas modifiés.
 
 ### Étape 3 : Authentification
 

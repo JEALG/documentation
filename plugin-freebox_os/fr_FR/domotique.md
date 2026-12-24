@@ -25,7 +25,7 @@ Les réglages sont faits dans l'étape **Freebox Delta** de l'assistant d'appair
 
 Cliquer sur le bouton **_Scan - Tiles_** de la page du plugin (ou sur la carte **Scan des Tiles** de l'assistant d'appairage) : les équipements et les commandes des différents équipements connectés vont être créés.
 
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/recherche_tiles.png" alt="Recherche des équipements spécifiques Freebox delta" width="60" /></p>
+<p><span style="display:inline-flex;flex-direction:column;align-items:center;justify-content:center;width:130px;height:130px;background:rgb(232, 232, 234);color:rgb(115, 115, 115)"><i class="fas fa-home" style="font-size:38px;font-weight:900;margin-bottom:20px;color:rgb(148, 202, 2) !important"></i><span style="font-size:14px;color:rgb(115, 115, 115)">Scan - Tiles</span></span></p>
 
 Les équipements créés apparaissent dans la partie **Mes Equipements Home - Tiles** de la page du plugin. Leurs commandes dépendent de ce que la Freebox renvoie pour chaque équipement.
 
@@ -114,7 +114,7 @@ Afin de pouvoir intégrer les nouveaux équipements, il faut :
 2. Redémarrer le démon
 3. Cliquer sur le bouton **_Debug Tiles_** de la page du plugin
 
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/debug.png" alt="Debug Tiles" width="60" /></p>
+<p><span style="display:inline-flex;flex-direction:column;align-items:center;justify-content:center;width:130px;height:130px;background:rgb(232, 232, 234);color:rgb(115, 115, 115)"><i class="fas fa-question-circle" style="font-size:38px;font-weight:900;margin-bottom:20px;color:rgb(115, 115, 115) !important"></i><span style="font-size:14px;color:rgb(115, 115, 115)">Debug Tiles</span></span></p>
 
 Ouvrir un sujet sur le community (si aucun sujet ne traite déjà cette demande) et fournir les infos suivantes :
 

@@ -43,9 +43,9 @@ Toutes les étapes, les droits d'accès à donner dans Freebox OS et la résolut
 
 # Les équipements standards
 
-Cliquer sur le bouton **_Scan équipements standards_**, le plugin va créer les différents équipements standards de la Freebox.
+Cliquer sur le bouton **Scan - équipements standards**, le plugin va créer les différents équipements standards de la Freebox.
 
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/recherche_systeme.png" alt="Recherche des équipements systèmes" width="60" /></p>
+<p><span style="display:inline-flex;flex-direction:column;align-items:center;justify-content:center;width:130px;height:130px;background:rgb(232, 232, 234);color:rgb(115, 115, 115)"><i class="fas fa-bullseye" style="font-size:38px;font-weight:900;margin-bottom:20px;color:rgb(148, 202, 2) !important"></i><span style="font-size:14px;color:rgb(115, 115, 115)">Scan - équipements standards</span></span></p>
 
 Les équipements et les commandes suivants vont être créés :
 
@@ -129,11 +129,9 @@ Les équipements et les commandes suivants vont être créés :
 
 ## Le contrôle parental
 
-Cliquer sur le bouton **_Scan Contrôle parental_**, le plugin va créer les différents équipements système de la Freebox.
+Cliquer sur le bouton **Scan - Contrôle parental**, le plugin va créer les différents équipements système de la Freebox.
 
-> Ces contrôles ont été implantés avec la version 4.2 de la Freebox.
-
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/recherche_parental.png" alt="Recherche des contrôles parentaux" width="60" /></p>
+<p><span style="display:inline-flex;flex-direction:column;align-items:center;justify-content:center;width:130px;height:130px;background:rgb(232, 232, 234);color:rgb(115, 115, 115)"><i class="fas fa-user-shield" style="font-size:38px;font-weight:900;margin-bottom:20px;color:rgb(148, 202, 2) !important"></i><span style="font-size:14px;color:rgb(115, 115, 115)">Scan - Contrôle parental</span></span></p>
 
 - Les équipements et les commandes suivants vont être créés :
   

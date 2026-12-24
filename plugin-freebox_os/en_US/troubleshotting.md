@@ -23,15 +23,16 @@
 
 - **I'm getting the message "Unknown API version"**
 
-  > **You must have Freebox version 4.7 or higher for the plugin to work**
+  > **You must have Freebox Server version {{ site.data.freebox_os.firmware_min }} or higher for the plugin to work**
 
-  > - An automatic check for the Freebox API version is run once a week.
-  > - You can launch it directly from the Pairing screen
-  > - It is currently mandatory to reset the API key with every update
+  > - The Freebox API version is detected automatically: every day, and at each scan of the standard devices. A Jeedom message is added if it has changed.
+  > - The version used is shown in the **Settings** step of the pairing wizard (**Freebox API version** field, read-only).
+  > - To force a new detection, run the **standard devices scan** again (**Device scan** step of the pairing wizard, or the **Scan standard devices** button on the plugin page).
+  > - If the message persists, update the Freebox Server, then run the scan again.
   >
-  > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/reset_api1.png" alt="Reset Freebox API" width="500" /></p>
+  > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_reglage.png" alt="Freebox API version" width="500" /></p>
   >
-  > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/reset_api2.png" alt="Reset Freebox API" width="500" /></p>
+  > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_scan.png" alt="Device scan" width="500" /></p>
 
 - **I'm getting the message "unknown host, use IP address or maFreebox.Freebox.fr" and the Demon is not working**
 
@@ -86,15 +87,15 @@
 
 - **What do the different task engines correspond to?**
 
-  > - **RefreshToken**: Used to refresh access to the Freebox
+  > - **FreeboxPUT**: sends the actions to the Freebox. Started with the daemon.
   >
-  > - **FreeboxPUT**: Allows you to perform actions on the Freebox
+  > - **Freebox_WebSocket**: receives the Freebox events live (connected devices, VM). Started with the daemon, only if the box is compatible.
   >
-  > - **FreeboxAPI**:
-    > Allows you to test and verify the latest version of the Freebox API
-    > A check is performed once a week
+  > - **FreeboxGET**: updates the info commands of the home automation part (Freebox Delta). Started with the daemon, only if the **Global Tile Update** option is ticked.
   >
-  > - **FreeboxGET**: Retrieves data of the informational type from the home automation section
+  > - **FreeboxUpdate**: applies the device changes 2 minutes after a plugin update, then deletes itself.
+  >
+  > The Freebox API version is checked every day by the Jeedom daily task: there is no longer a **FreeboxAPI** or **RefreshToken** task engine.
 
 - **The player's status is not being reported**
 
@@ -113,8 +114,9 @@
 
   > The daemon will be allowed to start only if authentication and permissions are OK. This is done from the "pairing" menu.
 
-- **The changelog states: Note: You must have Freebox Server version x.x.x for the plugin to work.**
+- **What is the minimum Freebox Server version?**
 
- > The plugin requires a minimum firmware version to function.
+ > The plugin requires Freebox Server version **{{ site.data.freebox_os.firmware_min }}** or higher.
+ >
+ > The version of your Freebox is shown in Freebox OS:
  > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/firmware.png" alt="Freebox Firmware" width="800" /></p>
- > The minimum firmware version is listed in the changelog at the beginning and at the start of this documentation

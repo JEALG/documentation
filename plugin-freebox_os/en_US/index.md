@@ -45,7 +45,7 @@ All the steps, the access rights to give in Freebox OS and troubleshooting are d
 
 Click the **_Scan Standard Devices_** button; the plugin will create the various standard Freebox devices.
 
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/recherche_systeme.png" alt="Search for system devices" width="60" /></p>
+<p><span style="display:inline-flex;flex-direction:column;align-items:center;justify-content:center;width:130px;height:130px;background:rgb(232, 232, 234);color:rgb(115, 115, 115)"><i class="fas fa-bullseye" style="font-size:38px;font-weight:900;margin-bottom:20px;color:rgb(148, 202, 2) !important"></i><span style="font-size:14px;color:rgb(115, 115, 115)">Scan - standard equipment</span></span></p>
 
 The following devices and commands will be created:
 
@@ -131,9 +131,7 @@ The following devices and commands will be created:
 
 Click the **_Parental Control Scan_** button; the plugin will create the various Freebox system devices.
 
-> These controls were introduced with version 4.2 of the Freebox.
-
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/parental-controls.png" alt="Search for parental controls" width="60" /></p>
+<p><span style="display:inline-flex;flex-direction:column;align-items:center;justify-content:center;width:130px;height:130px;background:rgb(232, 232, 234);color:rgb(115, 115, 115)"><i class="fas fa-user-shield" style="font-size:38px;font-weight:900;margin-bottom:20px;color:rgb(148, 202, 2) !important"></i><span style="font-size:14px;color:rgb(115, 115, 115)">Scan - Parental control</span></span></p>
 
 - The following devices and commands will be created:
   

@@ -25,7 +25,7 @@ The settings are made in the **Freebox Delta** step of the pairing wizard (see t
 
 Click the **_Scan - Tiles_** button on the plugin page (or the **Tile scanning** card of the pairing wizard): the devices and the commands of the various connected devices will be created.
 
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/recherche_tiles.png" alt="Search for Freebox Delta specific devices" width="60" /></p>
+<p><span style="display:inline-flex;flex-direction:column;align-items:center;justify-content:center;width:130px;height:130px;background:rgb(232, 232, 234);color:rgb(115, 115, 115)"><i class="fas fa-home" style="font-size:38px;font-weight:900;margin-bottom:20px;color:rgb(148, 202, 2) !important"></i><span style="font-size:14px;color:rgb(115, 115, 115)">Scan - Tiles</span></span></p>
 
 The devices created appear in the **My Home devices - Tiles** part of the plugin page. Their commands depend on what the Freebox returns for each device.
 
@@ -114,7 +114,7 @@ To be able to add new devices, you must:
 2. Restart the daemon
 3. Click the **_Debug Tiles_** button on the plugin page
 
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/debug.png" alt="Debug Tiles" width="60" /></p>
+<p><span style="display:inline-flex;flex-direction:column;align-items:center;justify-content:center;width:130px;height:130px;background:rgb(232, 232, 234);color:rgb(115, 115, 115)"><i class="fas fa-question-circle" style="font-size:38px;font-weight:900;margin-bottom:20px;color:rgb(115, 115, 115) !important"></i><span style="font-size:14px;color:rgb(115, 115, 115)">Debug Tiles</span></span></p>
 
 Open a topic on the community (if no topic already covers this request) and provide the following information:
 

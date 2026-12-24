@@ -45,9 +45,9 @@ Todos los pasos, los derechos de acceso que hay que dar en Freebox OS y la resol
 
 Haz clic en el botón **_Escanear equipos estándar_**; el complemento creará los distintos equipos estándar de la Freebox.
 
-> Hay un widget específico disponible para cada dispositivo (casilla **«Plantilla de widget»** en la configuración avanzada del dispositivo). Para cambiar sus colores o su diseño: [Documentación CSS]({{site.baseurl}}/plugin-freebox_os/fr_FR/css)
+> Hay un widget específico para cada equipo (casilla **"Plantilla de widget"** de la configuración avanzada del equipo). Para cambiar los colores o el diseño de los widgets, de los mosaicos de los dispositivos y de las ventanas del complemento: [Documentación CSS]({{site.baseurl}}/plugin-freebox_os/es_ES/css)
 
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/recherche_systeme.png" alt="Búsqueda de equipos del sistema" width="60" /></p>
+<p><span style="display:inline-flex;flex-direction:column;align-items:center;justify-content:center;width:130px;height:130px;background:rgb(232, 232, 234);color:rgb(115, 115, 115)"><i class="fas fa-bullseye" style="font-size:38px;font-weight:900;margin-bottom:20px;color:rgb(148, 202, 2) !important"></i><span style="font-size:14px;color:rgb(115, 115, 115)">Escáner: equipos estándar</span></span></p>
 
 Se crearán los siguientes equipos. Para cada equipo, la tabla indica sus comandos:
 
@@ -61,31 +61,16 @@ Siempre se crea.
 
 | Comando | Tipo | Visible | Creación |
 | --- | --- | --- | --- |
-| Estado: Brillo de la pantalla LCD | Info (numérico) | No | Siempre |
-| Brillo de la pantalla LCD | Acción (cursor) | Sí | Siempre |
-| Ocultar clave Wifi | Info (binario) | No | Siempre |
-| Ocultar Wifi Clave On | Acción (botón) | Sí | Siempre |
-| Ocultar Wifi Key Off | Acción (botón) | Sí | Siempre |
-| Orientación de estado | Info (texto) | No | Si la box admite la orientación del texto |
-| Orientación | Acción (lista) | Sí | Si la box admite la orientación del texto |
-| Orientación de la fuerza | Info (binario) | No | Si la box admite la orientación del texto |
-| Forzar orientación On | Acción (botón) | Sí | Si la box admite la orientación del texto |
-| Forzar Orientación Off | Acción (botón) | Sí | Si la box admite la orientación del texto |
-| Panel LED apagado | Info (binario) | No | Si la box permite apagar el LED |
-| Apagar LED Encendido | Acción (botón) | Sí | Si la box permite apagar el LED |
-| Encendido LED Apagado | Acción (botón) | Sí | Si la box permite apagar el LED |
-| Estado del ahorrador de pantalla | Info (texto) | No | Si la box tiene salvapantallas |
-| Ahorrador de pantalla | Acción (lista) | Sí | Si la box tiene salvapantallas |
-| Animación de banners luminosos | Info (texto) | No | Si la box tiene una tira LED |
-| Elección de la animación de la tira de iluminación | Acción (lista) | Sí | Si la box tiene una tira LED |
-| Estado de luminosidad de la banda LED | Info (numérico) | No | Si la box tiene una tira LED |
-| Brillo de la tira LED | Acción (cursor) | Sí | Si la box tiene una tira LED |
-| Estado de las tiras de LED | Info (binario) | No | Si la box tiene una tira LED |
-| Tira de LED Encendido | Acción (botón) | Sí | Si la box tiene una tira LED |
-| Banner LED Apagado | Acción (botón) | Sí | Si la box tiene una tira LED |
-| Programación LED activada | Info (binario) | No | Si la box tiene una tira LED |
-| Programación de encendido de LED | Acción (botón) | Sí | Si la box tiene una tira LED |
-| Programación de apagado de LED | Acción (botón) | Sí | Si la box tiene una tira LED |
+| Estado: Brillo de la pantalla LCD<br>Brillo de la pantalla LCD | Info (numérico)<br>Acción (cursor) | No<br>Sí | Siempre |
+| Ocultar clave Wifi<br>Ocultar Wifi Clave On<br>Ocultar Wifi Key Off | Info (binario)<br>Acción (botón)<br>Acción (botón) | No<br>Sí<br>Sí | Siempre |
+| Orientación de estado<br>Orientación | Info (texto)<br>Acción (lista) | No<br>Sí | Si la box admite la orientación del texto |
+| Orientación de la fuerza<br>Forzar orientación On<br>Forzar Orientación Off | Info (binario)<br>Acción (botón)<br>Acción (botón) | No<br>Sí<br>Sí | Si la box admite la orientación del texto |
+| Panel LED apagado<br>Apagar LED Encendido<br>Encendido LED Apagado | Info (binario)<br>Acción (botón)<br>Acción (botón) | No<br>Sí<br>Sí | Si la box permite apagar el LED |
+| Estado del ahorrador de pantalla<br>Ahorrador de pantalla | Info (texto)<br>Acción (lista) | No<br>Sí | Si la box tiene salvapantallas |
+| Animación de banners luminosos<br>Elección de la animación de la tira de iluminación | Info (texto)<br>Acción (lista) | No<br>Sí | Si la box tiene una tira LED |
+| Estado de luminosidad de la banda LED<br>Brillo de la tira LED | Info (numérico)<br>Acción (cursor) | No<br>Sí | Si la box tiene una tira LED |
+| Estado de las tiras de LED<br>Tira de LED Encendido<br>Banner LED Apagado | Info (binario)<br>Acción (botón)<br>Acción (botón) | No<br>Sí<br>Sí | Si la box tiene una tira LED |
+| Programación LED activada<br>Programación de encendido de LED<br>Programación de apagado de LED | Info (binario)<br>Acción (botón)<br>Acción (botón) | No<br>Sí<br>Sí | Si la box tiene una tira LED |
 | Próximo cambio en la programación de las luces LED | Info (texto) | Sí | Si la box tiene una tira LED |
 
 ### Air Média
@@ -100,9 +85,7 @@ Box en modo router, y solo si la opción **Crear el equipo Air Media** está mar
 | Enviar contraseña | Acción (mensaje) | Sí | Siempre |
 | Inicio | Acción (botón) | Sí | Siempre |
 | Detener | Acción (botón) | Sí | Siempre |
-| Servidor AirMedia | Info (binario) | No | Siempre |
-| Activar Servidor AirMedia | Acción (botón) | Sí | Siempre |
-| Desactivar Servidor AirMedia | Acción (botón) | Sí | Siempre |
+| Servidor AirMedia<br>Activar Servidor AirMedia<br>Desactivar Servidor AirMedia | Info (binario)<br>Acción (botón)<br>Acción (botón) | No<br>Sí<br>Sí | Siempre |
 | Contraseña del servidor AirMedia | Acción (mensaje) | Sí | Siempre |
 
 ### Dispositivos conectados y Dispositivos conectados Wifi Invitado
@@ -195,15 +178,9 @@ Box en modo router. Ver la sección **Gestión de redes** más abajo.
 | Pasarela IP | Info (texto) | No | Siempre |
 | Selección del control parental | Acción (lista) | No | Siempre |
 | Selección del filtrado MAC | Acción (lista) | No | Siempre |
-| Estado DHCP: asignación de IP fija por dispositivo | Info (binario) | No | Siempre |
-| DHCP: asignación de una dirección IP fija por dispositivo On | Acción (botón) | Sí | Siempre |
-| DHCP: asignación de una dirección IP fija por dispositivo Off | Acción (botón) | Sí | Siempre |
-| Estado: Forzar la respuesta en difusión | Info (binario) | No | Siempre |
-| DHCP: Forzar la respuesta mediante difusión On | Acción (botón) | Sí | Siempre |
-| DHCP: Forzar la respuesta mediante difusión Off | Acción (botón) | Sí | Siempre |
-| Estado Ignorar solicitudes fuera del rango | Info (binario) | No | Siempre |
-| DHCP: ignorar las solicitudes fuera del rango On | Acción (botón) | Sí | Siempre |
-| DHCP: ignorar las solicitudes fuera del rango Off | Acción (botón) | Sí | Siempre |
+| Estado DHCP: asignación de IP fija por dispositivo<br>DHCP: asignación de una dirección IP fija por dispositivo On<br>DHCP: asignación de una dirección IP fija por dispositivo Off | Info (binario)<br>Acción (botón)<br>Acción (botón) | No<br>Sí<br>Sí | Siempre |
+| Estado: Forzar la respuesta en difusión<br>DHCP: Forzar la respuesta mediante difusión On<br>DHCP: Forzar la respuesta mediante difusión Off | Info (binario)<br>Acción (botón)<br>Acción (botón) | No<br>Sí<br>Sí | Siempre |
+| Estado Ignorar solicitudes fuera del rango<br>DHCP: ignorar las solicitudes fuera del rango On<br>DHCP: ignorar las solicitudes fuera del rango Off | Info (binario)<br>Acción (botón)<br>Acción (botón) | No<br>Sí<br>Sí | Siempre |
 | Selección de dispositivos conectados | Acción (lista) | No | Siempre |
 
 ### Recursos compartidos en red
@@ -212,34 +189,17 @@ Siempre se crea.
 
 | Comando | Tipo | Visible | Creación |
 | --- | --- | --- | --- |
-| Compartir impresoras | Info (binario) | No | Siempre |
-| Activar Compartir impresoras | Acción (botón) | Sí | Siempre |
-| Desactivar Compartir impresoras | Acción (botón) | Sí | Siempre |
-| Uso compartido de archivos de Windows | Info (binario) | No | Siempre |
-| Activar Uso compartido de archivos de Windows | Acción (botón) | Sí | Siempre |
-| Desactivar Uso compartido de archivos de Windows | Acción (botón) | Sí | Siempre |
-| Compartir archivos en Mac | Info (binario) | No | Siempre |
-| Activar Compartir archivos en Mac | Acción (botón) | Sí | Siempre |
-| Desactivar Compartir archivos en Mac | Acción (botón) | Sí | Siempre |
-| Compartir FTP | Info (binario) | No | Siempre |
-| Activar Compartir FTP | Acción (botón) | Sí | Siempre |
-| Desactivar Compartir FTP | Acción (botón) | Sí | Siempre |
-| Activar SMB2 - SMB3 | Info (binario) | No | Siempre |
-| Activar Activar SMB2 - SMB3 | Acción (botón) | Sí | Siempre |
-| Desactivar Activar SMB2 - SMB3 | Acción (botón) | Sí | Siempre |
-| Contraseña | Info (binario) | No | Siempre |
-| Activar Contraseña | Acción (botón) | Sí | Siempre |
-| Desactivar Contraseña | Acción (botón) | Sí | Siempre |
-| Autorizar el acceso de invitados | Info (binario) | No | Siempre |
-| Activar Autorizar el acceso de invitados | Acción (botón) | Sí | Siempre |
-| Desactivar Autorizar el acceso de invitados | Acción (botón) | Sí | Siempre |
-| Servidor TFTP | Info (binario) | No | Siempre |
-| Activar Servidor TFTP | Acción (botón) | Sí | Siempre |
-| Desactivar Servidor TFTP | Acción (botón) | Sí | Siempre |
+| Compartir impresoras<br>Activar Compartir impresoras<br>Desactivar Compartir impresoras | Info (binario)<br>Acción (botón)<br>Acción (botón) | No<br>Sí<br>Sí | Siempre |
+| Uso compartido de archivos de Windows<br>Activar Uso compartido de archivos de Windows<br>Desactivar Uso compartido de archivos de Windows | Info (binario)<br>Acción (botón)<br>Acción (botón) | No<br>Sí<br>Sí | Siempre |
+| Compartir archivos en Mac<br>Activar Compartir archivos en Mac<br>Desactivar Compartir archivos en Mac | Info (binario)<br>Acción (botón)<br>Acción (botón) | No<br>Sí<br>Sí | Siempre |
+| Compartir FTP<br>Activar Compartir FTP<br>Desactivar Compartir FTP | Info (binario)<br>Acción (botón)<br>Acción (botón) | No<br>Sí<br>Sí | Siempre |
+| Activar SMB2 - SMB3<br>Activar Activar SMB2 - SMB3<br>Desactivar Activar SMB2 - SMB3 | Info (binario)<br>Acción (botón)<br>Acción (botón) | No<br>Sí<br>Sí | Siempre |
+| Contraseña<br>Activar Contraseña<br>Desactivar Contraseña | Info (binario)<br>Acción (botón)<br>Acción (botón) | No<br>Sí<br>Sí | Siempre |
+| Autorizar el acceso de invitados<br>Activar Autorizar el acceso de invitados<br>Desactivar Autorizar el acceso de invitados | Info (binario)<br>Acción (botón)<br>Acción (botón) | No<br>Sí<br>Sí | Siempre |
+| Servidor TFTP<br>Activar Servidor TFTP<br>Desactivar Servidor TFTP | Info (binario)<br>Acción (botón)<br>Acción (botón) | No<br>Sí<br>Sí | Siempre |
 | Workgroup | Info (texto) | No | Siempre |
 | Nombre de usuario | Info (texto) | No | Siempre |
-| Buscador de iconos | Info (texto) | No | Siempre |
-| Selección de iconos | Acción (lista) | Sí | Siempre |
+| Buscador de iconos<br>Selección de iconos | Info (texto)<br>Acción (lista) | No<br>Sí | Siempre |
 | Usuario de Mac | Info (texto) | No | Siempre |
 
 ### Player
@@ -258,18 +218,12 @@ Un equipo por Player.
 | Versión | Info (texto) | No | Si se conoce la versión de la API del Player |
 | Estado | Info (texto) | Sí | Si el Player devuelve su estado durante la búsqueda |
 | Nombre del canal | Info (texto) | Sí | Si el Player devuelve su estado durante la búsqueda |
-| Número de canal | Info (numérico) | No | Si el Player devuelve su estado durante la búsqueda |
-| Elección de canal | Acción (cursor) | Sí | Si el Player devuelve su estado durante la búsqueda |
-| Nombre de la aplicación | Info (texto) | No | Si el Player devuelve su estado durante la búsqueda |
-| Lanzar aplicación | Acción (lista) | Sí | Si el Player devuelve su estado durante la búsqueda |
-| Estado del reproductor | Info (texto) | Sí | Si el Player devuelve su estado durante la búsqueda |
+| Número de canal<br>Elección de canal | Info (numérico)<br>Acción (cursor) | No<br>Sí | Si el Player devuelve su estado durante la búsqueda |
+| Nombre de la aplicación<br>Lanzar aplicación | Info (texto)<br>Acción (lista) | No<br>Sí | Si el Player devuelve su estado durante la búsqueda |
+| Estado del reproductor<br>Control del reproductor | Info (texto)<br>Acción (lista) | Sí<br>Sí | Si el Player devuelve su estado durante la búsqueda |
 | Subtítulos | Info (binario) | No | Si el Player devuelve su estado durante la búsqueda |
-| Control del reproductor | Acción (lista) | Sí | Si el Player devuelve su estado durante la búsqueda |
-| Volumen | Info (numérico) | No | Si el Player devuelve su estado durante la búsqueda |
-| Elección del volumen | Acción (cursor) | Sí | Si el Player devuelve su estado durante la búsqueda |
-| Silenciar | Info (binario) | No | Si el Player devuelve su estado durante la búsqueda |
-| Silencio activado | Acción (botón) | Sí | Si el Player devuelve su estado durante la búsqueda |
-| Silencio desactivado | Acción (botón) | Sí | Si el Player devuelve su estado durante la búsqueda |
+| Volumen<br>Elección del volumen | Info (numérico)<br>Acción (cursor) | No<br>Sí | Si el Player devuelve su estado durante la búsqueda |
+| Silenciar<br>Silencio activado<br>Silencio desactivado | Info (binario)<br>Acción (botón)<br>Acción (botón) | No<br>Sí<br>Sí | Si el Player devuelve su estado durante la búsqueda |
 | Reanudar | Acción (botón) | Sí | Si el Player devuelve su estado durante la búsqueda |
 | Botón del mando a distancia | Acción (lista) | Sí | Si el Player devuelve su estado durante la búsqueda |
 | Dirección IPV4 del reproductor | Info (texto) | No | Solo con la box en modo router |
@@ -296,14 +250,10 @@ Siempre se crea.
 | Información de actualización del servidor Freebox | Info (texto) | No | Siempre |
 | Tipo de Freebox | Info (texto) | Sí | Siempre |
 | Tipo de Wifi | Info (texto) | No | Siempre |
-| lenguaje Box | Info (texto) | Sí | Siempre |
-| Selección de idioma | Acción (lista) | Sí | Siempre |
+| lenguaje Box<br>Selección de idioma | Info (texto)<br>Acción (lista) | Sí<br>Sí | Siempre |
 | Modo de espera disponible | Info (binario) | No | Si la box admite el modo de espera |
-| Estado del modo de espera | Info (binario) | No | Si la box admite el modo de espera |
-| Modo de espera Planificación On | Acción (botón) | Sí | Si la box admite el modo de espera |
-| Modo de espera Planificación Off | Acción (botón) | Sí | Si la box admite el modo de espera |
-| Estado del tipo de espera | Info (texto) | Sí | Si la box admite el modo de espera |
-| Elección del tipo de espera | Acción (lista) | Sí | Si la box admite el modo de espera |
+| Estado del modo de espera<br>Modo de espera Planificación On<br>Modo de espera Planificación Off | Info (binario)<br>Acción (botón)<br>Acción (botón) | No<br>Sí<br>Sí | Si la box admite el modo de espera |
+| Estado del tipo de espera<br>Elección del tipo de espera | Info (texto)<br>Acción (lista) | Sí<br>Sí | Si la box admite el modo de espera |
 | Modo de reposo Wifi | Info (binario) | No | Si la box admite Eco-WiFi |
 | Compatibilidad con USB3 | Info (texto) | Sí | Si la box da el estado del USB3 |
 | Reanudar | Acción (botón) | Sí | Siempre |
@@ -311,9 +261,7 @@ Siempre se crea.
 | _nombre_ | Info (numérico) | Sí | Uno por ventilador |
 | _nombre_ | Info (numérico) | Sí | Uno por sensor |
 | Ranura _n.º_ - _tipo_ | Info (binario) | No | Uno por ranura de tarjeta de expansión |
-| Estado 4G | Info (binario) | No | Si hay una tarjeta 4G |
-| 4G Encendido | Acción (botón) | Sí | Si hay una tarjeta 4G |
-| 4G desactivado | Acción (botón) | Sí | Si hay una tarjeta 4G |
+| Estado 4G<br>4G Encendido<br>4G desactivado | Info (binario)<br>Acción (botón)<br>Acción (botón) | No<br>Sí<br>Sí | Si hay una tarjeta 4G |
 | Estado de la red 4G | Info (texto) | Sí | Si hay una tarjeta 4G |
 | Estado de la radio 4G | Info (binario) | Sí | Si hay una tarjeta 4G |
 
@@ -339,8 +287,7 @@ Box en modo router, y solo si hay un disco presente y activo.
 | Descarga en curso | Info (numérico) | Sí | Siempre |
 | Velocidad de recepción | Info (numérico) | Sí | Siempre |
 | Velocidad de transmisión | Info (numérico) | Sí | Siempre |
-| Modo de descarga | Info (texto) | Sí | Siempre |
-| Selección del modo de descarga | Acción (lista) | Sí | Siempre |
+| Modo de descarga<br>Selección del modo de descarga | Info (texto)<br>Acción (lista) | Sí<br>Sí | Siempre |
 | Iniciar descarga | Acción (botón) | Sí | Siempre |
 | Detener la descarga | Acción (botón) | Sí | Siempre |
 
@@ -405,54 +352,44 @@ Box en modo router.
 
 | Comando | Tipo | Visible | Creación |
 | --- | --- | --- | --- |
-| Estado Wifi | Info (binario) | No | Siempre |
-| Wifi activado | Acción (botón) | Sí | Siempre |
-| Wifi apagado | Acción (botón) | Sí | Siempre |
+| Estado Wifi<br>Wifi activado<br>Wifi apagado | Info (binario)<br>Acción (botón)<br>Acción (botón) | No<br>Sí<br>Sí | Siempre |
 | Reiniciar el Wifi | Acción (botón) | Sí | Siempre |
-| Estado de la planificación | Info (binario) | No | Si la box no admite el modo de espera (antigua programación Wifi) |
-| Planificación Wifi On | Acción (botón) | Sí | Si la box no admite el modo de espera (antigua programación Wifi) |
-| Planificación Wifi Off | Acción (botón) | Sí | Si la box no admite el modo de espera (antigua programación Wifi) |
-| Estado de WPS | Info (binario) | No | Siempre |
-| Sesión Wifi WPS (todas las sesiones) Apagado | Acción (botón) | Sí | Siempre |
+| Estado de la planificación<br>Planificación Wifi On<br>Planificación Wifi Off | Info (binario)<br>Acción (botón)<br>Acción (botón) | No<br>Sí<br>Sí | Si la box no admite el modo de espera (antigua programación Wifi) |
+| Estado de WPS<br>Sesión Wifi WPS (todas las sesiones) Apagado | Info (binario)<br>Acción (botón) | No<br>Sí | Siempre |
 | Lista Mac Blanche | Info (texto) | Sí | Siempre |
 | Lista negra de MAC | Info (texto) | Sí | Siempre |
-| Estado del modo de filtrado MAC | Info (texto) | Sí | Siempre |
-| Elección del modo de filtrado MAC | Acción (lista) | Sí | Siempre |
+| Estado del modo de filtrado MAC<br>Elección del modo de filtrado MAC | Info (texto)<br>Acción (lista) | Sí<br>Sí | Siempre |
 | Compatible con el modo Eco-WiFi | Info (binario) | No | Si la box admite Eco-WiFi |
-| Estado del modo Eco-WiFi | Info (binario) | No | Si la box admite Eco-WiFi |
-| Modo Eco-WiFi Activado | Acción (botón) | Sí | Si la box admite Eco-WiFi |
-| Modo Eco-WiFi Apagado | Acción (botón) | Sí | Si la box admite Eco-WiFi |
-| Etat Mode Steering Wifi | Info (numérico) | No | API Freebox v16 y posteriores |
-| Selección del modo de control Wi-Fi | Acción (lista) | Sí | API Freebox v16 y posteriores |
+| Estado del modo Eco-WiFi<br>Modo Eco-WiFi Activado<br>Modo Eco-WiFi Apagado | Info (binario)<br>Acción (botón)<br>Acción (botón) | No<br>Sí<br>Sí | Si la box admite Eco-WiFi |
+| Etat Mode Steering Wifi<br>Selección del modo de control Wi-Fi | Info (numérico)<br>Acción (lista) | No<br>Sí | API Freebox v16 y posteriores |
 | Estado Wifi _nombre_ | Info (texto) | No | Uno por tarjeta Wifi |
 | Lista de dispositivos conectados a la red wifi _nombre_ | Info (texto) | No | Uno por tarjeta Wifi |
 | Sesión Wifi WPS (_nombre de la red_) On | Acción (botón) | Sí | Uno por red Wifi |
+
+### Búsqueda de nuevos comandos
+
+Para añadir los nuevos comandos de un equipo (nuevo dispositivo conectado, nuevo disco...), abra el equipo y haga clic en el botón **Búsqueda de comandos**.
+
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/recherche_commandes.png" alt="Búsqueda de comandos" width="800" /></p>
+
+> Para los equipos **Dispositivos conectados**, **Dispositivos conectados Wifi Invitado** y **Disco duro**, esta búsqueda también se hace automáticamente cada noche (1:02).
 
 ## Control parental
 
 Haz clic en el botón **_Escanear control parental_**; el complemento creará los distintos dispositivos del sistema de la Freebox.
 
-> Estos controles se han implementado con la versión 4.2 de la Freebox.
-
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/recherche_parental.png" alt="Búsqueda de controles parentales" width="60" /></p>
+<p><span style="display:inline-flex;flex-direction:column;align-items:center;justify-content:center;width:130px;height:130px;background:rgb(232, 232, 234);color:rgb(115, 115, 115)"><i class="fas fa-user-shield" style="font-size:38px;font-weight:900;margin-bottom:20px;color:rgb(148, 202, 2) !important"></i><span style="font-size:14px;color:rgb(115, 115, 115)">Escaneo - Control parental</span></span></p>
 
 Se crea un equipo por perfil, con los siguientes comandos:
 
 | Comando | Tipo | Visible | Creación |
 | --- | --- | --- | --- |
-| Estado | Info (texto) | Sí | Siempre |
-| Autorizar | Acción (botón) | Sí | Siempre |
-| Bloque | Acción (botón) | Sí | Siempre |
-| Permitir-Bloquear Temporalmente | Acción (lista) | Sí | Siempre |
+| Estado<br>Autorizar<br>Bloque<br>Permitir-Bloquear Temporalmente | Info (texto)<br>Acción (botón)<br>Acción (botón)<br>Acción (lista) | Sí<br>Sí<br>Sí<br>Sí | Siempre |
 | Vacaciones asociadas al perfil | Info (texto) | Sí | Siempre |
 | Dispositivos asociados al perfil | Info (texto) | Sí | Siempre |
 | Pausas programadas | Info (texto) | Sí | Siempre |
 | Fin del modo temporal | Info (numérico) | Sí | Siempre |
 | Icono de perfil | Acción (lista) | Sí | Siempre |
-
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/recherche_commandes.png" alt="Búsqueda de dispositivos específicos" width="800" /></p>
-
-> Una tarea programada diaria permite buscar automáticamente los nuevos dispositivos
 
 ### El widget de dispositivos conectados
 
@@ -461,8 +398,6 @@ Los dispositivos «Dispositivos conectados» y «Dispositivos conectados a la re
 > - Los dispositivos se agrupan por categorías (Ordenadores y dispositivos móviles, Red, Multimedia, Hogar, Otros), junto con el número de dispositivos conectados
 > - Solo aparecen los dispositivos cuyo control se muestra. Con la opción **«Mostrar solo los conectados»**, los dispositivos desconectados se ocultan, pero se siguen contabilizando en el total de su categoría.
 > - En el panel de control, al hacer clic en un dispositivo se abre la ventana «Herramientas de red».
-
-> Para cambiar los colores o el diseño del widget: [Documentación CSS]({{site.baseurl}}/plugin-freebox_os/fr_FR/css)
 
 ## Gestión de redes
 
@@ -478,8 +413,6 @@ Este equipo permite, para cada dispositivo de la red:
 ### El widget
 
 Hay un widget específico disponible en el panel de control y en el móvil. Está activado por defecto y se puede desactivar mediante la casilla **«Plantilla del widget»** en la configuración avanzada del dispositivo.
-
-> Para cambiar los colores o el diseño del widget, los mosaicos de los dispositivos y las ventanas: [Documentación CSS]({{site.baseurl}}/plugin-freebox_os/fr_FR/css)
 
 - **Dispositivo**: busca el dispositivo por su nombre, su dirección MAC o su dirección IP y, a continuación, selecciónalo de la lista
   > La información del dispositivo se lee en tiempo real: conexión, dirección MAC, IP, IP fija, perfil de control parental y lista de filtrado MAC

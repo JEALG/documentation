@@ -23,15 +23,16 @@
 
 - **Ich erhalte die Meldung „Unbekannte API-Version“**
 
-  > **Damit das Plugin funktioniert, ist mindestens die Freebox-Version 4.7 erforderlich**
+  > **Damit das Plugin funktioniert, muss der Freebox Server mindestens die Version {{ site.data.freebox_os.firmware_min }} haben**
 
-  > - Einmal pro Woche wird eine automatische Erkennung der API-Version der Freebox durchgeführt.
-  > - Man kann es direkt über den Pairing-Bildschirm starten.
-  > - Derzeit ist es erforderlich, den API-Schlüssel bei jedem Update zurückzusetzen.
+  > - Die API-Version der Freebox wird automatisch erkannt: jeden Tag und bei jedem Scan der Standardgeräte. Wenn sie sich geändert hat, wird eine Jeedom-Meldung hinzugefügt.
+  > - Die verwendete Version wird im Schritt **Einstellungen** des Kopplungsassistenten angezeigt (Feld **API-Version der Freebox**, nicht änderbar).
+  > - Um eine neue Erkennung zu erzwingen, den **Scan der Standardgeräte** erneut starten (Schritt **Gerätescan** des Kopplungsassistenten oder Schaltfläche **Scan Standardgeräte** auf der Plugin-Seite).
+  > - Wenn die Meldung bleibt, den Freebox Server aktualisieren und den Scan erneut starten.
   >
-  > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/reset_api1.png" alt="Freebox-API zurücksetzen" width="500" /></p>
+  > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_reglage.png" alt="API-Version der Freebox" width="500" /></p>
   >
-  > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/reset_api2.png" alt="Freebox-API zurücksetzen" width="500" /></p>
+  > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_scan.png" alt="Gerätescan" width="500" /></p>
 
 - **Ich erhalte die Meldung „Unbekannter Host, IP-Adresse oder maFreebox.Freebox.fr verwenden“ und der Daemon funktioniert nicht**
 
@@ -86,15 +87,15 @@
 
 - **Was bedeuten die verschiedenen Aufgabenmotoren?**
 
-  > - **RefreshToken**: Ermöglicht die Aktualisierung des Zugriffs auf die Freebox
+  > - **FreeboxPUT**: sendet die Aktionen an die Freebox. Wird mit dem Daemon gestartet.
   >
-  > - **FreeboxPUT**: Ermöglicht die Ausführung von Aktionen auf der Freebox
+  > - **Freebox_WebSocket**: empfängt die Ereignisse der Freebox live (vernetzte Geräte, VM). Wird mit dem Daemon gestartet, nur wenn die Box kompatibel ist.
   >
-  > - **FreeboxAPI**:
-    > Ermöglicht das Testen und Überprüfen der neuesten Version der Freebox-API
-    > Einmal pro Woche wird eine Kontrolle durchgeführt
+  > - **FreeboxGET**: aktualisiert die Info-Befehle des Hausautomationsteils (Freebox Delta). Wird mit dem Daemon gestartet, nur wenn die Option **Globale Aktualisierung der Tiles** aktiviert ist.
   >
-  > - **FreeboxGET**: Ermöglicht das Abrufen von Informationsdaten aus dem Bereich der Hausautomation
+  > - **FreeboxUpdate**: übernimmt die Änderungen der Geräte 2 Minuten nach einem Update des Plugins und löscht sich danach.
+  >
+  > Die API-Version der Freebox wird jeden Tag von der täglichen Jeedom-Aufgabe geprüft: die Aufgabenmotoren **FreeboxAPI** und **RefreshToken** gibt es nicht mehr.
 
 - **Der Status des Players wird nicht gemeldet**
 
@@ -113,8 +114,9 @@
 
   > Der Daemon darf nur gestartet werden, wenn die Authentifizierung und die Berechtigungen in Ordnung sind. Dies erfolgt über das Menü „Kopplung“.
 
-- **Im Changelog heißt es: Achtung: Damit das Plugin funktioniert, muss die Freebox-Server-Version x.x.x installiert sein.**
+- **Welche Mindestversion des Freebox Servers ist erforderlich?**
 
- > Damit das Plugin funktioniert, ist eine bestimmte Mindestversion der Firmware erforderlich.
+ > Das Plugin benötigt den Freebox Server mindestens in der Version **{{ site.data.freebox_os.firmware_min }}**.
+ >
+ > Die Version Ihrer Freebox wird in Freebox OS angezeigt:
  > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/firmware.png" alt="Freebox-Firmware" width="800" /></p>
- > Die erforderliche Firmware-Version ist im Changelog am Anfang sowie am Anfang dieser Dokumentation angegeben.
