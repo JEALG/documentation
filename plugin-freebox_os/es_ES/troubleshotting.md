@@ -30,7 +30,7 @@
   > - Para forzar una nueva detección, vuelva a lanzar el **escaneo de los equipos estándar** (paso **Escaneo de los equipos** del asistente de emparejamiento, o botón **Escaneo de equipos estándar** de la página del complemento).
   > - Si el mensaje persiste, actualice el Freebox Server y vuelva a lanzar el escaneo.
   >
-  > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_scan.png" alt="Escaneo de los equipos" width="500" /></p>
+  > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_07_scan.png" alt="Escaneo de los equipos" width="500" /></p>
 
 - **Me aparece el mensaje "host desconocido, utiliza la dirección IP o maFreebox.Freebox.fr" y el demonio no funciona**
 
@@ -57,7 +57,7 @@
   >
   > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/nom_jeedom_1.png" alt="Falta el nombre del dispositivo" width="800" /></p>
   >
-  > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_reglage_sans_nom.png" alt="Nombre de Jeedom" width="600" /></p>
+  > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_02_reglage_sans_nom.png" alt="Nombre de Jeedom" width="600" /></p>
 
 - **Error de CronDaily con nombres de dispositivos que incluyen iconos**
 

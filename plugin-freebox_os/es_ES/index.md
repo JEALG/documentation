@@ -77,7 +77,7 @@ Botones:
 
 ### Autenticación
 
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_authentification.png" alt="Autenticación" width="600" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_04_authentification.png" alt="Autenticación" width="600" /></p>
 
 Si la Freebox todavía no está unida a Jeedom:
 
@@ -153,7 +153,7 @@ La aplicación del plugin necesita derechos de acceso, que se ajustan directamen
 
 ### Escaneo de equipos
 
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_scan.png" alt="Escaneo de equipos" width="600" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_07_scan.png" alt="Escaneo de equipos" width="600" /></p>
 
 - **Escaneo de equipos estándar**: equipos del sistema de la Freebox (sistema, Wifi, red, discos, teléfono, players...).
 - **Escaneo de control parental**: un equipo por perfil del control parental.

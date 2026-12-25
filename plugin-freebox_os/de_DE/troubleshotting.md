@@ -30,7 +30,7 @@
   > - Um eine neue Erkennung zu erzwingen, den **Scan der Standardgeräte** erneut starten (Schritt **Gerätescan** des Kopplungsassistenten oder Schaltfläche **Scan Standardgeräte** auf der Plugin-Seite).
   > - Wenn die Meldung bleibt, den Freebox Server aktualisieren und den Scan erneut starten.
   >
-  > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_scan.png" alt="Gerätescan" width="500" /></p>
+  > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_07_scan.png" alt="Gerätescan" width="500" /></p>
 
 - **Ich erhalte die Meldung "Unbekannter Host, IP-Adresse oder maFreebox.Freebox.fr verwenden" und der Daemon funktioniert nicht**
 
@@ -57,7 +57,7 @@
   >
   > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/nom_jeedom_1.png" alt="Missing device_name" width="800" /></p>
   >
-  > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_reglage_sans_nom.png" alt="Jeedom-Name" width="600" /></p>
+  > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_02_reglage_sans_nom.png" alt="Jeedom-Name" width="600" /></p>
 
 - **CronDaily-Fehler bei Gerätenamen mit Symbolen**
 

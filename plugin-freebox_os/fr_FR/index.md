@@ -77,7 +77,7 @@ Boutons :
 
 ### Authentification
 
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_authentification.png" alt="Authentification" width="600" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_04_authentification.png" alt="Authentification" width="600" /></p>
 
 Si la Freebox n'est pas encore reliée à Jeedom :
 
@@ -153,7 +153,7 @@ L'application du plugin doit avoir des droits d'accès, à régler directement d
 
 ### Scan des équipements
 
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_scan.png" alt="Scan des équipements" width="600" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_07_scan.png" alt="Scan des équipements" width="600" /></p>
 
 - **Scan des équipements standards** : équipements système de la Freebox (système, Wifi, réseau, disques, téléphone, players...).
 - **Scan des Contrôles parentaux** : un équipement par profil du contrôle parental.

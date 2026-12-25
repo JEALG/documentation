@@ -77,7 +77,7 @@ Buttons:
 
 ### Authentication
 
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_authentification.png" alt="Authentication" width="600" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_04_authentification.png" alt="Authentication" width="600" /></p>
 
 If the Freebox is not yet linked to Jeedom:
 
@@ -153,7 +153,7 @@ The plugin application needs access rights, to be set directly in Freebox OS:
 
 ### Equipment scanning
 
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_scan.png" alt="Equipment scanning" width="600" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_07_scan.png" alt="Equipment scanning" width="600" /></p>
 
 - **Scanning standard equipment**: system devices of the Freebox (system, Wifi, network, disks, phone, players...).
 - **Parental Controls Scan**: one device per parental control profile.

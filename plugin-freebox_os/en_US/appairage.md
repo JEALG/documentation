@@ -20,7 +20,7 @@ On the main page of the plugin, click **Pairing**.
 
 ### Overview of the wizard
 
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_accueil.png" alt="Pairing wizard" width="600" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_01_accueil.png" alt="Pairing wizard" width="600" /></p>
 
 - **At the very top**: the pairing progress bar (green at the end, red in case of error).
 - **Below the progress bar**: the Freebox logo on the left, the Jeedom logo on the right, linked by arrows animated in both directions (red from the Freebox to Jeedom, green from Jeedom to the Freebox).
@@ -33,7 +33,7 @@ Click **Next** to start.
 
 ### Step 2: Settings
 
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_reglage.png" alt="Settings" width="600" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_02_reglage.png" alt="Settings" width="600" /></p>
 
 - **IP Freebox**: connection address of the Freebox _(default: mafreebox.freebox.fr)_.
 - **Name of connected equipment**: the name of Jeedom, cannot be changed here.
@@ -44,7 +44,7 @@ Click **Next** to start.
 
 When the plugin log is in **Debug** mode, two more fields are displayed:
 
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_reglage_debug.png" alt="Settings in debug mode" width="600" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_02_reglage_debug.png" alt="Settings in debug mode" width="600" /></p>
 
 - **Freebox server application name**: name of the application declared on the Freebox _(default: Plugin Freebox OS)_.
 - **Id of Freebox server application**: identifier of this application _(default: plugin.freebox.jeedom)_.
@@ -64,7 +64,7 @@ Buttons:
 
 ### Step 3: Authentication
 
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_authentification.png" alt="Authentication" width="600" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_04_authentification.png" alt="Authentication" width="600" /></p>
 
 If the Freebox is not yet linked to Jeedom:
 
@@ -87,7 +87,7 @@ If the Freebox is already linked, click **Next** directly.
 
 ### Step 4: Rights
 
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_droits.png" alt="Rights" width="600" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_05_droits.png" alt="Rights" width="600" /></p>
 
 The plugin application needs access rights, set directly in Freebox OS:
 
@@ -137,7 +137,7 @@ Verification:
 
 ### Step 5: Freebox Delta
 
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_delta.png" alt="Freebox Delta" width="600" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_06_delta.png" alt="Freebox Delta" width="600" /></p>
 
 > This step only appears with a Freebox Delta: for the other boxes, the wizard goes directly to the next step.
 
@@ -149,7 +149,7 @@ Verification:
 
 ### Step 6: Equipment scanning
 
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_scan.png" alt="Equipment scanning" width="600" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_07_scan.png" alt="Equipment scanning" width="600" /></p>
 
 Each card starts a search: click anywhere on the card or on its button.
 
@@ -163,7 +163,7 @@ Once the search is over, the card turns grey and the progress bar moves forward.
 
 ### Step 7: End
 
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_fin.png" alt="Pairing completed" width="600" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_08_fin.png" alt="Pairing completed" width="600" /></p>
 
 Pairing is complete: click **Close** to close the window. The plugin daemon starts automatically if its automatic management is enabled.
 

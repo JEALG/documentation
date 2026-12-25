@@ -20,7 +20,7 @@ Auf der Hauptseite des Plugins auf **Pairing** klicken.
 
 ### Aufbau des Assistenten
 
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_accueil.png" alt="Kopplungsassistent" width="600" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_01_accueil.png" alt="Kopplungsassistent" width="600" /></p>
 
 - **Ganz oben**: der Fortschrittsbalken der Kopplung (grün am Ende, rot bei einem Fehler).
 - **Unter dem Fortschrittsbalken**: links das Logo der Freebox, rechts das Logo von Jeedom, verbunden durch Pfeile, die in beide Richtungen animiert sind (rot von der Freebox zu Jeedom, grün von Jeedom zur Freebox).
@@ -33,7 +33,7 @@ Auf **Weiter** klicken, um zu beginnen.
 
 ### Schritt 2: Einstellungen
 
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_reglage.png" alt="Einstellungen" width="600" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_02_reglage.png" alt="Einstellungen" width="600" /></p>
 
 - **IP Freebox**: Verbindungsadresse der Freebox _(Standard: mafreebox.freebox.fr)_.
 - **Name des angeschlossenen Geräts**: der Name von Jeedom, hier nicht änderbar.
@@ -44,7 +44,7 @@ Auf **Weiter** klicken, um zu beginnen.
 
 Wenn das Log des Plugins im Modus **Debug** ist, werden zwei zusätzliche Felder angezeigt:
 
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_reglage_debug.png" alt="Einstellungen im Debug-Modus" width="600" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_02_reglage_debug.png" alt="Einstellungen im Debug-Modus" width="600" /></p>
 
 - **Name der Anwendung Freebox Server**: Name der auf der Freebox angemeldeten Anwendung _(Standard: Plugin Freebox OS)_.
 - **Id der Anwendung Freebox Server**: Kennung dieser Anwendung _(Standard: plugin.freebox.jeedom)_.
@@ -64,7 +64,7 @@ Schaltflächen:
 
 ### Schritt 3: Authentifizierung
 
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_authentification.png" alt="Authentifizierung" width="600" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_04_authentification.png" alt="Authentifizierung" width="600" /></p>
 
 Wenn die Freebox noch nicht mit Jeedom verbunden ist:
 
@@ -87,7 +87,7 @@ Wenn die Freebox bereits verbunden ist, direkt auf **Weiter** klicken.
 
 ### Schritt 4: Rechte
 
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_droits.png" alt="Rechte" width="600" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_05_droits.png" alt="Rechte" width="600" /></p>
 
 Die Anwendung des Plugins braucht Zugriffsrechte, die direkt in Freebox OS eingestellt werden:
 
@@ -137,7 +137,7 @@ Die Anwendung des Plugins braucht Zugriffsrechte, die direkt in Freebox OS einge
 
 ### Schritt 5: Freebox Delta
 
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_delta.png" alt="Freebox Delta" width="600" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_06_delta.png" alt="Freebox Delta" width="600" /></p>
 
 > Dieser Schritt erscheint nur mit einer Freebox Delta: Bei den anderen Boxen geht der Assistent direkt zum nächsten Schritt.
 
@@ -149,7 +149,7 @@ Die Anwendung des Plugins braucht Zugriffsrechte, die direkt in Freebox OS einge
 
 ### Schritt 6: Scannen von Geräten
 
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_scan.png" alt="Scannen von Geräten" width="600" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_07_scan.png" alt="Scannen von Geräten" width="600" /></p>
 
 Jede Karte startet eine Suche: irgendwo auf die Karte oder auf ihre Schaltfläche klicken.
 
@@ -163,7 +163,7 @@ Nach Abschluss der Suche wird die Karte grau und der Fortschrittsbalken rückt v
 
 ### Schritt 7: Ende
 
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_fin.png" alt="Kopplung abgeschlossen" width="600" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_08_fin.png" alt="Kopplung abgeschlossen" width="600" /></p>
 
 Die Kopplung ist abgeschlossen: auf **Schließen** klicken, um das Fenster zu schließen. Der Daemon des Plugins startet automatisch, wenn seine automatische Verwaltung aktiviert ist.
 

@@ -30,7 +30,7 @@
   > - To force a new detection, run the **standard devices scan** again (**Device scan** step of the pairing wizard, or the **Scan standard devices** button on the plugin page).
   > - If the message persists, update the Freebox Server, then run the scan again.
   >
-  > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_scan.png" alt="Device scan" width="500" /></p>
+  > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_07_scan.png" alt="Device scan" width="500" /></p>
 
 - **I'm getting the message "unknown host, use IP address or maFreebox.Freebox.fr" and the Demon is not working**
 
@@ -57,7 +57,7 @@
   >
   > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/nom_jeedom_1.png" alt="Missing device_name" width="800" /></p>
   >
-  > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_reglage_sans_nom.png" alt="Jeedom Name" width="600" /></p>
+  > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_02_reglage_sans_nom.png" alt="Jeedom Name" width="600" /></p>
 
 - **CronDaily error with device names that include icons**
 

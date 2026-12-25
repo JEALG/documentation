@@ -77,7 +77,7 @@ Schaltflächen:
 
 ### Authentifizierung
 
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_authentification.png" alt="Authentifizierung" width="600" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_04_authentification.png" alt="Authentifizierung" width="600" /></p>
 
 Wenn die Freebox noch nicht mit Jeedom verbunden ist:
 
@@ -153,7 +153,7 @@ Die Anwendung des Plugins benötigt Zugriffsrechte, die direkt in Freebox OS ein
 
 ### Scannen von Geräten
 
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_scan.png" alt="Scannen von Geräten" width="600" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_07_scan.png" alt="Scannen von Geräten" width="600" /></p>
 
 - **Scannen von Standardgeräten**: Systemgeräte der Freebox (System, Wifi, Netzwerk, Festplatten, Telefon, Player...).
 - **Scannen der Kindersicherung**: ein Gerät pro Profil der Kindersicherung.

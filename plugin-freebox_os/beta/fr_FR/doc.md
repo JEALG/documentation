@@ -24,17 +24,22 @@ Les informations et les commandes disponibles de votre Freebox Server dans Jeedo
 - **Appareils connectés** et **Appareils connectés Wifi Invité** : présence de chaque appareil, Wake on LAN
 - **Gestion réseau** : IP fixe, filtrage MAC, profil du contrôle parental, nom et type des appareils, options DHCP
 - **Player** : état, chaîne, volume, applications, touches de la télécommande
+- **VPN Serveur** et **VPN Client** : état des serveurs VPN de la box et des utilisateurs connectés, état de la connexion de la box à un VPN externe _(lecture seule)_
 - **Freeplug**, **VM** et **Air Média** : état et commandes de chaque équipement
 - **Contrôle parental** : état de chaque profil, autoriser, bloquer ou bloquer temporairement
 - **Domotique** _(uniquement Freebox Delta)_ : alarme, détecteurs, caméras, volets, prises... voir la page [Domotique]({{site.baseurl}}/plugin-freebox_os/fr_FR/domotique)
 
 ## Installation et Appairage
 
-Une fois le plugin installé et actif, il faut faire l'appairage, qui relie Jeedom à la Freebox : sur la page principale du plugin, cliquer sur **Appairage** puis suivre l'assistant (réglages, autorisation sur la Freebox, droits d'accès, scan des équipements).
+Une fois le plugin installé et actif, il faut faire l'appairage, qui relie Jeedom à la Freebox : sur la page principale du plugin, cliquer sur **Appairage** puis suivre l'assistant (réglages, connexion sécurisée, autorisation sur la Freebox, droits d'accès, scan des équipements).
 
 <span style="color:red"><b>Le démon ne pourra démarrer (statut OK) qu'une fois l'appairage fait.</b></span>
 
 Toutes les étapes, les droits d'accès à donner dans Freebox OS et la résolution des problèmes sont décrits dans la page dédiée : [Appairage]({{site.baseurl}}/plugin-freebox_os/fr_FR/appairage).
+
+### Connexion sécurisée (HTTPS)
+
+L'assistant d'appairage a une étape **Sécurité** qui active la connexion sécurisée (HTTPS) entre Jeedom et la Freebox : voir la page [Appairage]({{site.baseurl}}/plugin-freebox_os/fr_FR/appairage), étape 3.
 
 ## Les équipements standards
 
@@ -51,6 +56,8 @@ Les équipements suivants vont être créés. Pour chaque équipement, le tablea
 - les textes en _italique_ sont remplacés par les informations de la Freebox (nom, numéro de série...)
 
 ### Afficheur LCD
+
+<img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/eq_LCD.png" alt="LCD" width="40" />
 
 Toujours créé.
 
@@ -70,6 +77,8 @@ Toujours créé.
 
 ### Air Média
 
+<img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/eq_airmedia.png" alt="airmedia" width="40" />
+
 Box en mode routeur, et seulement si l'option **Créer l'équipement Air Média** est cochée dans les réglages.
 
 | Commande | Type | Visible | Création |
@@ -85,6 +94,8 @@ Box en mode routeur, et seulement si l'option **Créer l'équipement Air Média*
 
 ### Appareils connectés et Appareils connectés Wifi Invité
 
+<img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/eq_network.png" alt="network" width="40" /> <img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/eq_networkwifiguest.png" alt="networkwifiguest" width="40" />
+
 Box en mode routeur. Une commande par appareil : voir la partie **Le widget des appareils connectés** plus bas.
 
 | Commande | Type | Visible | Création |
@@ -93,6 +104,8 @@ Box en mode routeur. Une commande par appareil : voir la partie **Le widget des 
 | _Nom de l'appareil_ | Info (binaire) | Selon l'option | Une par appareil (présence sur le réseau) |
 
 ### Disque Dur
+
+<img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/eq_disk.png" alt="disk" width="40" />
 
 Seulement si un disque est présent et actif.
 
@@ -107,6 +120,8 @@ Seulement si un disque est présent et actif.
 | Etat Role Disque _n° de série_ | Info (texte) | Oui | Un par disque du RAID |
 
 ### Freebox débits
+
+<img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/eq_connexion.png" alt="connexion" width="40" />
 
 Toujours créé.
 
@@ -138,6 +153,8 @@ Toujours créé.
 
 ### Freeplug
 
+<img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/eq_freeplug.png" alt="freeplug" width="40" />
+
 Un équipement par Freeplug.
 
 | Commande | Type | Visible | Création |
@@ -157,6 +174,8 @@ Un équipement par Freeplug.
 
 ### Gestion réseau
 
+<img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/eq_management.png" alt="management" width="40" />
+
 Box en mode routeur. Voir la partie **Gestion réseau** plus bas.
 
 | Commande | Type | Visible | Création |
@@ -173,12 +192,18 @@ Box en mode routeur. Voir la partie **Gestion réseau** plus bas.
 | Gateway IP | Info (texte) | Non | Toujours |
 | Sélection du contrôle parental | Action (liste) | Non | Toujours |
 | Sélection du filtrage MAC | Action (liste) | Non | Toujours |
+| Redirections de ports actives | Info (texte) | Oui | Toujours |
+| Activer redirection de port<br>Désactiver redirection de port | Action (liste)<br>Action (liste) | Oui<br>Oui | Toujours |
+| Connexions entrantes actives | Info (texte) | Oui | Toujours |
+| Activer connexion entrante<br>Désactiver connexion entrante | Action (liste)<br>Action (liste) | Oui<br>Oui | Toujours |
 | Etat DHCP Assignation IP fixe par machine<br>DHCP Assignation IP fixe par machine On / Off | Info (binaire)<br>Action (bouton) | Non<br>Oui | Toujours |
 | Etat Forcer la réponse en broadcast<br>DHCP Forcer la réponse en broadcast On / Off | Info (binaire)<br>Action (bouton) | Non<br>Oui | Toujours |
 | Etat Ignorer les requêtes hors de la plage<br>DHCP Ignorer les requêtes hors de la plage On / Off | Info (binaire)<br>Action (bouton) | Non<br>Oui | Toujours |
 | Sélection appareil connecté | Action (liste) | Non | Toujours |
 
 ### Partages réseau
+
+<img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/eq_netshare.png" alt="netshare" width="40" />
 
 Toujours créé.
 
@@ -198,6 +223,8 @@ Toujours créé.
 | Utilisateur Mac | Info (texte) | Non | Toujours |
 
 ### Player
+
+<img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/eq_player.png" alt="player" width="40" />
 
 Un équipement par Player.
 
@@ -226,7 +253,33 @@ Un équipement par Player.
 | Disponible depuis le | Info (texte) | Oui | Toujours |
 | API Disponible | Info (binaire) | Oui | Toujours |
 
+#### La télécommande du Player
+
+Les touches de la télécommande du widget (et la commande **Touche télécommande**) sont envoyées au Player de deux façons :
+
+| Méthode | Quand | Réglage |
+| --- | --- | --- |
+| HID | Champ **Code télécommande réseau** vide (par défaut) | Aucun : l'adresse de la télécommande est trouvée automatiquement par le plugin (box en mode routeur) |
+| HTTP | Champ **Code télécommande réseau** rempli | Code à 8 chiffres du Player |
+
+Pour utiliser la méthode HTTP :
+
+1. Sur le Player, aller dans **Réglages > Système > Informations** et noter le **Code télécommande réseau** (8 chiffres)
+2. Dans Jeedom, ouvrir **Plugins > Communication > Freebox OS**, puis l'équipement du Player
+3. Dans l'onglet **Équipement**, partie **Paramètres spécifiques**, saisir le code dans le champ **Code télécommande réseau**
+4. Cliquer sur **Sauvegarder**
+
+Pour revenir à la méthode HID, vider le champ et sauvegarder.
+
+> La méthode HTTP fonctionne comme la vraie télécommande du Player : elle est à essayer si une application ne réagit pas aux touches envoyées par la méthode HID.
+>
+> Certaines touches ne sont disponibles qu'avec une seule des deux méthodes : dans ce cas, un message l'indique dans le log.
+
+La méthode utilisée est visible dans le log du plugin (niveau Debug), à chaque touche envoyée : `[Télécommande HID] Touche ...` ou `[Télécommande HTTP] Touche ...`.
+
 ### Système
+
+<img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/eq_system.png" alt="system" width="40" />
 
 Toujours créé.
 
@@ -262,6 +315,8 @@ Toujours créé.
 
 ### Téléchargements
 
+<img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/eq_downloads.png" alt="downloads" width="40" />
+
 Box en mode routeur, et seulement si un disque est présent et actif.
 
 | Commande | Type | Visible | Création |
@@ -288,6 +343,8 @@ Box en mode routeur, et seulement si un disque est présent et actif.
 
 ### Téléphone
 
+<img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/eq_phone.png" alt="phone" width="40" />
+
 Toujours créé. Les appels sont ceux des dernières 24h.
 
 | Commande | Type | Visible | Création |
@@ -311,6 +368,8 @@ Toujours créé. Les appels sont ceux des dernières 24h.
 | Marquer tous les messages vocaux comme lu | Action (bouton) | Oui | Toujours |
 
 ### VM
+
+<img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/eq_VM.png" alt="VM" width="40" />
 
 Un équipement par VM, seulement si la box est compatible.
 
@@ -341,7 +400,48 @@ Un équipement par VM, seulement si la box est compatible.
 | vCPU au total (VM) | Info (numérique) | Oui | Toujours |
 | USB utilisé par une VM | Info (binaire) | Non | Toujours |
 
+### VPN Client
+
+<img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/eq_vpn_client.png" alt="vpn_client" width="40" />
+
+Créé en mode routeur, seulement si la box répond à l'API du client VPN. Connexion de la box à un VPN externe (réglage **Client VPN** de Freebox OS).
+
+| Commande | Type | Visible | Création |
+| --- | --- | --- | --- |
+| Client VPN activé | Info (binaire) | Oui | Toujours |
+| État de la connexion | Info (texte) | Oui | Toujours |
+| Configuration active | Info (texte) | Oui | Toujours |
+| Type de VPN | Info (texte) | Oui | Toujours |
+| Adresse IP VPN | Info (texte) | Oui | Toujours |
+| Débit descendant<br>Débit montant | Info (numérique, ko/s)<br>Info (numérique, ko/s) | Oui<br>Oui | Toujours |
+| Dernière connexion | Info (texte) | Oui | Toujours |
+| Dernière erreur | Info (texte) | Oui | Toujours |
+
+**État de la connexion** et **Dernière erreur** contiennent le code de la box (par exemple `up`, `down`, `authentication_failed`), utilisable dans les scénarios ; le widget les affiche traduits.
+
+> Lecture seule : aucune commande pour activer ou changer de configuration. L'API VPN est marquée instable par Free, les actions seront ajoutées quand le plugin utilisera l'accès HTTPS à l'API. Les configurations du client (clés, mots de passe) ne sont jamais lues par le plugin.
+
+### VPN Serveur
+
+<img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/eq_vpn_server.png" alt="vpn_server" width="40" />
+
+Créé en mode routeur, seulement si la box répond à l'API du serveur VPN (réglage **Serveur VPN** de Freebox OS).
+
+| Commande | Type | Visible | Création |
+| --- | --- | --- | --- |
+| Connexions VPN | Info (numérique) | Oui | Toujours |
+| Utilisateurs connectés | Info (texte) | Oui | Toujours |
+| État _serveur_<br>Connexions _serveur_ | Info (texte)<br>Info (numérique) | Oui<br>Oui | Pour chaque serveur de la box : OpenVPN (routé), OpenVPN (bridge), WireGuard, PPTP, IPsec |
+
+- **Connexions VPN** : nombre de connexions authentifiées, tous serveurs confondus
+- **Utilisateurs connectés** : une ligne par connexion, par exemple `jean - WireGuard (203.0.113.5 → 192.168.27.65)` (utilisateur, serveur, IP d'origine, IP attribuée)
+- **État _serveur_** : code de la box (`stopped`, `starting`, `started`, `stopping`, `error`), utilisable dans les scénarios ; le widget l'affiche traduit (Arrêté, Démarré...)
+
+> Lecture seule : aucune commande pour démarrer ou arrêter un serveur, ni pour déconnecter un utilisateur. L'API VPN est marquée instable par Free, les actions seront ajoutées quand le plugin utilisera l'accès HTTPS à l'API.
+
 ### Wifi
+
+<img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/eq_wifi.png" alt="wifi" width="40" />
 
 Box en mode routeur.
 
@@ -370,6 +470,8 @@ Pour ajouter les nouvelles commandes d'un équipement (nouvel appareil connecté
 > Pour les équipements **Appareils connectés**, **Appareils connectés Wifi Invité** et **Disque Dur**, cette recherche est aussi faite automatiquement chaque nuit (1h02).
 
 ## Le contrôle parental
+
+<img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/eq_parental.png" alt="parental" width="40" />
 
 Cliquer sur le bouton **Scan - Contrôle parental**, le plugin va créer les différents équipements système de la Freebox.
 
@@ -404,6 +506,8 @@ Cet équipement permet, pour chaque appareil du réseau, de :
 > - Modifier le nom et le type de périphérique
 > - Réveiller l'appareil (Wake on LAN)
 > - Activer ou désactiver les options DHCP
+> - Activer ou désactiver une redirection de port existante depuis un scénario (ou dans la fenêtre "Outils réseau" d'un appareil)
+> - Activer ou désactiver les connexions entrantes de la box : accès à distance à Freebox OS, FTP, BitTorrent... (aussi depuis un scénario)
 
 ### Le widget
 
@@ -415,6 +519,10 @@ Un widget dédié est disponible sur le Dashboard et sur le mobile. Il est activ
 - **Appliquer** : envoie la modification à la Freebox
   > Une confirmation est demandée avant de changer de profil parental, de liste du filtrage MAC ou de remplacer une IP fixe
 - **Options DHCP** : un interrupteur par option
+- **Connexions entrantes** : sur le dashboard, un bouton affiche le nombre de services actifs et ouvre la fenêtre "Connexions entrantes" ; sur l'application mobile, un interrupteur par service de la box (nom, protocole et port)
+- **Trafic des appareils** (dashboard) : un bouton ouvre la fenêtre "Trafic des appareils" (voir plus bas)
+
+Les interrupteurs basculent dès que la commande est exécutée, puis suivent l'état relu sur la box.
 
 Le type de périphérique peut être modifié en même temps que n'importe quelle action.
 
@@ -459,11 +567,118 @@ Chaque option DHCP a une commande info (**Etat …**) et deux commandes action *
 
 L'équipement affiche aussi la plage d'adresses du DHCP (**Début plage adresse IP**, **Fin plage adresse IP**), la passerelle (**Gateway IP**) et le nombre d'IP fixes (**Baux statiques**).
 
-La commande **Rafraîchir** met à jour l'équipement : listes, IP fixes, profils et options DHCP.
+La commande **Rafraîchir** met à jour l'équipement : listes, IP fixes, profils, options DHCP et redirections de ports.
+
+### Le trafic des appareils
+
+Sur le dashboard, le bouton **Voir le trafic des appareils** du widget **Gestion réseau** ouvre une fenêtre avec tous les appareils du réseau local et du Wifi invité :
+
+| Colonne | Contenu |
+| --- | --- |
+| **Appareil** | Nom de l'appareil, suivi de son adresse IPv4 |
+| **Connexion** | Wifi ou Ethernet ("invité" pour le Wifi invité) |
+| **Reçu** | Données reçues par l'appareil |
+| **Envoyé** | Données envoyées par l'appareil |
+
+La liste est triée par données reçues (de la plus grande à la plus petite). Un clic sur un titre de colonne change le tri. La zone de recherche filtre par nom ou adresse IP, la case **Appareils connectés seulement** masque les appareils déconnectés (affichés estompés), et le bouton d'actualisation relit les compteurs.
+
+> Ce sont les compteurs de la box : ils repartent de zéro quand un appareil se reconnecte ou change de point d'accès. La fenêtre n'enregistre rien (pas de commande ni d'historique).
+
+### Les redirections de ports
+
+Une redirection de port existante peut être activée ou désactivée dans la fenêtre "Outils réseau" d'un appareil connecté (onglet **Gestion des ports**, colonne **Activer**) ou depuis un scénario, avec les commandes de l'équipement **Gestion réseau** :
+
+| Commande | Rôle |
+| --- | --- |
+| **Activer redirection de port** | Active la redirection choisie dans la liste |
+| **Désactiver redirection de port** | Désactive la redirection choisie dans la liste |
+| **Redirections de ports actives** | Noms des redirections activées, séparés par des virgules (vide si aucune) |
+
+Chaque redirection est nommée avec son commentaire, suivi du protocole, du port côté Internet et de l'appareil de destination : `Serveur web (TCP 8080 → 192.168.1.10:80)`. Sans commentaire, seule la partie entre parenthèses est affichée : `TCP 8080 → 192.168.1.10:80`. Ce nom est aussi affiché dans la fenêtre "Outils réseau", colonne **Nom dans les scénarios**.
+
+Dans un scénario :
+
+1. Ajouter une action et choisir la commande **Activer redirection de port** (ou **Désactiver redirection de port**) de l'équipement **Gestion réseau**
+2. Choisir la redirection dans la liste
+3. Pour tester l'état d'une redirection, utiliser l'info **Redirections de ports actives** dans une condition, par exemple : `#[Objet][Gestion réseau][Redirections de ports actives]# matches "/Serveur web/"` (remplacer Objet par l'objet de l'équipement)
+
+> Les redirections doivent d'abord être créées sur la Freebox ou depuis la fenêtre "Outils réseau" : ces commandes activent ou désactivent une redirection existante, elles n'en créent pas.
+>
+> Les commandes ne sont pas dans la fenêtre "Outils réseau" : elles se trouvent dans l'onglet **Commandes** de l'équipement **Gestion réseau**, après **Sélection du filtrage MAC**. Elles ne sont pas affichées sur le widget.
+>
+> La liste des redirections est mise à jour à chaque actualisation de l'équipement **Gestion réseau** et après chaque modification faite depuis la fenêtre "Outils réseau". Modifier le commentaire d'une redirection change son nom : la reprendre dans le scénario.
+>
+> Le plugin doit avoir le droit **"Modification des réglages de la Freebox"** (voir la partie Appairage).
+>
+> Après la mise à jour du plugin, relancer la recherche des équipements standards pour créer ces commandes.
+
+### Les connexions entrantes
+
+Les connexions entrantes sont les services de la box joignables depuis Internet (onglet **Connexions entrantes** de la gestion des ports dans Freebox OS) : accès à distance à Freebox OS, FTP, BitTorrent...
+
+| Commande | Rôle |
+| --- | --- |
+| **Activer connexion entrante** | Active le service choisi dans la liste |
+| **Désactiver connexion entrante** | Désactive le service choisi dans la liste |
+| **Connexions entrantes actives** | Noms des services activés, séparés par des virgules (vide si aucun) |
+
+Chaque service est nommé avec son nom, suivi du protocole et du port : `FTP (TCP 51318)`. Services connus du plugin : FTP, FTP passif, BitTorrent, BitTorrent DHT, Accès à distance à Freebox OS (HTTP et HTTPS), VPN OpenVPN (routé et bridge), VPN WireGuard, VPN PPTP, VPN IPsec. Un service inconnu garde le nom donné par la box.
+
+Les services non modifiables sur la box (par exemple PPTP et IPsec) ne sont pas proposés dans les commandes.
+
+Sur le dashboard, le bouton **Connexions entrantes** du widget **Gestion réseau** ouvre une fenêtre avec la liste des services :
+
+| Colonne | Contenu |
+| --- | --- |
+| **Service** | Nom du service (avec le nom technique de la box en dessous quand le plugin le connaît) |
+| **Protocole** | TCP, UDP... |
+| **Port** | Port ouvert sur Internet |
+| **En service** | Coche verte si le service est utilisé en ce moment sur la box (information, non modifiable) |
+| **Active** | Interrupteur : active ou désactive le service tout de suite |
+
+> Les services non modifiables sur la box ont un interrupteur grisé. Pour un utilisateur non administrateur, la fenêtre est en lecture seule.
+
+Dans un scénario, comme pour les redirections : choisir la commande **Activer connexion entrante** (ou **Désactiver connexion entrante**) de l'équipement **Gestion réseau**, puis le service dans la liste. Pour tester l'état : `#[Objet][Gestion réseau][Connexions entrantes actives]# matches "/FTP/"`.
+
+> Les ports des services ne sont pas modifiés par le plugin : ils se changent dans Freebox OS.
+>
+> La liste est mise à jour à chaque actualisation de l'équipement **Gestion réseau**. Le plugin doit avoir le droit **"Modification des réglages de la Freebox"**. Après la mise à jour du plugin, relancer la recherche des équipements standards pour créer ces commandes.
 
 ### La fenêtre "Outils réseau"
 
 Depuis le widget d'un appareil connecté, la fenêtre "Outils réseau" permet aussi de modifier le type, l'IP fixe, les listes blanche et noire, le profil du contrôle parental et de réveiller l'appareil. Ces modifications passent par l'équipement "Gestion réseau" : mêmes règles et mêmes confirmations que le widget.
+
+Le tableau "Informations de l'appareil" affiche aussi :
+
+- **Connexion** : Wifi (réseau, bande, signal) ou Ethernet avec la vitesse du lien, par exemple `Ethernet (2,5 Gb/s)`
+- **Trafic depuis la connexion** : données reçues et envoyées par l'appareil, par exemple `Reçu 245,9 Go - Envoyé 70,1 Go`
+  > Ces compteurs sont ceux de la box : ils repartent de zéro quand l'appareil se reconnecte ou change de point d'accès. La valeur est lue à l'ouverture de la fenêtre (pas de commande ni d'historique).
+
+L'onglet **Gestion des ports** (mode expert) liste les redirections de ports de l'appareil :
+
+| Colonne | Contenu |
+| --- | --- |
+| ID | Identifiant de la redirection sur la Freebox |
+| Activer | Interrupteur : la redirection est activée ou désactivée tout de suite |
+| IP source | IP autorisée à utiliser la redirection (vide = toutes) |
+| Port de début / Port de Fin | Port ou plage de ports côté Internet |
+| Type | TCP ou UDP |
+| IP Destination / Port de destination | Appareil et port qui reçoivent la connexion |
+| Commentaires | Commentaire libre, repris dans le nom de la redirection |
+| Nom dans les scénarios | Nom de la redirection dans les listes **Activer / Désactiver redirection de port** (lecture seule) |
+| Boutons | Icône coche verte (**Appliquer**) : envoie les champs modifiés de la ligne ; icône corbeille rouge (**Supprimer**) : supprime la redirection (après confirmation). Le nom du bouton s'affiche au survol |
+
+La dernière ligne du tableau permet d'ajouter une redirection (icône **+**, bouton **Ajouter**) : le port de début est obligatoire, l'IP de destination est par défaut celle de l'appareil.
+> Si l'IP de destination saisie n'est pas celle de l'appareil, une confirmation est demandée : la redirection ne sera pas affichée dans la fenêtre de cet appareil (elle est affichée dans la fenêtre de l'appareil qui a cette IP, et reste disponible dans les commandes de scénario).
+
+La ligne **DMZ** du tableau "Informations de l'appareil" active ou désactive la DMZ de la box vers cet appareil :
+
+- **Interrupteur** : activé si la DMZ pointe vers cet appareil ; un clic l'active vers l'adresse IPv4 de l'appareil ou la désactive, après confirmation
+- **État** : **Inactive**, ou **Active vers** l'adresse de la DMZ (avec "cet appareil" si c'est l'appareil de la fenêtre)
+
+> La DMZ envoie vers une seule adresse toutes les connexions entrantes qui ne sont pas déjà redirigées : l'appareil est directement exposé à Internet. Une confirmation est demandée avant l'activation et avant la désactivation, avec l'ancienne adresse si la DMZ était déjà active vers un autre appareil.
+>
+> La DMZ est un réglage de la box (une seule adresse pour tout le réseau) : elle est affichée dans la fenêtre de chaque appareil. La modification est réservée aux administrateurs et demande le droit **"Modification des réglages de la Freebox"**.
 
 ## Freebox Delta "Domotique"
 
@@ -476,6 +691,8 @@ La partie domotique de la Freebox Delta (Tiles, alarme, télécommande, caméras
   > Home Adapter, FREEBOX - Télécommande (Alarme), Contrôle parental et Mes équipements sauf disque Dur = **Cron sera réglé à 5 minutes**
   >
   > Disque Dur = **Cron sera réglé à 1 heure**
+  >
+  > VPN Serveur et VPN Client = **Cron sera réglé à 1 fois par jour** (3h15)
 
 - Ce Cron permet de rafraichir les différentes commandes de type infos, l'équipement est actualisé automatiquement en cas d'action d'une commande.
   > Les commandes d'action ne sont pas concernées par ce Cron.

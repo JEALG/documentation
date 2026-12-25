@@ -30,7 +30,7 @@
   > - Pour forcer une nouvelle détection, relancer le **Scan des équipements standards** (étape **Scan des équipements** de l'assistant d'appairage, ou bouton **Scan - équipements standards** de la page du plugin).
   > - Si le message persiste, mettre à jour le Freebox Server puis relancer le scan.
   >
-  > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_scan.png" alt="Scan des équipements" width="500" /></p>
+  > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_07_scan.png" alt="Scan des équipements" width="500" /></p>
 
 - **J'ai le message "unknown host, use IP address or maFreebox.Freebox.fr" et le Demon NOK**
 
@@ -57,7 +57,7 @@
   >
   > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/nom_jeedom_1.png" alt="Missing device_name" width="800" /></p>
   >
-  > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_reglage_sans_nom.png" alt="Nom Jeedom" width="600" /></p>
+  > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_02_reglage_sans_nom.png" alt="Nom Jeedom" width="600" /></p>
 
 - **Erreur CronDaily avec des noms d'appareils avec des icônes**
 

@@ -20,7 +20,7 @@ En la página principal del plugin, hacer clic en **Emparejamiento**.
 
 ### Presentación del asistente
 
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_accueil.png" alt="Asistente de emparejamiento" width="600" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_01_accueil.png" alt="Asistente de emparejamiento" width="600" /></p>
 
 - **Arriba del todo**: la barra de progreso del emparejamiento (verde al final, roja en caso de error).
 - **Debajo de la barra de progreso**: el logotipo de la Freebox a la izquierda y el de Jeedom a la derecha, unidos por flechas animadas en ambos sentidos (en rojo de la Freebox hacia Jeedom, en verde de Jeedom hacia la Freebox).
@@ -33,7 +33,7 @@ Hacer clic en **Siguiente** para empezar.
 
 ### Paso 2: Ajustes
 
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_reglage.png" alt="Ajustes" width="600" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_02_reglage.png" alt="Ajustes" width="600" /></p>
 
 - **Freebox IP**: dirección de conexión de la Freebox _(por defecto: mafreebox.freebox.fr)_.
 - **Nombre del equipo conectado**: el nombre de Jeedom, no se puede modificar aquí.
@@ -44,7 +44,7 @@ Hacer clic en **Siguiente** para empezar.
 
 Cuando el log del plugin está en modo **Debug**, se muestran dos campos más:
 
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_reglage_debug.png" alt="Ajustes en modo debug" width="600" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_02_reglage_debug.png" alt="Ajustes en modo debug" width="600" /></p>
 
 - **Nombre de la aplicación del servidor Freebox**: nombre de la aplicación declarada en la Freebox _(por defecto: Plugin Freebox OS)_.
 - **Id de la aplicación del servidor Freebox**: identificador de esta aplicación _(por defecto: plugin.freebox.jeedom)_.
@@ -64,7 +64,7 @@ Botones:
 
 ### Paso 3: Autenticación
 
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_authentification.png" alt="Autenticación" width="600" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_04_authentification.png" alt="Autenticación" width="600" /></p>
 
 Si la Freebox todavía no está conectada a Jeedom:
 
@@ -87,7 +87,7 @@ Si la Freebox ya está conectada, hacer clic directamente en **Siguiente**.
 
 ### Paso 4: Permisos
 
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_droits.png" alt="Permisos" width="600" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_05_droits.png" alt="Permisos" width="600" /></p>
 
 La aplicación del plugin necesita derechos de acceso, que se configuran directamente en Freebox OS:
 
@@ -137,7 +137,7 @@ Verificación:
 
 ### Paso 5: Freebox Delta
 
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_delta.png" alt="Freebox Delta" width="600" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_06_delta.png" alt="Freebox Delta" width="600" /></p>
 
 > Este paso solo aparece con una Freebox Delta: con las demás box, el asistente pasa directamente al paso siguiente.
 
@@ -149,7 +149,7 @@ Verificación:
 
 ### Paso 6: Escaneo de equipos
 
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_scan.png" alt="Escaneo de equipos" width="600" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_07_scan.png" alt="Escaneo de equipos" width="600" /></p>
 
 Cada tarjeta lanza una búsqueda: hacer clic en cualquier parte de la tarjeta o en su botón.
 
@@ -163,7 +163,7 @@ Cuando termina la búsqueda, la tarjeta se vuelve gris y la barra de progreso av
 
 ### Paso 7: Fin
 
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_fin.png" alt="Emparejamiento terminado" width="600" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_08_fin.png" alt="Emparejamiento terminado" width="600" /></p>
 
 El emparejamiento ha terminado: hacer clic en **Cerrar** para cerrar la ventana. El demonio del plugin se inicia automáticamente si su gestión automática está activada.
 
