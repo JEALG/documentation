@@ -37,6 +37,8 @@ EN COURS
   - Nouvel assistant d'appairage : plus rapide, plus de redémarrage inutile du démon, [page de documentation dédiée]({{site.baseurl}}/plugin-freebox_os/fr_FR/appairage)
   - Assistant d'appairage (Freebox Delta) : liaison des pièces Freebox avec les objets Jeedom remise en service, appliquée aux équipements créés lors des prochains scans des Tiles
   - Fenêtres Authentification et Santé migrées vers jeeDialog (core 4.6)
+  - Droits de l'application mémorisés à l'appairage et à chaque session : les équipements et commandes qui dépendent d'un droit refusé ne sont plus créés, droits ajoutés aux informations Community
+  - Nouveau bouton "Réinitialiser l'affichage" (administrateurs) : affiche tous les équipements standards et remet l'affichage d'origine de leurs commandes
   - Correction :
     - Vérification des droits et messages de l'assistant
     - Tâche RefreshToken supprimée
@@ -44,6 +46,27 @@ EN COURS
     - Démon : erreurs "kill: No such process" à l'arrêt
     - Fautes d'orthographe dans les noms des commandes
   - Nettoyage du code pour Jeedom 4.6
+
+- **Sécurisation des données**
+  - Connexion sécurisée (HTTPS) avec la Freebox : nouvelle étape "Sécurité" de l'assistant d'appairage, avant l'authentification
+    - Échanges chiffrés : le jeton de session et les réglages envoyés à la box ne circulent plus en clair sur le réseau
+    - Certificat de la box vérifié avec les autorités de certification Freebox (et Iliadbox pour l'Italie) fournies avec le plugin
+    - Utiliser l'adresse mafreebox.freebox.fr : avec une adresse IP, la vérification du certificat échoue
+    - État affiché dans la fenêtre Santé et dans les informations Community
+  - Logs :
+    - Mots de passe, clés, tokens et configuration des VM (clés SSH) masqués
+    - Nom du réseau Wifi masqué, y compris dans les noms des commandes WPS
+    - Adresses MAC partiellement masquées (fabricant conservé)
+    - Adresses IP partiellement masquées : IP locale réduite aux 3 premiers nombres, IP publique et IPv6 masquées
+    - Domaine et ports d'accès à distance masqués, ainsi que les ports ouverts depuis Internet
+    - Numéros de série, identifiants, numéros de téléphone, contacts et journal d'appels partiellement masqués
+    - VPN : uniquement OK / NOK
+    - Messages d'erreur masqués de la même façon
+    - Test de la connexion sécurisée (https) en OK / NOK, sans le domaine ni le port
+    - OK en vert et NOK en rouge dans les logs
+  - Widgets : adresses IP de la connexion, IP de la box et noms des réseaux WPS masqués, avec un oeil pour les afficher
+  - Fenêtre "Outils réseau" : nom du réseau Wifi et adresse MAC masqués, avec un oeil pour les afficher
+  - Assistant d'appairage : adresse et certificat du test de la connexion sécurisée masqués, avec un oeil pour les afficher
 
 - **Afficheur LCD**
   - Planning du bandeau LED et économiseur d'écran (selon la box)
@@ -85,6 +108,9 @@ EN COURS
   - Widget télécommande : uniquement pour les appareils compatibles
   - Les touches de la télécommande sont désactivées quand le Player est éteint
   - Après une action, seules les infos utiles sont relues
+
+- **Téléphone**
+  - Contacts de la Freebox : nombre et liste dans le widget, fenêtre "Contacts de la Freebox" (recherche, ajout, suppression), créés seulement si le droit "Accès aux contacts" est accordé (contrôlé à l'appairage)
 
 - **Système**
   - Mode de veille : commandes déplacées du Wifi vers l'équipement Système, avec sa fenêtre de planning (scénarios et historiques conservés)

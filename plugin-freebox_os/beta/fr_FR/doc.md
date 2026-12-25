@@ -362,6 +362,17 @@ Toujours créé. Les appels sont ceux des dernières 24h.
 | Liste des messages vocaux (nouveau) | Info (texte) | `Non` | Toujours |
 | Effacer tous les messages vocaux | Action (bouton) | `Oui` | Toujours |
 | Marquer tous les messages vocaux comme lu | Action (bouton) | `Oui` | Toujours |
+| Nb Contacts | Info (numérique) | `Oui` | Si le droit "Accès aux contacts" est accordé |
+| Liste des contacts | Info (texte) | `Oui` | Si le droit "Accès aux contacts" est accordé |
+
+#### Les contacts
+
+Les contacts sont ceux du répertoire de la Freebox (celui des téléphones de la box). Ils demandent le droit **"Accès aux contacts"** de l'application dans Freebox OS : ce droit est facultatif, il est contrôlé lors de l'appairage (étape "Droits"). Les commandes **Nb Contacts** et **Liste des contacts** sont créées par la recherche des équipements standards seulement si ce droit est accordé ; s'il est retiré ensuite, elles sont supprimées à la recherche suivante.
+
+- **Widget** : la partie **Contacts** affiche le nombre de contacts et leur liste (nom et numéros), un clic sur la ligne la déplie
+- **Fenêtre "Contacts de la Freebox"** (Dashboard) : le bouton <i class="fas fa-address-book"></i> de la partie **Contacts** ouvre la liste complète, avec une recherche par nom ou par numéro, l'ajout d'un contact (prénom, nom, société, numéro et type) et la suppression d'un contact, après confirmation
+
+> L'ajout et la suppression sont réservés aux administrateurs. Les autres utilisateurs voient seulement la liste.
 
 ### VM
 

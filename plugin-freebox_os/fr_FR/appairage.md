@@ -163,8 +163,14 @@ Vérification :
 | Accès aux fichiers de la Freebox (Explorer) | Non | Envoi de fichiers Air Média |
 | Accès au guide TV (TV) | Non | |
 | Programmation des enregistrements (PVR) | Non | |
-| Accès à la base de contacts de la Freebox (Contacts) | Non | |
+| Accès à la base de contacts de la Freebox (Contacts) | Non | Contacts du Téléphone |
 | Provisionnement des équipements (WDO) | Non | |
+
+> Les droits sont mémorisés par le plugin à cette étape, puis relus à chaque ouverture de session avec la Freebox (démarrage du démon, renouvellement du token) : un droit accordé ou retiré plus tard dans Freebox OS est donc pris en compte.
+>
+> Lors des recherches d'équipements, ce qui dépend d'un droit refusé n'est pas créé, avec un avertissement dans le log des recherches : Téléphone (Calls), Téléchargements (Download), Players (Player), VM (VM), contrôle parental (Profile et Parental refusés tous les deux), domotique (Home), contacts du Téléphone (Contacts). Sans le droit Explorer, le bouton "Choisir un fichier" d'Air Média n'est pas affiché. Les équipements déjà créés ne sont pas supprimés.
+>
+> Les droits sont aussi indiqués dans les informations envoyées sur Community (ligne **Droits**).
 
 ### Étape 6 : Freebox Delta
 
