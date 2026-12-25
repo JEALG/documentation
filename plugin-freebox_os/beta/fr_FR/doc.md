@@ -37,10 +37,6 @@ Une fois le plugin installé et actif, il faut faire l'appairage, qui relie Jeed
 
 Toutes les étapes, les droits d'accès à donner dans Freebox OS et la résolution des problèmes sont décrits dans la page dédiée : [Appairage]({{site.baseurl}}/plugin-freebox_os/fr_FR/appairage).
 
-### Connexion sécurisée (HTTPS)
-
-L'assistant d'appairage a une étape **Sécurité** qui active la connexion sécurisée (HTTPS) entre Jeedom et la Freebox : voir la page [Appairage]({{site.baseurl}}/plugin-freebox_os/fr_FR/appairage), étape 3.
-
 ## Les équipements standards
 
 Cliquer sur le bouton **Scan - équipements standards**, le plugin va créer les différents équipements standards de la Freebox.
@@ -62,18 +58,18 @@ Les équipements suivants vont être créés. Pour chaque équipement, le tablea
 Toujours créé.
 
 | Commande | Type | Visible | Création |
-| --- | --- | --- | --- |
-| Etat Luminosité écran LCD<br>Luminosité écran LCD | Info (numérique)<br>Action (curseur) | Non<br>Oui | Toujours |
-| Cacher Clef Wifi<br>Cacher Clef Wifi On / Off | Info (binaire)<br>Action (bouton) | Non<br>Oui | Toujours |
-| Etat Orientation<br>Orientation | Info (texte)<br>Action (liste) | Non<br>Oui | Si la box gère l'orientation du texte |
-| Forcer Orientation<br>Forcer Orientation On / Off | Info (binaire)<br>Action (bouton) | Non<br>Oui | Si la box gère l'orientation du texte |
-| Bandeau LED Eteint<br>Eteindre LED On / Allumer LED Off | Info (binaire)<br>Action (bouton) | Non<br>Oui | Si la box permet d'éteindre la LED |
-| Etat Economiseur écran<br>Economiseur écran | Info (texte)<br>Action (liste) | Non<br>Oui | Si la box a un économiseur d'écran |
-| Animation du bandeau lumineux<br>Choix animation du bandeau lumineux | Info (texte)<br>Action (liste) | Non<br>Oui | Si la box a un bandeau LED |
-| Etat Luminosité du bandeau LED<br>Luminosité du bandeau LED | Info (numérique)<br>Action (curseur) | Non<br>Oui | Si la box a un bandeau LED |
-| Etat du bandeau de LED<br>Bandeau LED On / Off | Info (binaire)<br>Action (bouton) | Non<br>Oui | Si la box a un bandeau LED |
-| Planning LED activé<br>Planning LED On / Off | Info (binaire)<br>Action (bouton) | Non<br>Oui | Si la box a un bandeau LED |
-| Prochain changement du planning LED | Info (texte) | Oui | Si la box a un bandeau LED |
+| --- | :---: | :---: | --- |
+| Etat Luminosité écran LCD<br>Luminosité écran LCD | Info (numérique)<br>Action (curseur) | `Non`<br>`Oui` | Toujours |
+| Cacher Clef Wifi<br>Cacher Clef Wifi On / Off | Info (binaire)<br>Action (bouton) | `Non`<br>`Oui` | Toujours |
+| Etat Orientation<br>Orientation | Info (texte)<br>Action (liste) | `Non`<br>`Oui` | Si la box gère l'orientation du texte |
+| Forcer Orientation<br>Forcer Orientation On / Off | Info (binaire)<br>Action (bouton) | `Non`<br>`Oui` | Si la box gère l'orientation du texte |
+| Bandeau LED Eteint<br>Eteindre LED On / Allumer LED Off | Info (binaire)<br>Action (bouton) | `Non`<br>`Oui` | Si la box permet d'éteindre la LED |
+| Etat Economiseur écran<br>Economiseur écran | Info (texte)<br>Action (liste) | `Non`<br>`Oui` | Si la box a un économiseur d'écran |
+| Animation du bandeau lumineux<br>Choix animation du bandeau lumineux | Info (texte)<br>Action (liste) | `Non`<br>`Oui` | Si la box a un bandeau LED |
+| Etat Luminosité du bandeau LED<br>Luminosité du bandeau LED | Info (numérique)<br>Action (curseur) | `Non`<br>`Oui` | Si la box a un bandeau LED |
+| Etat du bandeau de LED<br>Bandeau LED On / Off | Info (binaire)<br>Action (bouton) | `Non`<br>`Oui` | Si la box a un bandeau LED |
+| Planning LED activé<br>Planning LED On / Off | Info (binaire)<br>Action (bouton) | `Non`<br>`Oui` | Si la box a un bandeau LED |
+| Prochain changement du planning LED | Info (texte) | `Oui` | Si la box a un bandeau LED |
 
 ### Air Média
 
@@ -82,15 +78,15 @@ Toujours créé.
 Box en mode routeur, et seulement si l'option **Créer l'équipement Air Média** est cochée dans les réglages.
 
 | Commande | Type | Visible | Création |
-| --- | --- | --- | --- |
-| Choix du Player AirMedia | Action (liste) | Oui | Toujours |
-| Choix du Media | Action (liste) | Oui | Toujours |
-| Envoyer URL | Action (message) | Oui | Toujours |
-| Envoyer Mot de passe | Action (message) | Oui | Toujours |
-| Start | Action (bouton) | Oui | Toujours |
-| Stop | Action (bouton) | Oui | Toujours |
-| Serveur AirMedia<br>Activer / Désactiver Serveur AirMedia | Info (binaire)<br>Action (bouton) | Non<br>Oui | Toujours |
-| Mot de passe Serveur AirMedia | Action (message) | Oui | Toujours |
+| --- | :---: | :---: | --- |
+| Choix du Player AirMedia | Action (liste) | `Oui` | Toujours |
+| Choix du Media | Action (liste) | `Oui` | Toujours |
+| Envoyer URL | Action (message) | `Oui` | Toujours |
+| Envoyer Mot de passe | Action (message) | `Oui` | Toujours |
+| Start | Action (bouton) | `Oui` | Toujours |
+| Stop | Action (bouton) | `Oui` | Toujours |
+| Serveur AirMedia<br>Activer / Désactiver Serveur AirMedia | Info (binaire)<br>Action (bouton) | `Non`<br>`Oui` | Toujours |
+| Mot de passe Serveur AirMedia | Action (message) | `Oui` | Toujours |
 
 ### Appareils connectés et Appareils connectés Wifi Invité
 
@@ -99,9 +95,9 @@ Box en mode routeur, et seulement si l'option **Créer l'équipement Air Média*
 Box en mode routeur. Une commande par appareil : voir la partie **Le widget des appareils connectés** plus bas.
 
 | Commande | Type | Visible | Création |
-| --- | --- | --- | --- |
-| Rechercher les nouveaux appareils | Action (bouton) | Oui | Toujours |
-| _Nom de l'appareil_ | Info (binaire) | Selon l'option | Une par appareil (présence sur le réseau) |
+| --- | :---: | :---: | --- |
+| Rechercher les nouveaux appareils | Action (bouton) | `Oui` | Toujours |
+| _Nom de l'appareil_ | Info (binaire) | `Selon l'option` | Une par appareil (présence sur le réseau) |
 
 ### Disque Dur
 
@@ -110,14 +106,14 @@ Box en mode routeur. Une commande par appareil : voir la partie **Le widget des 
 Seulement si un disque est présent et actif.
 
 | Commande | Type | Visible | Création |
-| --- | --- | --- | --- |
-| Disque [_n° de série_] Temperature | Info (numérique) | Oui | Si la box donne la température du disque |
-| Disque [_n° de série_] Tourne | Info (binaire) | Oui | Si le disque a un numéro de série |
-| _Nom de la partition_ - _type_ - _système de fichiers_ | Info (numérique) | Oui | Une par partition (occupation) |
-| Raid _nom_ state | Info (texte) | Oui | Un par RAID |
-| Raid _nom_ sync_action | Info (texte) | Oui | Un par RAID |
-| Raid _nom_ degraded | Info (binaire) | Oui | Un par RAID |
-| Etat Role Disque _n° de série_ | Info (texte) | Oui | Un par disque du RAID |
+| --- | :---: | :---: | --- |
+| Disque [_n° de série_] Temperature | Info (numérique) | `Oui` | Si la box donne la température du disque |
+| Disque [_n° de série_] Tourne | Info (binaire) | `Oui` | Si le disque a un numéro de série |
+| _Nom de la partition_ - _type_ - _système de fichiers_ | Info (numérique) | `Oui` | Une par partition (occupation) |
+| Raid _nom_ state | Info (texte) | `Oui` | Un par RAID |
+| Raid _nom_ sync_action | Info (texte) | `Oui` | Un par RAID |
+| Raid _nom_ degraded | Info (binaire) | `Oui` | Un par RAID |
+| Etat Role Disque _n° de série_ | Info (texte) | `Oui` | Un par disque du RAID |
 
 ### Freebox débits
 
@@ -126,30 +122,30 @@ Seulement si un disque est présent et actif.
 Toujours créé.
 
 | Commande | Type | Visible | Création |
-| --- | --- | --- | --- |
-| Débit descendant | Info (numérique) | Oui | Toujours |
-| Débit montant | Info (numérique) | Oui | Toujours |
-| Débit descendant (max) | Info (numérique) | Oui | Toujours |
-| Débit montant (max) | Info (numérique) | Oui | Toujours |
-| Reçu | Info (numérique) | Oui | Toujours |
-| Émis | Info (numérique) | Oui | Toujours |
-| Type de connexion | Info (texte) | Oui | Toujours |
-| Etat de la connexion | Info (texte) | Oui | Toujours |
-| IPv4 | Info (texte) | Oui | Toujours |
-| IPv6 | Info (texte) | Oui | Toujours |
-| Réponse Ping | Info (binaire) | Oui | Toujours |
-| Proxy Wake on Lan | Info (binaire) | Oui | Toujours |
-| Type de connexion Fibre | Info (texte) | Oui | Connexion fibre, si la box donne le type de lien |
-| Module Fibre présent | Info (binaire) | Oui | Connexion fibre |
-| Signal Fibre présent | Info (binaire) | Oui | Connexion fibre |
-| Etat Alimentation | Info (binaire) | Oui | Connexion fibre |
-| Puissance transmise | Info (numérique) | Oui | Connexion fibre |
-| Puissance reçue | Info (numérique) | Oui | Connexion fibre |
-| Débit xDSL Descendant | Info (numérique) | Oui | Si la box a la 4G |
-| Débit xDSL Montant | Info (numérique) | Oui | Si la box a la 4G |
-| Débit xDSL Descendant (max) | Info (numérique) | Non | Si la box a la 4G |
-| Débit xDSL Montant (max) | Info (numérique) | Non | Si la box a la 4G |
-| Etat de la connexion xDSL 4G | Info (texte) | Oui | Si la box a la 4G |
+| --- | :---: | :---: | --- |
+| Débit descendant | Info (numérique) | `Oui` | Toujours |
+| Débit montant | Info (numérique) | `Oui` | Toujours |
+| Débit descendant (max) | Info (numérique) | `Oui` | Toujours |
+| Débit montant (max) | Info (numérique) | `Oui` | Toujours |
+| Reçu | Info (numérique) | `Oui` | Toujours |
+| Émis | Info (numérique) | `Oui` | Toujours |
+| Type de connexion | Info (texte) | `Oui` | Toujours |
+| Etat de la connexion | Info (texte) | `Oui` | Toujours |
+| IPv4 | Info (texte) | `Oui` | Toujours |
+| IPv6 | Info (texte) | `Oui` | Toujours |
+| Réponse Ping | Info (binaire) | `Oui` | Toujours |
+| Proxy Wake on Lan | Info (binaire) | `Oui` | Toujours |
+| Type de connexion Fibre | Info (texte) | `Oui` | Connexion fibre, si la box donne le type de lien |
+| Module Fibre présent | Info (binaire) | `Oui` | Connexion fibre |
+| Signal Fibre présent | Info (binaire) | `Oui` | Connexion fibre |
+| Etat Alimentation | Info (binaire) | `Oui` | Connexion fibre |
+| Puissance transmise | Info (numérique) | `Oui` | Connexion fibre |
+| Puissance reçue | Info (numérique) | `Oui` | Connexion fibre |
+| Débit xDSL Descendant | Info (numérique) | `Oui` | Si la box a la 4G |
+| Débit xDSL Montant | Info (numérique) | `Oui` | Si la box a la 4G |
+| Débit xDSL Descendant (max) | Info (numérique) | `Non` | Si la box a la 4G |
+| Débit xDSL Montant (max) | Info (numérique) | `Non` | Si la box a la 4G |
+| Etat de la connexion xDSL 4G | Info (texte) | `Oui` | Si la box a la 4G |
 
 ### Freeplug
 
@@ -158,19 +154,19 @@ Toujours créé.
 Un équipement par Freeplug.
 
 | Commande | Type | Visible | Création |
-| --- | --- | --- | --- |
-| Redémarrer | Action (bouton) | Oui | Toujours |
-| Rôle | Info (texte) | Oui | Toujours |
-| Modèle | Info (texte) | Oui | Toujours |
-| Statut Ethernet | Info (texte) | Oui | Toujours |
-| Freeplug connecté | Info (texte) | Oui | Toujours |
-| Débit réception | Info (numérique) | Oui | Toujours |
-| Débit émission | Info (numérique) | Oui | Toujours |
-| Vitesse Ethernet | Info (numérique) | Oui | Toujours |
-| Ethernet full duplex | Info (binaire) | Non | Toujours |
-| Branché sur la Freebox | Info (binaire) | Oui | Toujours |
-| Inactif depuis | Info (numérique) | Oui | Toujours |
-| Réseau CPL | Info (texte) | Non | Toujours |
+| --- | :---: | :---: | --- |
+| Redémarrer | Action (bouton) | `Oui` | Toujours |
+| Rôle | Info (texte) | `Oui` | Toujours |
+| Modèle | Info (texte) | `Oui` | Toujours |
+| Statut Ethernet | Info (texte) | `Oui` | Toujours |
+| Freeplug connecté | Info (texte) | `Oui` | Toujours |
+| Débit réception | Info (numérique) | `Oui` | Toujours |
+| Débit émission | Info (numérique) | `Oui` | Toujours |
+| Vitesse Ethernet | Info (numérique) | `Oui` | Toujours |
+| Ethernet full duplex | Info (binaire) | `Non` | Toujours |
+| Branché sur la Freebox | Info (binaire) | `Oui` | Toujours |
+| Inactif depuis | Info (numérique) | `Oui` | Toujours |
+| Réseau CPL | Info (texte) | `Non` | Toujours |
 
 ### Gestion réseau
 
@@ -179,27 +175,27 @@ Un équipement par Freeplug.
 Box en mode routeur. Voir la partie **Gestion réseau** plus bas.
 
 | Commande | Type | Visible | Création |
-| --- | --- | --- | --- |
-| Sélection Type de périphérique | Action (liste) | Non | Toujours |
-| Sélection modification Appareil | Action (liste) | Non | Toujours |
-| Choix IP | Action (message) | Non | Toujours |
-| Nom Appareil | Action (message) | Non | Toujours |
-| Commentaire | Action (message) | Non | Toujours |
-| Modifier Appareil | Action (bouton) | Non | Toujours |
-| Baux statiques | Info (texte) | Non | Toujours |
-| Début plage adresse IP | Info (texte) | Non | Toujours |
-| Fin plage adresse IP | Info (texte) | Non | Toujours |
-| Gateway IP | Info (texte) | Non | Toujours |
-| Sélection du contrôle parental | Action (liste) | Non | Toujours |
-| Sélection du filtrage MAC | Action (liste) | Non | Toujours |
-| Redirections de ports actives | Info (texte) | Oui | Toujours |
-| Activer redirection de port<br>Désactiver redirection de port | Action (liste)<br>Action (liste) | Oui<br>Oui | Toujours |
-| Connexions entrantes actives | Info (texte) | Oui | Toujours |
-| Activer connexion entrante<br>Désactiver connexion entrante | Action (liste)<br>Action (liste) | Oui<br>Oui | Toujours |
-| Etat DHCP Assignation IP fixe par machine<br>DHCP Assignation IP fixe par machine On / Off | Info (binaire)<br>Action (bouton) | Non<br>Oui | Toujours |
-| Etat Forcer la réponse en broadcast<br>DHCP Forcer la réponse en broadcast On / Off | Info (binaire)<br>Action (bouton) | Non<br>Oui | Toujours |
-| Etat Ignorer les requêtes hors de la plage<br>DHCP Ignorer les requêtes hors de la plage On / Off | Info (binaire)<br>Action (bouton) | Non<br>Oui | Toujours |
-| Sélection appareil connecté | Action (liste) | Non | Toujours |
+| --- | :---: | :---: | --- |
+| Sélection Type de périphérique | Action (liste) | `Non` | Toujours |
+| Sélection modification Appareil | Action (liste) | `Non` | Toujours |
+| Choix IP | Action (message) | `Non` | Toujours |
+| Nom Appareil | Action (message) | `Non` | Toujours |
+| Commentaire | Action (message) | `Non` | Toujours |
+| Modifier Appareil | Action (bouton) | `Non` | Toujours |
+| Baux statiques | Info (texte) | `Non` | Toujours |
+| Début plage adresse IP | Info (texte) | `Non` | Toujours |
+| Fin plage adresse IP | Info (texte) | `Non` | Toujours |
+| Gateway IP | Info (texte) | `Non` | Toujours |
+| Sélection du contrôle parental | Action (liste) | `Non` | Toujours |
+| Sélection du filtrage MAC | Action (liste) | `Non` | Toujours |
+| Redirections de ports actives | Info (texte) | `Oui` | Toujours |
+| Activer redirection de port<br>Désactiver redirection de port | Action (liste)<br>Action (liste) | `Oui`<br>`Oui` | Toujours |
+| Connexions entrantes actives | Info (texte) | `Oui` | Toujours |
+| Activer connexion entrante<br>Désactiver connexion entrante | Action (liste)<br>Action (liste) | `Oui`<br>`Oui` | Toujours |
+| Etat DHCP Assignation IP fixe par machine<br>DHCP Assignation IP fixe par machine On / Off | Info (binaire)<br>Action (bouton) | `Non`<br>`Oui` | Toujours |
+| Etat Forcer la réponse en broadcast<br>DHCP Forcer la réponse en broadcast On / Off | Info (binaire)<br>Action (bouton) | `Non`<br>`Oui` | Toujours |
+| Etat Ignorer les requêtes hors de la plage<br>DHCP Ignorer les requêtes hors de la plage On / Off | Info (binaire)<br>Action (bouton) | `Non`<br>`Oui` | Toujours |
+| Sélection appareil connecté | Action (liste) | `Non` | Toujours |
 
 ### Partages réseau
 
@@ -208,19 +204,19 @@ Box en mode routeur. Voir la partie **Gestion réseau** plus bas.
 Toujours créé.
 
 | Commande | Type | Visible | Création |
-| --- | --- | --- | --- |
-| Partage Imprimante<br>Activer / Désactiver Partage Imprimante | Info (binaire)<br>Action (bouton) | Non<br>Oui | Toujours |
-| Partage de fichiers Windows<br>Activer / Désactiver Partage de fichiers Windows | Info (binaire)<br>Action (bouton) | Non<br>Oui | Toujours |
-| Partage de fichiers Mac<br>Activer / Désactiver Partage de fichiers Mac | Info (binaire)<br>Action (bouton) | Non<br>Oui | Toujours |
-| Partage FTP<br>Activer / Désactiver Partage FTP | Info (binaire)<br>Action (bouton) | Non<br>Oui | Toujours |
-| Activer SMB2 - SMB3<br>Activer / Désactiver Activer SMB2 - SMB3 | Info (binaire)<br>Action (bouton) | Non<br>Oui | Toujours |
-| Mot de passe<br>Activer / Désactiver Mot de passe | Info (binaire)<br>Action (bouton) | Non<br>Oui | Toujours |
-| Autoriser les accès invité<br>Activer / Désactiver Autoriser les accès invité | Info (binaire)<br>Action (bouton) | Non<br>Oui | Toujours |
-| Serveur TFTP<br>Activer / Désactiver Serveur TFTP | Info (binaire)<br>Action (bouton) | Non<br>Oui | Toujours |
-| Workgroup | Info (texte) | Non | Toujours |
-| Nom Utilisateur | Info (texte) | Non | Toujours |
-| Icône finder<br>Choix Icône finder | Info (texte)<br>Action (liste) | Non<br>Oui | Toujours |
-| Utilisateur Mac | Info (texte) | Non | Toujours |
+| --- | :---: | :---: | --- |
+| Partage Imprimante<br>Activer / Désactiver Partage Imprimante | Info (binaire)<br>Action (bouton) | `Non`<br>`Oui` | Toujours |
+| Partage de fichiers Windows<br>Activer / Désactiver Partage de fichiers Windows | Info (binaire)<br>Action (bouton) | `Non`<br>`Oui` | Toujours |
+| Partage de fichiers Mac<br>Activer / Désactiver Partage de fichiers Mac | Info (binaire)<br>Action (bouton) | `Non`<br>`Oui` | Toujours |
+| Partage FTP<br>Activer / Désactiver Partage FTP | Info (binaire)<br>Action (bouton) | `Non`<br>`Oui` | Toujours |
+| Activer SMB2 - SMB3<br>Activer / Désactiver Activer SMB2 - SMB3 | Info (binaire)<br>Action (bouton) | `Non`<br>`Oui` | Toujours |
+| Mot de passe<br>Activer / Désactiver Mot de passe | Info (binaire)<br>Action (bouton) | `Non`<br>`Oui` | Toujours |
+| Autoriser les accès invité<br>Activer / Désactiver Autoriser les accès invité | Info (binaire)<br>Action (bouton) | `Non`<br>`Oui` | Toujours |
+| Serveur TFTP<br>Activer / Désactiver Serveur TFTP | Info (binaire)<br>Action (bouton) | `Non`<br>`Oui` | Toujours |
+| Workgroup | Info (texte) | `Non` | Toujours |
+| Nom Utilisateur | Info (texte) | `Non` | Toujours |
+| Icône finder<br>Choix Icône finder | Info (texte)<br>Action (liste) | `Non`<br>`Oui` | Toujours |
+| Utilisateur Mac | Info (texte) | `Non` | Toujours |
 
 ### Player
 
@@ -233,25 +229,25 @@ Un équipement par Player.
 > Les Player mini4K/POP sont disponibles mais ils ne remontent pas l'état.
 
 | Commande | Type | Visible | Création |
-| --- | --- | --- | --- |
-| Mac | Info (texte) | Non | Toujours |
-| Type | Info (texte) | Non | Toujours |
-| Modèle | Info (texte) | Non | Toujours |
-| Version | Info (texte) | Non | Si la version de l'API du Player est connue |
-| Etat | Info (texte) | Oui | Si le Player renvoie son état lors de la recherche |
-| Nom de la chaîne | Info (texte) | Oui | Si le Player renvoie son état lors de la recherche |
-| Numéro de chaîne<br>Choix de la chaîne | Info (numérique)<br>Action (curseur) | Non<br>Oui | Si le Player renvoie son état lors de la recherche |
-| Nom Application<br>Lancer Application | Info (texte)<br>Action (liste) | Non<br>Oui | Si le Player renvoie son état lors de la recherche |
-| Etat du player<br>Contrôle player | Info (texte)<br>Action (liste) | Oui<br>Oui | Si le Player renvoie son état lors de la recherche |
-| Sous-titres | Info (binaire) | Non | Si le Player renvoie son état lors de la recherche |
-| Volume<br>Choix du Volume | Info (numérique)<br>Action (curseur) | Non<br>Oui | Si le Player renvoie son état lors de la recherche |
-| Mute<br>Mute On / Off | Info (binaire)<br>Action (bouton) | Non<br>Oui | Si le Player renvoie son état lors de la recherche |
-| Redémarrage | Action (bouton) | Oui | Si le Player renvoie son état lors de la recherche |
-| Touche télécommande | Action (liste) | Oui | Si le Player renvoie son état lors de la recherche |
-| Adresse IPV4 du player | Info (texte) | Non | Box en mode routeur seulement |
-| Disponible sur le réseau | Info (binaire) | Oui | Toujours |
-| Disponible depuis le | Info (texte) | Oui | Toujours |
-| API Disponible | Info (binaire) | Oui | Toujours |
+| --- | :---: | :---: | --- |
+| Mac | Info (texte) | `Non` | Toujours |
+| Type | Info (texte) | `Non` | Toujours |
+| Modèle | Info (texte) | `Non` | Toujours |
+| Version | Info (texte) | `Non` | Si la version de l'API du Player est connue |
+| Etat | Info (texte) | `Oui` | Si le Player renvoie son état lors de la recherche |
+| Nom de la chaîne | Info (texte) | `Oui` | Si le Player renvoie son état lors de la recherche |
+| Numéro de chaîne<br>Choix de la chaîne | Info (numérique)<br>Action (curseur) | `Non`<br>`Oui` | Si le Player renvoie son état lors de la recherche |
+| Nom Application<br>Lancer Application | Info (texte)<br>Action (liste) | `Non`<br>`Oui` | Si le Player renvoie son état lors de la recherche |
+| Etat du player<br>Contrôle player | Info (texte)<br>Action (liste) | `Oui`<br>`Oui` | Si le Player renvoie son état lors de la recherche |
+| Sous-titres | Info (binaire) | `Non` | Si le Player renvoie son état lors de la recherche |
+| Volume<br>Choix du Volume | Info (numérique)<br>Action (curseur) | `Non`<br>`Oui` | Si le Player renvoie son état lors de la recherche |
+| Mute<br>Mute On / Off | Info (binaire)<br>Action (bouton) | `Non`<br>`Oui` | Si le Player renvoie son état lors de la recherche |
+| Redémarrage | Action (bouton) | `Oui` | Si le Player renvoie son état lors de la recherche |
+| Touche télécommande | Action (liste) | `Oui` | Si le Player renvoie son état lors de la recherche |
+| Adresse IPV4 du player | Info (texte) | `Non` | Box en mode routeur seulement |
+| Disponible sur le réseau | Info (binaire) | `Oui` | Toujours |
+| Disponible depuis le | Info (texte) | `Oui` | Toujours |
+| API Disponible | Info (binaire) | `Oui` | Toujours |
 
 #### La télécommande du Player
 
@@ -284,34 +280,34 @@ La méthode utilisée est visible dans le log du plugin (niveau Debug), à chaqu
 Toujours créé.
 
 | Commande | Type | Visible | Création |
-| --- | --- | --- | --- |
-| Nom Freebox | Info (texte) | Oui | Toujours |
-| Mode Freebox | Info (texte) | Oui | Toujours |
-| Ip | Info (texte) | Oui | Toujours |
-| Freebox firmware version | Info (texte) | Oui | Toujours |
-| Mac | Info (texte) | Non | Toujours |
-| Modele de Freebox | Info (texte) | Oui | Toujours |
-| Allumée depuis | Info (texte) | Oui | Toujours |
-| Board name | Info (texte) | Non | Toujours |
-| Numéro de série | Info (texte) | Non | Toujours |
-| Status du disque | Info (texte) | Oui | Toujours |
-| Info mise à jour Freebox Server | Info (texte) | Non | Toujours |
-| Type de Freebox | Info (texte) | Oui | Toujours |
-| Type de Wifi | Info (texte) | Non | Toujours |
-| langue de la Box<br>Choix Langue | Info (texte)<br>Action (liste) | Oui<br>Oui | Toujours |
-| Mode Standby disponible | Info (binaire) | Non | Si la box gère le mode de veille |
-| Etat Mode de veille<br>Mode de veille Planning On / Off | Info (binaire)<br>Action (bouton) | Non<br>Oui | Si la box gère le mode de veille |
-| Etat Type de mise en veille<br>Choix Type de mise en veille | Info (texte)<br>Action (liste) | Oui<br>Oui | Si la box gère le mode de veille |
-| Mode Veille Wifi | Info (binaire) | Non | Si la box gère l'Éco-WiFi |
-| Support USB3 | Info (texte) | Oui | Si la box donne l'état de l'USB3 |
-| Redémarrage | Action (bouton) | Oui | Toujours |
-| _nom_ | Info (numérique) | Oui | Une par sonde de température |
-| _nom_ | Info (numérique) | Oui | Une par ventilateur |
-| _nom_ | Info (numérique) | Oui | Une par capteur |
-| Slot _n°_ - _type_ | Info (binaire) | Non | Une par emplacement de carte d'extension |
-| Etat 4G<br>4G On / Off | Info (binaire)<br>Action (bouton) | Non<br>Oui | Si une carte 4G est présente |
-| Etat du réseau 4G | Info (texte) | Oui | Si une carte 4G est présente |
-| Etat de la radio 4G | Info (binaire) | Oui | Si une carte 4G est présente |
+| --- | :---: | :---: | --- |
+| Nom Freebox | Info (texte) | `Oui` | Toujours |
+| Mode Freebox | Info (texte) | `Oui` | Toujours |
+| Ip | Info (texte) | `Oui` | Toujours |
+| Freebox firmware version | Info (texte) | `Oui` | Toujours |
+| Mac | Info (texte) | `Non` | Toujours |
+| Modele de Freebox | Info (texte) | `Oui` | Toujours |
+| Allumée depuis | Info (texte) | `Oui` | Toujours |
+| Board name | Info (texte) | `Non` | Toujours |
+| Numéro de série | Info (texte) | `Non` | Toujours |
+| Status du disque | Info (texte) | `Oui` | Toujours |
+| Info mise à jour Freebox Server | Info (texte) | `Non` | Toujours |
+| Type de Freebox | Info (texte) | `Oui` | Toujours |
+| Type de Wifi | Info (texte) | `Non` | Toujours |
+| langue de la Box<br>Choix Langue | Info (texte)<br>Action (liste) | `Oui`<br>`Oui` | Toujours |
+| Mode Standby disponible | Info (binaire) | `Non` | Si la box gère le mode de veille |
+| Etat Mode de veille<br>Mode de veille Planning On / Off | Info (binaire)<br>Action (bouton) | `Non`<br>`Oui` | Si la box gère le mode de veille |
+| Etat Type de mise en veille<br>Choix Type de mise en veille | Info (texte)<br>Action (liste) | `Oui`<br>`Oui` | Si la box gère le mode de veille |
+| Mode Veille Wifi | Info (binaire) | `Non` | Si la box gère l'Éco-WiFi |
+| Support USB3 | Info (texte) | `Oui` | Si la box donne l'état de l'USB3 |
+| Redémarrage | Action (bouton) | `Oui` | Toujours |
+| _nom_ | Info (numérique) | `Oui` | Une par sonde de température |
+| _nom_ | Info (numérique) | `Oui` | Une par ventilateur |
+| _nom_ | Info (numérique) | `Oui` | Une par capteur |
+| Slot _n°_ - _type_ | Info (binaire) | `Non` | Une par emplacement de carte d'extension |
+| Etat 4G<br>4G On / Off | Info (binaire)<br>Action (bouton) | `Non`<br>`Oui` | Si une carte 4G est présente |
+| Etat du réseau 4G | Info (texte) | `Oui` | Si une carte 4G est présente |
+| Etat de la radio 4G | Info (binaire) | `Oui` | Si une carte 4G est présente |
 
 ### Téléchargements
 
@@ -320,26 +316,26 @@ Toujours créé.
 Box en mode routeur, et seulement si un disque est présent et actif.
 
 | Commande | Type | Visible | Création |
-| --- | --- | --- | --- |
-| Nb de tâche(s) | Info (numérique) | Oui | Toujours |
-| Nb de tâche(s) active | Info (numérique) | Oui | Toujours |
-| Nb de tâche(s) en extraction | Info (numérique) | Oui | Toujours |
-| Nb de tâche(s) en réparation | Info (numérique) | Oui | Toujours |
-| Nb de tâche(s) en vérification | Info (numérique) | Oui | Toujours |
-| Nb de tâche(s) en attente | Info (numérique) | Oui | Toujours |
-| Nb de tâche(s) en erreur | Info (numérique) | Oui | Toujours |
-| Nb de tâche(s) stoppée(s) | Info (numérique) | Oui | Toujours |
-| Nb de tâche(s) terminée(s) | Info (numérique) | Oui | Toujours |
-| Nb de flux RSS | Info (numérique) | Oui | Toujours |
-| Nb de flux RSS Non Lu | Info (numérique) | Oui | Toujours |
-| Etat connexion | Info (binaire) | Oui | Toujours |
-| Etat Planning | Info (binaire) | Oui | Toujours |
-| Téléchargement en cours | Info (numérique) | Oui | Toujours |
-| Vitesse réception | Info (numérique) | Oui | Toujours |
-| Vitesse émission | Info (numérique) | Oui | Toujours |
-| Mode Téléchargement<br>Choix Mode Téléchargement | Info (texte)<br>Action (liste) | Oui<br>Oui | Toujours |
-| Start Téléchargement | Action (bouton) | Oui | Toujours |
-| Stop Téléchargement | Action (bouton) | Oui | Toujours |
+| --- | :---: | :---: | --- |
+| Nb de tâche(s) | Info (numérique) | `Oui` | Toujours |
+| Nb de tâche(s) active | Info (numérique) | `Oui` | Toujours |
+| Nb de tâche(s) en extraction | Info (numérique) | `Oui` | Toujours |
+| Nb de tâche(s) en réparation | Info (numérique) | `Oui` | Toujours |
+| Nb de tâche(s) en vérification | Info (numérique) | `Oui` | Toujours |
+| Nb de tâche(s) en attente | Info (numérique) | `Oui` | Toujours |
+| Nb de tâche(s) en erreur | Info (numérique) | `Oui` | Toujours |
+| Nb de tâche(s) stoppée(s) | Info (numérique) | `Oui` | Toujours |
+| Nb de tâche(s) terminée(s) | Info (numérique) | `Oui` | Toujours |
+| Nb de flux RSS | Info (numérique) | `Oui` | Toujours |
+| Nb de flux RSS Non Lu | Info (numérique) | `Oui` | Toujours |
+| Etat connexion | Info (binaire) | `Oui` | Toujours |
+| Etat Planning | Info (binaire) | `Oui` | Toujours |
+| Téléchargement en cours | Info (numérique) | `Oui` | Toujours |
+| Vitesse réception | Info (numérique) | `Oui` | Toujours |
+| Vitesse émission | Info (numérique) | `Oui` | Toujours |
+| Mode Téléchargement<br>Choix Mode Téléchargement | Info (texte)<br>Action (liste) | `Oui`<br>`Oui` | Toujours |
+| Start Téléchargement | Action (bouton) | `Oui` | Toujours |
+| Stop Téléchargement | Action (bouton) | `Oui` | Toujours |
 
 ### Téléphone
 
@@ -348,24 +344,24 @@ Box en mode routeur, et seulement si un disque est présent et actif.
 Toujours créé. Les appels sont ceux des dernières 24h.
 
 | Commande | Type | Visible | Création |
-| --- | --- | --- | --- |
-| Nb Manqués | Info (numérique) | Oui | Toujours |
-| Liste Manqués | Info (texte) | Oui | Toujours |
-| Nb Reçus | Info (numérique) | Oui | Toujours |
-| Liste Reçus | Info (texte) | Oui | Toujours |
-| Nb Manqués (nouveau) | Info (numérique) | Non | Toujours |
-| Liste Manqués (nouveau) | Info (texte) | Non | Toujours |
-| Nb Reçus (nouveau) | Info (numérique) | Non | Toujours |
-| Liste Reçus (nouveau) | Info (texte) | Non | Toujours |
-| Nb Emis | Info (numérique) | Oui | Toujours |
-| Liste Emis | Info (texte) | Oui | Toujours |
-| Vider le journal d appels | Action (bouton) | Oui | Toujours |
-| Tout marquer comme lu | Action (bouton) | Oui | Toujours |
-| Nb de message vocal | Info (numérique) | Oui | Toujours |
-| Liste des messages vocaux | Info (texte) | Non | Toujours |
-| Liste des messages vocaux (nouveau) | Info (texte) | Non | Toujours |
-| Effacer tous les messages vocaux | Action (bouton) | Oui | Toujours |
-| Marquer tous les messages vocaux comme lu | Action (bouton) | Oui | Toujours |
+| --- | :---: | :---: | --- |
+| Nb Manqués | Info (numérique) | `Oui` | Toujours |
+| Liste Manqués | Info (texte) | `Oui` | Toujours |
+| Nb Reçus | Info (numérique) | `Oui` | Toujours |
+| Liste Reçus | Info (texte) | `Oui` | Toujours |
+| Nb Manqués (nouveau) | Info (numérique) | `Non` | Toujours |
+| Liste Manqués (nouveau) | Info (texte) | `Non` | Toujours |
+| Nb Reçus (nouveau) | Info (numérique) | `Non` | Toujours |
+| Liste Reçus (nouveau) | Info (texte) | `Non` | Toujours |
+| Nb Emis | Info (numérique) | `Oui` | Toujours |
+| Liste Emis | Info (texte) | `Oui` | Toujours |
+| Vider le journal d appels | Action (bouton) | `Oui` | Toujours |
+| Tout marquer comme lu | Action (bouton) | `Oui` | Toujours |
+| Nb de message vocal | Info (numérique) | `Oui` | Toujours |
+| Liste des messages vocaux | Info (texte) | `Non` | Toujours |
+| Liste des messages vocaux (nouveau) | Info (texte) | `Non` | Toujours |
+| Effacer tous les messages vocaux | Action (bouton) | `Oui` | Toujours |
+| Marquer tous les messages vocaux comme lu | Action (bouton) | `Oui` | Toujours |
 
 ### VM
 
@@ -374,31 +370,31 @@ Toujours créé. Les appels sont ceux des dernières 24h.
 Un équipement par VM, seulement si la box est compatible.
 
 | Commande | Type | Visible | Création |
-| --- | --- | --- | --- |
-| Status | Info (texte) | Oui | Toujours |
-| Start | Action (bouton) | Oui | Toujours |
-| Arrêt propre (ACPI) | Action (bouton) | Oui | Toujours |
-| Arrêt forcé | Action (bouton) | Oui | Toujours |
-| Redémarrer | Action (bouton) | Oui | Toujours |
-| CPU(s) | Info (numérique) | Oui | Toujours |
-| Mac | Info (texte) | Non | Toujours |
-| Mémoire | Info (numérique) | Oui | Toujours |
-| USB | Info (texte) | Oui | Toujours |
-| Ecran virtuel | Info (binaire) | Oui | Toujours |
-| Nom | Info (texte) | Non | Toujours |
-| Type de disque | Info (texte) | Non | Toujours |
-| OS | Info (texte) | Non | Toujours |
-| cloudinit_hostname | Info (texte) | Non | Toujours |
-| cloud-init_user-data | Info (texte) | Non | Toujours |
-| Adresse IP | Info (texte) | Oui | Toujours |
-| cloud-init | Info (binaire) | Non | Toujours |
-| Chemin du disque | Info (texte) | Non | Toujours |
-| Chemin du CD-ROM | Info (texte) | Non | Toujours |
-| Mémoire utilisée (VM) | Info (numérique) | Oui | Toujours |
-| Mémoire totale (VM) | Info (numérique) | Oui | Toujours |
-| vCPU utilisés (VM) | Info (numérique) | Oui | Toujours |
-| vCPU au total (VM) | Info (numérique) | Oui | Toujours |
-| USB utilisé par une VM | Info (binaire) | Non | Toujours |
+| --- | :---: | :---: | --- |
+| Status | Info (texte) | `Oui` | Toujours |
+| Start | Action (bouton) | `Oui` | Toujours |
+| Arrêt propre (ACPI) | Action (bouton) | `Oui` | Toujours |
+| Arrêt forcé | Action (bouton) | `Oui` | Toujours |
+| Redémarrer | Action (bouton) | `Oui` | Toujours |
+| CPU(s) | Info (numérique) | `Oui` | Toujours |
+| Mac | Info (texte) | `Non` | Toujours |
+| Mémoire | Info (numérique) | `Oui` | Toujours |
+| USB | Info (texte) | `Oui` | Toujours |
+| Ecran virtuel | Info (binaire) | `Oui` | Toujours |
+| Nom | Info (texte) | `Non` | Toujours |
+| Type de disque | Info (texte) | `Non` | Toujours |
+| OS | Info (texte) | `Non` | Toujours |
+| cloudinit_hostname | Info (texte) | `Non` | Toujours |
+| cloud-init_user-data | Info (texte) | `Non` | Toujours |
+| Adresse IP | Info (texte) | `Oui` | Toujours |
+| cloud-init | Info (binaire) | `Non` | Toujours |
+| Chemin du disque | Info (texte) | `Non` | Toujours |
+| Chemin du CD-ROM | Info (texte) | `Non` | Toujours |
+| Mémoire utilisée (VM) | Info (numérique) | `Oui` | Toujours |
+| Mémoire totale (VM) | Info (numérique) | `Oui` | Toujours |
+| vCPU utilisés (VM) | Info (numérique) | `Oui` | Toujours |
+| vCPU au total (VM) | Info (numérique) | `Oui` | Toujours |
+| USB utilisé par une VM | Info (binaire) | `Non` | Toujours |
 
 ### VPN Client
 
@@ -407,15 +403,15 @@ Un équipement par VM, seulement si la box est compatible.
 Créé en mode routeur, seulement si la box répond à l'API du client VPN. Connexion de la box à un VPN externe (réglage **Client VPN** de Freebox OS).
 
 | Commande | Type | Visible | Création |
-| --- | --- | --- | --- |
-| Client VPN activé | Info (binaire) | Oui | Toujours |
-| État de la connexion | Info (texte) | Oui | Toujours |
-| Configuration active | Info (texte) | Oui | Toujours |
-| Type de VPN | Info (texte) | Oui | Toujours |
-| Adresse IP VPN | Info (texte) | Oui | Toujours |
-| Débit descendant<br>Débit montant | Info (numérique, ko/s)<br>Info (numérique, ko/s) | Oui<br>Oui | Toujours |
-| Dernière connexion | Info (texte) | Oui | Toujours |
-| Dernière erreur | Info (texte) | Oui | Toujours |
+| --- | :---: | :---: | --- |
+| Client VPN activé | Info (binaire) | `Oui` | Toujours |
+| État de la connexion | Info (texte) | `Oui` | Toujours |
+| Configuration active | Info (texte) | `Oui` | Toujours |
+| Type de VPN | Info (texte) | `Oui` | Toujours |
+| Adresse IP VPN | Info (texte) | `Oui` | Toujours |
+| Débit descendant<br>Débit montant | Info (numérique, ko/s)<br>Info (numérique, ko/s) | `Oui`<br>`Oui` | Toujours |
+| Dernière connexion | Info (texte) | `Oui` | Toujours |
+| Dernière erreur | Info (texte) | `Oui` | Toujours |
 
 **État de la connexion** et **Dernière erreur** contiennent le code de la box (par exemple `up`, `down`, `authentication_failed`), utilisable dans les scénarios ; le widget les affiche traduits.
 
@@ -428,10 +424,10 @@ Créé en mode routeur, seulement si la box répond à l'API du client VPN. Conn
 Créé en mode routeur, seulement si la box répond à l'API du serveur VPN (réglage **Serveur VPN** de Freebox OS).
 
 | Commande | Type | Visible | Création |
-| --- | --- | --- | --- |
-| Connexions VPN | Info (numérique) | Oui | Toujours |
-| Utilisateurs connectés | Info (texte) | Oui | Toujours |
-| État _serveur_<br>Connexions _serveur_ | Info (texte)<br>Info (numérique) | Oui<br>Oui | Pour chaque serveur de la box : OpenVPN (routé), OpenVPN (bridge), WireGuard, PPTP, IPsec |
+| --- | :---: | :---: | --- |
+| Connexions VPN | Info (numérique) | `Oui` | Toujours |
+| Utilisateurs connectés | Info (texte) | `Oui` | Toujours |
+| État _serveur_<br>Connexions _serveur_ | Info (texte)<br>Info (numérique) | `Oui`<br>`Oui` | Pour chaque serveur de la box : OpenVPN (routé), OpenVPN (bridge), WireGuard, PPTP, IPsec |
 
 - **Connexions VPN** : nombre de connexions authentifiées, tous serveurs confondus
 - **Utilisateurs connectés** : une ligne par connexion, par exemple `jean - WireGuard (203.0.113.5 → 192.168.27.65)` (utilisateur, serveur, IP d'origine, IP attribuée)
@@ -446,20 +442,20 @@ Créé en mode routeur, seulement si la box répond à l'API du serveur VPN (ré
 Box en mode routeur.
 
 | Commande | Type | Visible | Création |
-| --- | --- | --- | --- |
-| Etat Wifi<br>Wifi On / Off | Info (binaire)<br>Action (bouton) | Non<br>Oui | Toujours |
-| Redémarrer le Wifi | Action (bouton) | Oui | Toujours |
-| Etat Planning<br>Wifi Planning On / Off | Info (binaire)<br>Action (bouton) | Non<br>Oui | Si la box ne gère pas le mode de veille (ancien planning Wifi) |
-| Etat WPS<br>Wifi Session WPS (toutes les sessions) Off | Info (binaire)<br>Action (bouton) | Non<br>Oui | Toujours |
-| Liste Mac Blanche | Info (texte) | Oui | Toujours |
-| Liste MAC Noire | Info (texte) | Oui | Toujours |
-| Etat Mode filtrage MAC<br>Choix Mode filtrage MAC | Info (texte)<br>Action (liste) | Oui<br>Oui | Toujours |
-| Support Mode Éco-WiFi | Info (binaire) | Non | Si la box gère l'Éco-WiFi |
-| Etat Mode Éco-WiFi<br>Mode Éco-WiFi On / Off | Info (binaire)<br>Action (bouton) | Non<br>Oui | Si la box gère l'Éco-WiFi |
-| Etat Mode Steering Wifi<br>Choix Mode Steering Wifi | Info (numérique)<br>Action (liste) | Non<br>Oui | API Freebox v16 et plus |
-| Etat Wifi _nom_ | Info (texte) | Non | Une par carte Wifi |
-| Liste appareils connectés sur le Wifi _nom_ | Info (texte) | Non | Une par carte Wifi |
-| Wifi Session WPS (_nom du réseau_) On | Action (bouton) | Oui | Une par réseau Wifi |
+| --- | :---: | :---: | --- |
+| Etat Wifi<br>Wifi On / Off | Info (binaire)<br>Action (bouton) | `Non`<br>`Oui` | Toujours |
+| Redémarrer le Wifi | Action (bouton) | `Oui` | Toujours |
+| Etat Planning<br>Wifi Planning On / Off | Info (binaire)<br>Action (bouton) | `Non`<br>`Oui` | Si la box ne gère pas le mode de veille (ancien planning Wifi) |
+| Etat WPS<br>Wifi Session WPS (toutes les sessions) Off | Info (binaire)<br>Action (bouton) | `Non`<br>`Oui` | Toujours |
+| Liste Mac Blanche | Info (texte) | `Oui` | Toujours |
+| Liste MAC Noire | Info (texte) | `Oui` | Toujours |
+| Etat Mode filtrage MAC<br>Choix Mode filtrage MAC | Info (texte)<br>Action (liste) | `Oui`<br>`Oui` | Toujours |
+| Support Mode Éco-WiFi | Info (binaire) | `Non` | Si la box gère l'Éco-WiFi |
+| Etat Mode Éco-WiFi<br>Mode Éco-WiFi On / Off | Info (binaire)<br>Action (bouton) | `Non`<br>`Oui` | Si la box gère l'Éco-WiFi |
+| Etat Mode Steering Wifi<br>Choix Mode Steering Wifi | Info (numérique)<br>Action (liste) | `Non`<br>`Oui` | API Freebox v16 et plus |
+| Etat Wifi _nom_ | Info (texte) | `Non` | Une par carte Wifi |
+| Liste appareils connectés sur le Wifi _nom_ | Info (texte) | `Non` | Une par carte Wifi |
+| Wifi Session WPS (_nom du réseau_) On | Action (bouton) | `Oui` | Une par réseau Wifi |
 
 ### Recherche des nouvelles commandes
 
@@ -480,13 +476,13 @@ Cliquer sur le bouton **Scan - Contrôle parental**, le plugin va créer les dif
 Un équipement est créé par profil, avec les commandes suivantes :
 
 | Commande | Type | Visible | Création |
-| --- | --- | --- | --- |
-| Etat<br>Autoriser / Bloquer<br>Autoriser-Bloquer Temporairement | Info (texte)<br>Action (bouton)<br>Action (liste) | Oui<br>Oui<br>Oui | Toujours |
-| Vacances associées au profil | Info (texte) | Oui | Toujours |
-| Appareils associées au profil | Info (texte) | Oui | Toujours |
-| Pauses planifiées | Info (texte) | Oui | Toujours |
-| Fin du mode temporaire | Info (numérique) | Oui | Toujours |
-| Icône du profil | Action (liste) | Oui | Toujours |
+| --- | :---: | :---: | --- |
+| Etat<br>Autoriser / Bloquer<br>Autoriser-Bloquer Temporairement | Info (texte)<br>Action (bouton)<br>Action (liste) | `Oui`<br>`Oui`<br>`Oui` | Toujours |
+| Vacances associées au profil | Info (texte) | `Oui` | Toujours |
+| Appareils associées au profil | Info (texte) | `Oui` | Toujours |
+| Pauses planifiées | Info (texte) | `Oui` | Toujours |
+| Fin du mode temporaire | Info (numérique) | `Oui` | Toujours |
+| Icône du profil | Action (liste) | `Oui` | Toujours |
 
 ### Le widget des appareils connectés
 

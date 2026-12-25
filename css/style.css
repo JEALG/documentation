@@ -557,3 +557,40 @@ pre {
 	border-top-left-radius: 0px !important;
 	border-top-right-radius: 0px !important;
 }
+
+/* Tableaux de la documentation : en-tête en gras souligné, lignes alternées grises, cellules centrées verticalement,
+   valeurs courtes en police à chasse fixe (`Oui`, `Non`) sans fond */
+#div_content table {
+	border-collapse: collapse;
+	width: 100%;
+	margin: 10px 0 25px 0;
+}
+
+#div_content table th {
+	font-weight: 700;
+	padding: 12px 10px;
+	border-bottom: 1px solid rgba(0, 0, 0, .15);
+	vertical-align: bottom;
+}
+
+#div_content table tr {
+	border-bottom: none;
+}
+
+#div_content table td {
+	padding: 14px 10px;
+	line-height: 1.6;
+	vertical-align: middle;
+}
+
+#div_content table tbody tr:nth-child(odd) {
+	background-color: rgba(0, 0, 0, .05);
+}
+
+#div_content table td code {
+	background: none;
+	padding: 0;
+	color: inherit;
+	font-family: "Roboto Mono", Menlo, Consolas, monospace;
+	font-size: .95em;
+}

@@ -35,7 +35,7 @@ Cliquer sur **Suivant** pour commencer.
 
 ### Étape 2 : Réglages
 
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_02_reglage.png" alt="Réglages" width="600" /></p>
+<div style="display:flex;flex-wrap:wrap;gap:15px;align-items:flex-start"><figure style="flex:1 1 300px;margin:0;text-align:center"><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_02_reglage.png" alt="Réglages" style="width:100%" /><figcaption><i>&nbsp;</i></figcaption></figure><figure style="flex:1 1 300px;margin:0;text-align:center"><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_02_reglage_debug.png" alt="Réglages en mode debug" style="width:100%" /><figcaption><i>Log du plugin en mode Debug</i></figcaption></figure></div>
 
 - **IP Freebox** : adresse de connexion de la Freebox _(par défaut : mafreebox.freebox.fr)_.
 - **Nom de l'équipement connecté** : le nom de Jeedom, non modifiable ici.
@@ -44,9 +44,7 @@ Cliquer sur **Suivant** pour commencer.
 - **Créer l'équipement Air Média** : si la case est cochée, l'équipement Air Média est créé lors de la recherche des équipements _(par défaut : non cochée)_.
   > Le fonctionnement d'AirMedia est vraiment aléatoire : il dépend du player, et beaucoup refusent l'envoi de la Freebox (en particulier les appareils Apple). Voir la [FAQ]({{site.baseurl}}/plugin-freebox_os/fr_FR/faq).
 
-Quand le log du plugin est en mode **Debug**, deux champs supplémentaires s'affichent :
-
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_02_reglage_debug.png" alt="Réglages en mode debug" width="600" /></p>
+Quand le log du plugin est en mode **Debug** (image de droite), deux champs supplémentaires s'affichent :
 
 - **Nom de l'application Freebox serveur** : nom de l'application déclarée sur la Freebox _(par défaut : Plugin Freebox OS)_.
 - **Id de l'application Freebox serveur** : identifiant de cette application _(par défaut : plugin.freebox.jeedom)_.
@@ -196,31 +194,41 @@ Une fois la recherche terminée, la carte devient grise et la barre de progressi
 
 ### Étape 8 : Fin
 
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_08_fin_securite_actif.png" alt="Appairage terminé, connexion sécurisée" width="600" /></p>
+<div style="display:flex;flex-wrap:wrap;gap:15px;align-items:flex-start"><figure style="flex:1 1 300px;margin:0;text-align:center"><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_08_fin_securite_actif.png" alt="Appairage terminé, connexion sécurisée" style="width:100%" /><figcaption><i>Connexion sécurisée (HTTPS)</i></figcaption></figure><figure style="flex:1 1 300px;margin:0;text-align:center"><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_08_fin.png" alt="Appairage terminé, connexion non sécurisée" style="width:100%" /><figcaption><i>Connexion non sécurisée (HTTP)</i></figcaption></figure></div>
 
-L'appairage est terminé : la Freebox et Jeedom sont reliés par des signes =, avec au milieu le cadenas de la connexion : fermé en HTTPS (ci-dessus), ouvert en HTTP (ci-dessous). Cliquer sur **Fermer** pour fermer la fenêtre. Le démon du plugin démarre automatiquement si sa gestion automatique est activée.
-
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_08_fin.png" alt="Appairage terminé, connexion non sécurisée" width="600" /></p>
+L'appairage est terminé : la Freebox et Jeedom sont reliés par des signes =, avec au milieu le cadenas de la connexion : fermé en HTTPS, ouvert en HTTP. Cliquer sur **Fermer** pour fermer la fenêtre. Le démon du plugin démarre automatiquement si sa gestion automatique est activée.
 
 ### Problème d'appairage
 
 En cas de problème, passer le log du plugin en mode **Debug** et fournir le log **Freebox_OS** sur le forum. Chaque étape de l'assistant y est indiquée :
 
 ```
-0000|[2024-10-11 18:53:49] INFO  ──────────▶︎ Étape : setting
-0001|[2024-10-11 18:53:49] INFO  ───▶︎ IP : mafreebox.freebox.fr
-0002|[2024-10-11 18:53:49] INFO  ───▶︎ Nom API : Plugin Freebox OS
-0003|[2024-10-11 18:53:49] INFO  ───▶︎ Id API : plugin.freebox.jeedom
-0004|[2024-10-11 18:53:49] INFO  ───▶︎ Nom de votre Jeedom : JAG Jeedom-VM2
-0005|[2024-10-11 18:53:49] INFO  ───▶︎ Objet par défaut : 13
-0006|[2024-10-11 18:53:49] INFO  ───▶︎ Version API Freebox : v12
-0007|[2024-10-11 18:53:51] INFO  ──────────▶︎ Étape : authentification
-0008|[2024-10-11 18:53:53] INFO  ──────────▶︎ Étape : rights
-0013|[2024-10-11 18:53:57] INFO  ───▶︎ Les droits sont OK
-0014|[2024-10-11 18:53:58] INFO  ──────────▶︎ Étape : room
-0016|[2024-10-11 18:53:58] INFO  ───▶︎ Compatibilité avec la partie domotique : NOK
-0017|[2024-10-11 18:53:58] INFO  ──────────▶︎ Étape : scan
-0018|[2024-10-11 18:53:59] INFO  ──────────▶︎ Étape : end
+0000|[2026-12-25 12:48:04] INFO  ──────────▶︎ Étape : setting
+0001|[2026-12-25 12:48:04] INFO  ───▶︎ IP : mafreebox.freebox.fr
+0002|[2026-12-25 12:48:04] INFO  ───▶︎ Nom API : Plugin Freebox OS
+0003|[2026-12-25 12:48:04] INFO  ───▶︎ Id API : plugin.freebox.jeedom
+0004|[2026-12-25 12:48:04] INFO  ───▶︎ Nom de votre Jeedom : JAG Jeedom-VM2
+0005|[2026-12-25 12:48:04] INFO  ───▶︎ Objet par défaut : 16
+0006|[2026-12-25 12:48:04] INFO  ───▶︎ Création de l'équipement Air Média : OK
+0007|[2026-12-25 12:48:04] INFO  ───▶︎ Version API Freebox : v16
+0008|[2026-12-25 12:48:05] INFO  ──────────▶︎ Étape : security
+0009|[2026-12-25 12:48:05] DEBUG  [HTTPS] GET https://mafreebox.freebox.fr/api_version ───▶︎ HTTP 200 (10 ms)
+0010|[2026-12-25 12:48:05] INFO  ───▶︎ Connexion sécurisée : OK
+0011|[2026-12-25 12:48:05] INFO  ───▶︎ Test de la connexion sécurisée : OK
+0012|[2026-12-25 12:48:05] INFO  ──────────▶︎ Étape : authentification
+0013|[2026-12-25 12:48:06] INFO  ──────────▶︎ Étape : rights
+0014|[2026-12-25 12:48:06] DEBUG  OK  [Freebox Password]
+0015|[2026-12-25 12:48:06] DEBUG  [get Freebox Open Session Data] : 
+0016|[2026-12-25 12:48:06] INFO  ───▶︎ Les droits sont OK
+0017|[2026-12-25 12:48:07] INFO  ──────────▶︎ Étape : room
+0018|[2026-12-25 12:48:07] INFO  ┌── Recherche des équipements (box) : détails dans le log Freebox_OS_EQ
+0019|[2026-12-25 12:48:07] INFO  ───▶︎ Cron Global Titles ACTIVATION : NOK
+0020|[2026-12-25 12:48:07] INFO  └── Fin de la recherche des équipements (box)
+0021|[2026-12-25 12:48:07] INFO  ┌── Recherche des équipements domotique (Tiles_group) : détails dans le log Freebox_OS_Tiles
+0022|[2026-12-25 12:48:07] INFO  └── Fin de la recherche des équipements domotique (Tiles_group)
+0023|[2026-12-25 12:48:07] INFO  ───▶︎ Compatibilité avec la partie domotique : OK
+0024|[2026-12-25 12:48:08] INFO  ──────────▶︎ Étape : scan
+0025|[2026-12-25 12:48:08] INFO  ──────────▶︎ Étape : end
 ```
 
 <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/debug_log.png" alt="Activation du log en debug" width="600" /></p>
