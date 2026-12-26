@@ -207,7 +207,7 @@ Chaque équipement est affiché avec le widget du plugin (Dashboard et mobile). 
 
 L'apparence du widget est définie dans le fichier `plugins/rosee/desktop/css/meteo_widget.css` (fichier identique dans les 3 plugins).
 
-Classes du widget et exemples de personnalisation : [Documentation CSS BETA]({{site.baseurl}}/plugin-rosee/beta/fr_FR/css)
+Classes du widget et exemples de personnalisation : [Documentation CSS]({{site.baseurl}}/plugin-rosee/fr_FR/css)
 
 ## Fréquence des calculs
 

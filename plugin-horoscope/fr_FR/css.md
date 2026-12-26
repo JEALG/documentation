@@ -2,7 +2,7 @@
 
 <img src="{{site.baseurl}}/plugin-horoscope/{{site.img}}/horoscope_icon.png" class="pluginLogo" width="100" />
 
-## Documentation CSS BETA
+## Documentation CSS
 
 L'apparence du widget est définie dans le fichier `plugins/horoscope/desktop/css/horoscope_widget.css`.
 
@@ -30,6 +30,12 @@ Toutes les classes du widget commencent par `hrw-`.
 | `hrw-moon-phase`, `hrw-moon-sign`, `hrw-moon-next`, `hrw-moon-meaning` | Lune : phase, signe et partie éclairée, prochaines lunes, signification |
 | `hrw-planet` | Planète du jour |
 | `hrw-source` | Sources (liens vers les sites) |
+
+La taille de l'image du signe (`hrw-art`) suit la largeur de la tuile (unités `cqw` : le contenu du widget, classe `hrw-body`, est un conteneur CSS). Exemple pour la fixer :
+
+```css
+.hrw-widget .hrw-art { width: 70px; height: 70px; }
+```
 
 Les couleurs de l'élément sont les variables `--hrw-c1` et `--hrw-c2`.
 

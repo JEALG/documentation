@@ -82,7 +82,7 @@ Le widget est utilisé quand la case "Template de widget" est cochée dans la co
 
 L'apparence du widget est définie dans le fichier `plugins/horoscope/desktop/css/horoscope_widget.css`.
 
-Classes du widget et exemples de personnalisation : [Documentation CSS BETA]({{site.baseurl}}/plugin-horoscope/beta/fr_FR/css)
+Classes du widget et exemples de personnalisation : [Documentation CSS]({{site.baseurl}}/plugin-horoscope/fr_FR/css)
 
 ## Chance du jour
 

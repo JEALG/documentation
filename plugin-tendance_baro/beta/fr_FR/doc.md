@@ -79,7 +79,7 @@ Chaque équipement est affiché avec le widget du plugin (Dashboard et mobile). 
 
 L'apparence du widget est définie dans le fichier `plugins/baro/desktop/css/meteo_widget.css` (fichier identique dans les 3 plugins).
 
-Classes du widget et exemples de personnalisation : [Documentation CSS BETA]({{site.baseurl}}/plugin-tendance_baro/beta/fr_FR/css)
+Classes du widget et exemples de personnalisation : [Documentation CSS]({{site.baseurl}}/plugin-tendance_baro/fr_FR/css)
 
 ## Fréquence des calculs
 

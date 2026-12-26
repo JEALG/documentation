@@ -12,6 +12,7 @@
 
 ### 26/12/2026
 
+- Widget : taille de l'icône (ou de l'image) et de la valeur principale adaptée à la largeur de la tuile
 - Nouvelle icône du plugin
 - Chance du jour pour tous les équipements (freehoroscopeapi.com) : nombres de chance et couleur de chance (nom traduit et code couleur), affichés dans le widget
 - Lune et planète du jour pour tous les équipements (astroway.info) : phase, partie éclairée, signe de la Lune, prochaines pleine et nouvelle lunes, signification, planète du jour ; une seule demande par jour pour tous les équipements ; affichées dans le widget avec le dessin de la Lune

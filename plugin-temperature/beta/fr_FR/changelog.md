@@ -12,6 +12,8 @@
 
 ### 26/12/2026
 
+- Widget : taille de l'icône (ou de l'image) et de la valeur principale adaptée à la largeur de la tuile
+- Widget : images animées dans l'en-tête (rosée, givre, rosée + givre, humidité absolue, température ressentie) et flèches de tendance animées, en version claire et sombre selon le thème de Jeedom
 - Nouvelle icône du plugin
 - Nouveau widget universel de l'équipement (Dashboard et mobile) : mesures choisies dans la configuration, résultats des calculs, statistiques et historique des commandes historisées (option "Template de widget" de la configuration avancée de l'équipement)
 - Nouveau paramètre facultatif "Direction du Vent", utilisé uniquement par le widget (boussole)
