@@ -66,10 +66,6 @@ Une commande existante n'est jamais modifiée par le plugin : vos réglages (nom
 | URL du site Horoscope | url | Non | Toutes : adresse de la demande au site |
 | Rafraichir | refresh | Oui | Toutes : mise à jour immédiate |
 
-Un widget est appliqué automatiquement sur la commande **Signe du zodiaque** : image du signe, avec une version pour le thème clair et une pour le thème sombre de Jeedom. La couleur dépend de l'élément du signe : feu (orange : Bélier, Lion, Sagittaire), terre (vert : Taureau, Vierge, Capricorne), air (violet : Gémeaux, Balance, Verseau), eau (bleu : Cancer, Scorpion, Poissons).
-
-> <img src="{{site.baseurl}}/plugin-horoscope/{{site.img}}/horoscope_dashboard.png" alt="Dashboard" width="350" />
-
 ## Widget de l'équipement
 
 Chaque équipement est affiché avec le widget du plugin (Dashboard et mobile), aux couleurs de l'élément du signe :
@@ -111,31 +107,3 @@ Pour tous les équipements, le plugin récupère aussi la Lune du jour (phase, p
 ## Crédits
 
 Données horoscope, chance du jour, Lune et planète du jour : <a href="https://freehoroscopeapi.com">Powered by FreeHoroscopeAPI</a> et <a href="https://api.astroway.info">Powered by astroway.api</a> ([Astroway](https://astroway.info)). Traductions : [MyMemory](https://mymemory.translated.net).
-
-## Compteur et limites des requêtes
-
-Par sécurité, le plugin compte ses requêtes vers chaque site (variable `requestCount` de la configuration du plugin) : requêtes de l'heure en cours, du jour en cours, total depuis l'installation, et caractères envoyés à la traduction dans la journée. Au-delà des limites ci-dessous, inférieures à celles des sites, le plugin n'envoie plus de requête vers ce site jusqu'à l'heure ou au jour suivant.
-
-| Site | Par heure | Par jour | Limite du site |
-| :--- | :-------: | :------: | :------------- |
-| Astroway | 25 | 300 | 30 requêtes par heure (adresses publiques sans clé) |
-| Freehoroscopeapi | 100 | 500 | Pas de limite (protection contre une boucle) |
-| MyMemory (traduction) | 100 | 300, et 4 900 caractères | Environ 5 000 caractères par jour (quota gratuit) |
-
-- Chaque requête ajoute au log du plugin (niveau debug) une ligne avec le compteur, par exemple : `Requêtes Astroway : heure 3/25, jour 12/300`.
-- Limite atteinte : l'erreur "Limite de sécurité des requêtes atteinte" est ajoutée au log avec le compteur. Pour l'horoscope, l'erreur est affichée comme celle d'un site indisponible ; pour la traduction, le texte anglais est conservé ; pour la chance du jour, la Lune et la planète du jour, un avertissement est ajouté au log. Les commandes gardent leur dernière valeur.
-- Les compteurs sont ajoutés aux informations d'une demande d'aide sur le forum (Community).
-- Heure et jour : heure de Jeedom.
-- Quotas dans la page de l'équipement, sous l'image : uniquement pour les sites du type sélectionné, avec le lien vers le site comme sur le widget, leur usage et des barres heure et jour (et caractères pour MyMemory). Barre verte, orange à partir de 75 %, rouge à 100 %. Les compteurs sont communs à tous les équipements ; les valeurs sont celles de l'ouverture de la page.
-
-| Type de l'équipement | Sites affichés |
-| :--- | :--- |
-| Astroway | Astroway (horoscope, Lune, planète du jour) |
-| Freehoroscope | Freehoroscopeapi (horoscope, chance du jour), MyMemory (traduction) |
-
-## Mise à jour et erreurs
-
-- Nombre de requêtes limité : la réponse d'un site est gardée 15 minutes (plusieurs équipements du même signe et du même type, sauvegardes rapprochées), la chance du jour jusqu'à minuit (heure UTC), la Lune et la planète du jour pour la journée. Une erreur n'est jamais gardée : la mise à jour suivante interroge de nouveau le site.
-- Seuls les équipements actifs sont mis à jour, à l'heure de leur auto-actualisation ; l'erreur d'un équipement n'empêche pas la mise à jour des suivants.
-- Si le site ne répond pas (site indisponible, quota atteint...), l'erreur est ajoutée au log du plugin, et affichée à la sauvegarde de l'équipement ou au clic sur Rafraichir. Les commandes gardent leur dernière valeur.
-- Pour une demande d'aide sur le forum (Community), le plugin ajoute le détail des équipements (signe, source et type, langue, auto-actualisation), le compteur des requêtes et son niveau de log.
