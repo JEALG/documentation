@@ -10,6 +10,22 @@
 
 ## 2026
 
+### 26/12/2026
+
+- Optimisation des calculs (humidité absolue, point de rosée, point de givrage, tendance, température ressentie)
+- Optimisation des logs
+- Nouvelles icônes du widget Tendance, adaptées aux thèmes clair et sombre
+- Nouveau widget universel de l'équipement (Dashboard et mobile) : mesures choisies dans la configuration, résultats des calculs, icône de la tendance, statistiques et historique des commandes historisées (option "Template de widget" de la configuration avancée de l'équipement)
+- Température ressentie : nouveau paramètre facultatif "Direction du Vent", utilisé uniquement par le widget (boussole)
+- Nouvelle option "Recopier les données des paramètres dans les commandes" (Température, Humidité Relative, Pression Atmosphérique, Vitesse du Vent) : désactivée par défaut pour les nouveaux équipements, activée à la mise à jour pour les équipements qui ont déjà ces commandes
+- Création des commandes à partir d'un fichier de description (core/config/json/cmd/rosee.json)
+- Tendance numérique : historisée à la création, avec la case "Afficher les statistiques" cochée
+- Correction : erreur si une commande source (température, humidité, pression, vent) ne renvoie pas un nombre
+- Correction : un équipement en erreur n'empêche plus la mise à jour des autres équipements par le cron
+- Correction : contrôle des commandes orphelines (température, humidité, pression, vent de l'équipement)
+- Correction : la mise à jour du plugin crée les nouvelles commandes des équipements
+- Correction : l'alerte historique de la pression ne concerne plus que la tendance
+
 ### 19/12/2026
 
 - Configuration Clef API : Désactivation et accès restreint

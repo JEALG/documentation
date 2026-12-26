@@ -14,6 +14,10 @@
 
 ## 2026
 
+### 26/12/2026
+
+- Téléchargement des METAR et TAF avec la fonction HTTP du core Jeedom (com_http) ; une station inconnue (erreur HTTP) est maintenant signalée comme une erreur de téléchargement
+
 ### 19/12/2026
 
 - Configuration Clef API : Désactivation et accès restreint

@@ -4,17 +4,17 @@
 
 ## Documentation CSS
 
-Tous les styles du plugin sont regroupés dans un seul fichier : **`plugins/Freebox_OS/desktop/css/Freebox_OS.css`**.
+Les styles du plugin sont regroupés dans deux fichiers :
 
-Ce fichier est utilisé par :
-
-- le **widget dédié** des équipements (Dashboard et mobile), quand la case **Template de widget** est cochée dans la configuration avancée de l'équipement ;
-- la **tuile d'un appareil réseau** (équipements Gestion réseau / Wifi invité) ;
-- les fenêtres **Outil réseau**, **Planning** (Wifi, téléchargements) et **Pauses planifiées** (contrôle parental).
+- **`plugins/Freebox_OS/desktop/css/Freebox_OS.css`** : styles communs, utilisés par :
+  - le **widget dédié** des équipements (Dashboard et mobile), quand la case **Template de widget** est cochée dans la configuration avancée de l'équipement ;
+  - la **tuile d'un appareil réseau** (équipements Appareils connectés / Wifi invité) ;
+  - les fenêtres **Outil réseau**, **Planning** (Wifi, téléchargements, LED, mode de veille), **Pauses planifiées** (contrôle parental) et **AirMedia** ;
+- **`plugins/Freebox_OS/desktop/css/Freebox_OS_remote.css`** : télécommande du player, chargé seulement quand le widget en affiche une.
 
 > **Important**
 >
-> Ce fichier est remplacé à chaque mise à jour du plugin : ne le modifiez pas directement, vos changements seraient perdus.
+> Ces fichiers sont remplacés à chaque mise à jour du plugin : ne le modifiez pas directement, vos changements seraient perdus.
 >
 > Mettez vos propres règles dans la personnalisation avancée de Jeedom : **Réglages → Système → Personnalisation avancée**, onglet CSS (voir la [documentation Jeedom de la personnalisation avancée](https://doc.jeedom.com/core/4.6/fr_FR/custom)). Elles sont conservées lors des mises à jour. Si une règle n'est pas prise en compte, ajoutez `!important` à la fin de la valeur.
 
@@ -45,64 +45,94 @@ Le widget est construit à partir de la classe **`fbx-widget`** (et **`fbx-mobil
 | --- | --- | --- |
 | Corps | `fbx-body` | En-tête puis parties empilées |
 | En-tête | `fbx-head` | Icône ou image, titre, sous-titre et badge d'état |
+| Choix de l'image | `fbx-pick` | Grille d'images sous l'en-tête (ex. image du profil du contrôle parental) ; `fbx-on` = image en cours (entourée de vert) |
 | Texte secondaire | `fbx-muted` | Sous-titre, titre de partie |
 | Partie | `fbx-section` | Groupe de lignes ; `fbx-sep` ajoute le trait de séparation |
 | Titre de partie | `fbx-title` | Titre à gauche, boutons d'outil (`fbx-tool`) à droite, ex. le calendrier |
 | Bouton d'outil planning | `fbx-planning` | Icône bleue du bouton qui ouvre un planning (Wifi, pauses du contrôle parental) |
 | Ligne d'info | `fbx-info` | Libellé à gauche, valeur à droite |
+| Statistiques | `fbx-stats` | Min \| moyenne \| max, en petit à gauche de la valeur (option "Afficher les statistiques" de la commande) |
+| Tendance | `fbx-trend` | Flèche de tendance après les statistiques (monte, descend ou stable) |
 | Valeur en alerte | `fbx-alert` | Valeur affichée en rouge |
+| Donnée masquée | `fbx-secret` | Donnée sensible (nom du réseau Wifi, adresses IP) : 3 premiers caractères puis `*`, oeil du titre de la partie pour l'afficher |
 | Barre | `fbx-bar` | Barre sous une ligne (débits, disques) ; `fbx-up` = bleu, `fbx-warn` = orange, `fbx-full` = rouge |
 | Interrupteur | `fbx-switch` | Libellé à gauche, bascule à droite : icône `fa-toggle-on` (verte, `icon_green`) si activé, `fa-toggle-off` (grise) si désactivé |
 | Ligne avec contrôle | `fbx-line` | Liste de choix ou curseur à droite |
 | Drapeau de la langue | `fbx-langflag` | Drapeau de la langue choisie devant la liste "Langue" (Système) : image `img` |
+| Liste bloquée | `fbx-locked` | Liste de choix désactivée par un autre réglage : libellé estompé |
 | Curseur | `fbx-slider` | Piste fine, partie remplie en vert, valeur à droite |
 | Boutons | `fbx-buttons` | Boutons côte à côte (`fbx-vertical` : l'un sous l'autre) |
 | Bouton vert | `fbx-start`, `fbx-apply` | Démarrer, appliquer |
 | Bouton Arrêter | `fbx-danger` | Fond rouge Jeedom, texte blanc : arrêter (VM, téléchargements, session WPS), vider le journal d'appels, effacer tous les messages vocaux |
 | Bouton Bloquer | `fbx-block` | Mêmes couleurs que Arrêter : bloquer (contrôle parental) |
 | Bouton orange | `fbx-warning` | Fond orange Jeedom, texte blanc : redémarrer (Freebox, VM) |
-| Liste dépliable | `fbx-group`, `fbx-list` | Ligne de titre cliquable puis éléments ; `fbx-new` = élément nouveau (en gras) |
+| Liste dépliable | `fbx-group`, `fbx-list` | Ligne de titre cliquable puis éléments ; `fbx-open` = liste dépliée, `fbx-empty` = liste vide (rien à déplier), `fbx-new` = élément nouveau (en gras) |
+| Flèche | `fbx-arrow` | Petite flèche après le libellé d'une liste dépliable ou d'une partie repliée |
 | Icône d'élément | `fbx-flag` | Coche verte (`fbx-ok`) ou croix rouge devant un élément (pauses planifiées) |
 | Écran de la télécommande | `fbx-screen` | Player : numéro et nom de la chaîne au-dessus des touches ; `fbx-typing` = chiffres en cours de saisie (en vert, plus grands) |
 | Touches | `fbx-keys` | Player : grille de touches de la télécommande (chaînes, chiffres, volume, lecture), nombre de colonnes donné par la variable `--fbx-cols` ; `fbx-key-empty` = case vide |
 | Touche active | `fbx-on` | Touche à deux états activée (mute) : icône en rouge |
 | En attente | `fbx-wait` | Commande envoyée, en attente de la réponse de la Freebox |
+| Bouton grisé | `fbx-off` | Bouton désactivé selon l'état (ex. VM) : pas de changement de couleur au survol |
 
-## La tuile d'un appareil réseau
+### La télécommande du player
 
-| Élément | Classe | Description |
-| --- | --- | --- |
-| Tuile | `fbxNet-tile` | Un appareil ; `fbxNet-on` = connecté (bordure verte), `fbxNet-off` = déconnecté (icône estompée) |
-| Carte | `fbxNet-card` | Carré arrondi contenant l'icône, le nom et l'adresse IP |
-| Icône | `fbxNet-iconBox` | Image de la Freebox, ou `fbxNet-fallback` si la box n'en a pas pour ce type |
-| Nom | `fbxNet-name` | Deux lignes au plus |
-| Adresse IP | `fbxNet-ip` | En italique, sous le nom |
-| Clic | `fbxNet-click` | Dashboard : ouvre la fenêtre Outil réseau |
-| Catégorie | `fbxNet-cat-…` | Catégorie de l'appareil donnée par la Freebox, voir le tableau ci-dessous |
-
-Chaque tuile porte une classe avec la catégorie de l'appareil :
-
-| Classe | Catégorie | Types d'appareils |
-| --- | --- | --- |
-| `fbxNet-cat-personal_device` | Ordinateurs et appareils mobiles | Ordinateur, Laptop, Smartphone, Tablette, Montre connectée |
-| `fbxNet-cat-multimedia` | Multimédia | Console, Télévision, Périphérique multimédia |
-| `fbxNet-cat-network` | Réseau | Imprimante, NAS, Périphérique réseau, Téléphone IP |
-| `fbxNet-cat-home` | Maison | Caméra, Éclairage, Prise connectée, Électroménager, Système thermique, Volet |
-| `fbxNet-cat-other` | Autres | Autre, Véhicule connecté |
-| `fbxNet-cat-none` | Sans catégorie | Freebox Player, Freebox HD, Freebox Mini, Freebox Delta |
-
-### Le widget dédié des appareils connectés
-
-Avec le widget dédié, les équipements "Appareils connectés" et "Appareils connectés Wifi Invité" regroupent les tuiles par catégorie. Les tuiles gardent les classes ci-dessus.
+La télécommande du player (partie `fbx-remote`) a sa propre feuille de style, `Freebox_OS_remote.css`, chargée seulement quand le widget en affiche une. Les touches et l'écran reprennent les classes `fbx-keys` et `fbx-screen` ci-dessus.
 
 | Élément | Classe | Description |
 | --- | --- | --- |
-| Liste | `fbxNet-list` | Corps du widget, porte les variables `--fbxNet-…` |
-| Recherche | `fbxNet-search` | Bouton "Rechercher les nouveaux appareils" : toute la largeur, même style que les boutons "Démarrer" (fond vert, variable `--fbxNet-search`) |
-| Catégorie | `fbxNet-group` | Une partie par catégorie, avec la classe `fbxNet-group-<catégorie>` (ex. `fbxNet-group-home`, `fbxNet-group-none` sans catégorie) |
-| Titre de catégorie | `fbxNet-groupHead` | Icône et nom de la catégorie à gauche ; fond rempli en vert selon la part des appareils connectés (variables `--fbxNet-fill` et `--fbxNet-pct`) |
-| Nombre | `fbxNet-count` | Appareils connectés / appareils de la catégorie, à droite du titre |
-| Grille | `fbxNet-grid` | Grille des tuiles de la catégorie (tuiles de 64 px, comme le widget de commande) |
+| Boîtier | `fbx-remote` | Boîtier sombre de la télécommande ; le voyant en haut s'allume pendant l'envoi d'une touche (touche `fbx-wait`) ; `fbx-off` = player éteint (touches grisées sauf Power, écran estompé, animations arrêtées) |
+| Colonnes | `fbx-cols`, `fbx-col` | Dashboard : télécommande sur deux colonnes centrées |
+| Croix de navigation | `fbx-keys-dpad` | Disque des flèches, OK au centre |
+| Touche Free | `fbx-keys-free` | Ligne de la touche Free (grande capsule) |
+| Applications | `fbx-keys-apps` | Ligne des applications : touches plus petites ; `fbx-netflix` = touche Netflix (N rouge) |
+| Touche large | `fbx-key-wide` | Touche à plusieurs icônes (ex. Lecture - Pause) |
+| Volume et chaînes | `fbx-cap-top`, `fbx-cap-bottom`, `fbx-key-caption` | Capsules verticales : touche du haut, touche du bas, nom au milieu (Vol, Ch) |
+| Touche Power | `fbx-danger` | Fond rouge du thème et icône blanche (comme le bouton Arrêter) ; player allumé (`fbx-lit`) : fond blanc et icône rouge animée |
+| Touche en cours | `fbx-current` | Application affichée : anneau vert qui respire, icône qui pulse |
+| Touche allumée | `fbx-lit` | Ex. sous-titres actifs : icône verte qui pulse, halo vert |
+| Touche active | `fbx-on` | Mute actif : icône rouge qui pulse, halo rouge |
+
+Les animations sont arrêtées si le système demande de réduire les animations.
+
+```css
+/* Télécommande en gris clair */
+.fbx-widget .fbx-remote { background: rgb(90, 90, 95) !important; }
+/* Pas d'animation sur la touche en cours */
+.fbx-widget .fbx-remote .fbx-keys > .btn.fbx-current::after, .fbx-widget .fbx-remote .fbx-keys > .btn.fbx-current i { animation: none; }
+```
+
+### Les appareils connectés
+
+Tuiles des appareils (widget de commande) et widget de l'équipement Appareils connectés (tuiles regroupées par catégorie).
+
+| Élément | Classe | Description |
+| --- | --- | --- |
+| Tuile | `fbxNet-tile`, `fbxNet-card` | Tuile d'un appareil et son cadre ; `fbxNet-on` = connecté (bordure de couleur), `fbxNet-off` = déconnecté (icône estompée) |
+| Icône | `fbxNet-iconBox`, `fbxNet-fallback` | Zone de l'icône ; icône Font Awesome si la box n'a pas d'image pour ce type d'appareil |
+| Textes | `fbxNet-name`, `fbxNet-ip` | Nom et adresse IP de l'appareil |
+| Clic | `fbxNet-click` | Tuile cliquable (fond `--fbxNet-hover` au survol) |
+| Liste | `fbxNet-list`, `fbxNet-grid` | Widget Appareils connectés : liste des catégories, grille des tuiles |
+| Catégorie | `fbxNet-groupHead`, `fbxNet-count` | Titre de catégorie (rempli selon la part d'appareils connectés), nombre connectés / total |
+| | `fbxNet-group-<catégorie>`, `fbxNet-cat-<catégorie>` | Partie et tuile d'une catégorie : `personal_device` (ordinateurs et mobiles), `network`, `multimedia`, `home`, `other`, `none` |
+
+## Les fenêtres
+
+| Fenêtre | Classe | Description |
+| --- | --- | --- |
+| AirMedia | `fbxAir-path` | Dossier en cours |
+| | `fbxAir-list`, `fbxAir-item`, `fbxAir-size` | Liste des fichiers du disque de la Freebox, une ligne par fichier, taille à droite |
+| Planning (Wifi, téléchargements, LED, mode de veille) | `fbxPlanning_control` | Réglages au-dessus de la grille (ex. interrupteur Planification, type de mise en veille) |
+| | `fbxPlanning_state` | État de la légende ; `fbxPlanning_active` = état choisi (encadré de vert) |
+| | `fbxPlanning_day`, `fbxPlanning_hour` | Nom du jour, heures en en-tête de la grille |
+| | `fbxPlanning_cell` | Case de la grille (couleur = état) ; `fbxPlanning_hourStart` = début d'une heure (trait plus marqué) |
+| | `fbxPlanning_changed`, `fbxPlanning_readOnly` | Grille modifiée (bouton "Appliquer" mis en avant), lecture seule (utilisateur non administrateur) |
+| Pauses planifiées (contrôle parental) | `fbxPauses_day`, `fbxPauses_zone` | Pastilles des jours d'une pause et des zones de vacances ; `fbxPauses_on` = choisie (en vert), `fbxPauses_off` = non disponible, `fbxPauses_holidays` = "Vacances scolaires" |
+| | `fbxPauses_holidaysRow` | Ligne des vacances du profil : zones à gauche, bouton "Appliquer" à droite |
+| | `fbxPauses_row` | Ligne de la liste des pauses ; `fbxPauses_selected` = pause ouverte dans le formulaire, `fbxPauses_disabled` = pause désactivée (estompée) |
+| | `fbxPauses_state`, `fbxPauses_ok` | Colonne Active : coche verte ou croix rouge |
+| | `fbxPauses_grid`, `fbxPauses_hours` | Formulaire d'une pause : libellés à gauche, champs à droite ; heures de début et de fin sur une ligne |
+| | `fbxPauses_readOnly` | Formulaire en lecture seule |
 
 ## Les variables CSS
 

@@ -45,6 +45,7 @@ EN COURS
     - Santé : page lente, batterie "N/A" en vert, commandes des téléchargements
     - Démon : erreurs "kill: No such process" à l'arrêt
     - Fautes d'orthographe dans les noms des commandes
+    - Noms des équipements et des commandes non traduits (langues autres que le français)
   - Nettoyage du code pour Jeedom 4.6
 
 - **Sécurisation des données**
@@ -66,6 +67,7 @@ EN COURS
     - OK en vert et NOK en rouge dans les logs
   - Widgets : adresses IP de la connexion, IP de la box et noms des réseaux WPS masqués, avec un oeil pour les afficher
   - Fenêtre "Outils réseau" : nom du réseau Wifi et adresse MAC masqués, avec un oeil pour les afficher
+  - Fenêtre "Réseau local" (Gestion réseau) : adresse IP de la box masquée partout (mode réseau, DNS, TFTP, options DHCP), avec un oeil pour l'afficher
   - Assistant d'appairage : adresse et certificat du test de la connexion sécurisée masqués, avec un oeil pour les afficher
 
 - **Afficheur LCD**
@@ -100,6 +102,7 @@ EN COURS
   - <span style="color:red"><b>Actions regroupées</b> : "Filtrage MAC" (listes blanche et noire, nouvelle commande "Sélection du filtrage MAC"), "IP fixe : Ajouter / Supprimer / Modifier" ("none" pour supprimer), "Modifier le nom / type de l'appareil"</span>
   - <span style="color:red"><b>Contrôle parental</b> : un appareil n'appartient qu'à un seul profil, l'ajouter à un profil le retire de l'ancien</span>
   - Types de périphériques lus sur la Freebox, listes triées et mises à jour à chaque actualisation
+  - Nouvelle fenêtre "Réseau local" (Dashboard) : mode réseau, adresse IP de la box, domaine local, noms de la box (DNS, mDNS, Netbios) et serveur DHCP (plage d'adresses, DNS, démarrage TFTP, options) ; options DHCP modifiables (assignation fixe, broadcast, requêtes hors de la plage)
 
 - **Partages réseau**
   - Nouvelles commandes : serveur TFTP, icône Finder, utilisateur Mac
