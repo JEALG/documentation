@@ -17,7 +17,7 @@ Chaque équipement est affiché avec le widget du plugin (Dashboard et mobile) :
 - prévisions (TAF) avec leur période de validité et les températures maxi / mini prévues, pour le type "Observations (METAR) + Prévisions (TAF)" ;
 - **Données brutes** : affiche le METAR (et le TAF) reçus ; source des données (NOAA).
 
-Le widget affiche toutes les données de l'équipement : la case "Afficher" des commandes s'applique à l'affichage standard de Jeedom. Il est utilisé quand la case "Template de widget" est cochée dans la configuration avancée de l'équipement (onglet Affichage). Elle est cochée par défaut. Case décochée : affichage standard de Jeedom, commande par commande.
+Le widget respecte la case "Afficher" des commandes : une commande décochée n'est pas affichée sur le widget (sa case, sa ligne ou son bloc est masqué). Les commandes de calcul (validité du METAR et du TAF, direction du vent en texte, heure UTC, date du TAF, plage du vent variable, direction de la visibilité minimale) restent utilisées même décochées. La commande "Remarques" (partie RMK du METAR, surtout utilisée aux États-Unis) est décochée par défaut. Il est utilisé quand la case "Template de widget" est cochée dans la configuration avancée de l'équipement (onglet Affichage). Elle est cochée par défaut. Case décochée : affichage standard de Jeedom, commande par commande.
 
 La taille de l'image et de la température suit la largeur de la tuile.
 

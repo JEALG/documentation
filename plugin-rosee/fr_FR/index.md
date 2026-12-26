@@ -2,6 +2,11 @@
 
 <img src="{{site.baseurl}}/plugin-rosee/{{site.img}}/rosee_icon.png" class="pluginLogo" width="100" />
 
+### Compatibilité
+
+- [UPDATE] La version minimale du core Jeedom requise passe à la 4.6.
+- [UPDATE] La version minimale de Debian requise passe à la 12.
+
 # Description
 
 Ce plugin permet d'obtenir le point de rosée pour savoir si l'herbe sera mouillée le matin, ou bien en hiver savoir s'il va falloir gratter le pare-brise.

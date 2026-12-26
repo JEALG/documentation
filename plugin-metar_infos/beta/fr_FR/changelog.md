@@ -2,6 +2,11 @@
 
 <img src="{{site.baseurl}}/plugin-metar_infos/{{site.img}}/metar_infos_icon.png" class="pluginLogo" width="100" />
 
+### Compatibilité
+
+- [UPDATE] La version minimale du core Jeedom requise passe à la 4.6.
+- [UPDATE] La version minimale de Debian requise passe à la 12.
+
 ## Info Changelog BETA
 
 ### Important
@@ -22,6 +27,13 @@
 - Widget : vent de direction variable (VRB) affiché "Variable" (au lieu de 0°) ; visibilité minimale masquée quand elle n'est pas dans le METAR
 - Commandes renommées sans apostrophe (retirée par Jeedom) : Vent variable mini, Vent variable maxi, Âge observation ; renommage des commandes existantes à la mise à jour du plugin
 - Logs : une seule valeur par paramètre sur la ligne d'un élément du METAR ; score météo final affiché
+- Bulletin météo : vent de direction variable (VRB) indiqué, plage de variation du vent dans le bon ordre (de ... et ...), double espace avant km/h retiré
+- Widget : lien Lire la suite affiché quand le texte est coupé, période du TAF sous la forme "26 à 15h - 27 à 21h", nombres sans séparateur de milliers (1029 hPa)
+- Widget : la case "Afficher" des commandes est respectée (donnée décochée masquée). Les commandes affichées par le widget sont cochées à la création et, une seule fois, à la mise à jour du plugin (sauf Remarques, masquée par défaut)
+- Temps présent : intensité après le phénomène ("Bruine (faible)" au lieu de "Il y a de faibles bruine", "à proximité" pour VC, "Pluie et bruine" pour plusieurs phénomènes)
+- Liste des aéroports mise à jour depuis la NOAA (5645 stations METAR actives dans 226 pays) : choix du pays puis de l'aéroport, aéroports avec prévisions marqués TAF, pays affichés dans la langue de Jeedom. Type "METAR + TAF" impossible pour un aéroport sans prévisions TAF (METAR choisi automatiquement)
+- Nuages : hauteur exacte dans les textes (152 mètres au lieu de 150), identique à la commande Altitude Nuages
+- TAF : en-tête "TAF AMD" (ou COR) répété retiré, phénomènes et couches de nuages en minuscules dans les prévisions
 - Nouvelles commandes : température ressentie, CAVOK, visibilité minimale et sa direction, vent variable (plage de direction), portée visuelle de piste, état des pistes, cisaillement du vent, temps récent, remarques, âge de l'observation ; TAF : début et fin de validité, températures maxi / mini prévues. Elles sont ajoutées aux équipements existants à la mise à jour du plugin (ou en sauvegardant l'équipement) et affichées dans le widget
 - Images du thème clair : nuages gris plus foncés avec un contour, pour être bien visibles sur fond clair
 - Widget : mesures présentées comme les plugins Rosée, Température et Tendance Baro (icône colorée, valeur, nom) ; vent affiché avec une boussole (direction et degrés)

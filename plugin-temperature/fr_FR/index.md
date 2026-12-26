@@ -2,6 +2,11 @@
 
 <img src="{{site.baseurl}}/plugin-temperature/{{site.img}}/temperature_icon.png" class="pluginLogo" width="100" />
 
+### Compatibilité
+
+- [UPDATE] La version minimale du core Jeedom requise passe à la 4.6.
+- [UPDATE] La version minimale de Debian requise passe à la 12.
+
 ## Description
 
 Ce plugin permet de calculer l'effet du vent sur la température ressentie, windchill (plutôt lorsque les températures sont basses), ainsi que l'effet d'inconfort provoqué par le taux d'humidité lorsque les températures sont élevées (humidex).

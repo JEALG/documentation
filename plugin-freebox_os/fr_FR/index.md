@@ -2,6 +2,12 @@
 
 <img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/Freebox_OS_icon.png" class="pluginLogo" width="100" />
 
+### Compatibilité
+
+- [UPDATE] La version minimale du core Jeedom requise passe à la 4.6.
+- [UPDATE] La version minimale de Debian requise passe à la 12.
+- [UPDATE] La version minimale du Freebox Server requise passe à la {{ site.data.freebox_os.firmware_min }}.
+
 ## Documentation
 
 ## Description

@@ -2,6 +2,11 @@
 
 <img src="{{site.baseurl}}/plugin-tendance_baro/{{site.img}}/baro_icon.png" class="pluginLogo" width="100" />
 
+### Compatibilité
+
+- [UPDATE] La version minimale du core Jeedom requise passe à la 4.6.
+- [UPDATE] La version minimale de Debian requise passe à la 12.
+
 ## Description
 
 Ce plugin permet de calculer la tendance météo à venir en se basant sur les évolutions de la pression atmosphérique des dernières heures.

@@ -2,6 +2,11 @@
 
 <img src="{{site.baseurl}}/plugin-horoscope/{{site.img}}/horoscope_icon.png" class="pluginLogo" width="100" />
 
+### Compatibilité
+
+- [UPDATE] La version minimale du core Jeedom requise passe à la 4.6.
+- [UPDATE] La version minimale de Debian requise passe à la 12.
+
 ## Description
 
 Ce plugin permet de récupérer son horoscope tous les jours de façon automatique ou manuelle.
