@@ -49,6 +49,10 @@ pages:
     path: "beta/#LANG#/doc"
     icon: "fas fa-book"
     fr_FR: "Documentation BETA"
+  beta_css:
+    path: "beta/#LANG#/css"
+    icon: "fab fa-css3-alt"
+    fr_FR: "Documentation CSS BETA"
   beta_changelog:
     path: "beta/#LANG#/changelog"
     icon: "fas fa-edit"
@@ -77,7 +81,7 @@ plugins:
     market_id: 2727
     description:
       fr_FR: "Plugin permettant de générer une phrase (selon différents thèmes) tous les jours en fonction des différents signes astrologiques. Très sympa pour donner l'horoscope le matin à une personne via TTS (par exemple avec la caméra Netatmo qui reconnaît les visages) ou par SMS.<br/>Compatible V4 et Debian Buster (11/12)"
-    pages: [index, changelog, exemple, faq, troubleshotting, beta_changelog]
+    pages: [index, changelog, exemple, faq, troubleshotting, beta_doc, beta_css, beta_changelog]
 
   - id: rosee
     name: "Rosée - Givre - Tendance"
@@ -88,7 +92,7 @@ plugins:
     market_id: 1653
     description:
       fr_FR: "Plugin permettant de calculer : le point de rosée, le point de givrage, l'humidité absolue et la tendance météo.<br/>Le point de givrage et l'alerte ne sont calculés que si la température est inférieure à 5°C.<br/>Compatible V4 et Debian Buster (11/12)"
-    pages: [index, changelog, exemple, faq, troubleshotting, beta_changelog]
+    pages: [index, changelog, exemple, faq, troubleshotting, beta_doc, beta_css, beta_changelog]
 
   - id: temperature
     name: "Température"
@@ -99,7 +103,7 @@ plugins:
     market_id: 2778
     description:
       fr_FR: "Ce plugin permet de calculer l'effet du vent sur la température ressentie, windchill (plutôt lorsque les températures sont basses), ainsi que l'effet d'inconfort provoqué par le taux d'humidité lorsque les températures sont élevées (humidex).<br/>Compatible V4 et Debian Buster (11/12)"
-    pages: [index, changelog, faq, troubleshotting, beta_changelog]
+    pages: [index, changelog, faq, troubleshotting, beta_doc, beta_css, beta_changelog]
 
   - id: tendance_baro
     name: "Tendance Baro"
@@ -109,7 +113,7 @@ plugins:
     market_id: 2405
     description:
       fr_FR: "Ce plugin permet de calculer la tendance météo à venir en se basant sur les évolutions de la pression atmosphérique des dernières heures.<br/>Compatible V4 et Debian Buster (11/12)"
-    pages: [index, changelog, faq, troubleshotting, beta_doc, beta_changelog]
+    pages: [index, changelog, faq, troubleshotting, beta_doc, beta_css, beta_changelog]
 
   - id: metar_infos
     name: "METAR/TAF Infos Météo Aéroports"
