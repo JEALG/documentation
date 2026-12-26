@@ -2,19 +2,18 @@
 
 <img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/Freebox_OS_icon.png" class="pluginLogo" width="100" />
 
-### Compatibilité
-
-- [UPDATE] La version minimale du core Jeedom requise passe à la 4.6.
-- [UPDATE] La version minimale de Debian requise passe à la 12.
-- [UPDATE] La version minimale du Freebox Server requise passe à la {{ site.data.freebox_os.firmware_min }}.
-
-## Info Changelog BETA
-
-### Important
+## Important
 
 > **_Pour rappel_**, s'il n'y a pas d'information sur la mise à jour, c'est que celle-ci concerne uniquement de la mise à jour de documentation, de traduction ou de corrections de bugs mineurs.
+> La version minimale du core Jeedom requise passe à la 4.5.
+> La version minimale de Debian requise passe à la 12.
+> La version minimale du Freebox Server requise passe à la {{ site.data.freebox_os.firmware_min }}.
 >
 > **Attention : Il est nécessaire d'avoir la Freebox serveur en version {{ site.data.freebox_os.firmware_min }} pour que le plugin fonctionne.**
+
+> **_Autres info_**, Ce changelog est hébergé provisoirement en attendant la remise en service du site officiel
+
+## Info Changelog BETA
 
 ### Fil d'actualité
 
@@ -28,7 +27,7 @@ EN COURS
 > **ATTENTION : IL FAUT RELANCER UNE RECHERCHE DES EQUIPEMENTS STANDARDS ET DU CONTRÔLE PARENTAL**
 
 - **Info importante**
-  - Core mini : 4.6
+  - Core mini : 4.5
   - Debian mini : 12 (PHP 8.2)
   - Passage à l'API Freebox v16
 
@@ -42,7 +41,7 @@ EN COURS
   - Recherches d'équipements et modifications réservées aux administrateurs
   - Nouvel assistant d'appairage : plus rapide, plus de redémarrage inutile du démon, [page de documentation dédiée]({{site.baseurl}}/plugin-freebox_os/fr_FR/appairage)
   - Assistant d'appairage (Freebox Delta) : liaison des pièces Freebox avec les objets Jeedom remise en service, appliquée aux équipements créés lors des prochains scans des Tiles
-  - Fenêtres Authentification et Santé migrées vers jeeDialog (core 4.6)
+  - Fenêtres Authentification et Santé migrées vers jeeDialog (core 4.5)
   - Droits de l'application mémorisés à l'appairage et à chaque session : les équipements et commandes qui dépendent d'un droit refusé ne sont plus créés, droits ajoutés aux informations Community
   - Nouveau bouton "Réinitialiser l'affichage" (administrateurs) : affiche tous les équipements standards et remet l'affichage d'origine de leurs commandes
   - Correction :
@@ -52,7 +51,7 @@ EN COURS
     - Démon : erreurs "kill: No such process" à l'arrêt
     - Fautes d'orthographe dans les noms des commandes
     - Noms des équipements et des commandes non traduits (langues autres que le français)
-  - Nettoyage du code pour Jeedom 4.6
+  - Nettoyage du code pour Jeedom 4.5
 
 - **Sécurisation des données**
   - Connexion sécurisée (HTTPS) avec la Freebox : nouvelle étape "Sécurité" de l'assistant d'appairage, avant l'authentification
@@ -75,6 +74,7 @@ EN COURS
   - Fenêtre "Outils réseau" : nom du réseau Wifi et adresse MAC masqués, avec un oeil pour les afficher
   - Fenêtre "Réseau local" (Gestion réseau) : adresse IP de la box masquée partout (mode réseau, DNS, TFTP, options DHCP), avec un oeil pour l'afficher
   - Assistant d'appairage : adresse et certificat du test de la connexion sécurisée masqués, avec un oeil pour les afficher
+  - Fenêtres ouvertes depuis les widgets : seules les commandes du plugin Freebox_OS sont acceptées
 
 - **Afficheur LCD**
   - Planning du bandeau LED et économiseur d'écran (selon la box)

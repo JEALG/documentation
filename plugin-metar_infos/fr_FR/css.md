@@ -60,16 +60,19 @@ Toutes les classes du widget commencent par `mtr-`.
 | `mtr-main` | Partie texte de l'en-tête |
 | `mtr-name`, `mtr-code` | Nom de l'aéroport et code OACI |
 | `mtr-sky` | État du ciel |
-| `mtr-badges`, `mtr-badge`, `mtr-badge-time`, `mtr-badge-cavok`, `mtr-badge-invalid` | Badges : heure de l'observation, CAVOK, METAR non valide |
+| `mtr-badges`, `mtr-badge`, `mtr-badge-time`, `mtr-badge-cavok`, `mtr-badge-valid`, `mtr-badge-invalid` | Badges : heure de l'observation, CAVOK, METAR valide (vert), METAR non valide (rouge) |
+| `mtr-taf-state` | Prévisions : badge de validité du TAF à côté du titre (vert : valide, rouge : non valide) |
 | `mtr-tempbox`, `mtr-temp`, `mtr-feels` | Bloc température, température, température ressentie |
 | `mtr-grid`, `mtr-chip`, `mtr-chip-icon`, `mtr-chip-value`, `mtr-chip-label`, `mtr-chip-sub` | Mesures : grille, case, icône colorée, valeur, nom, information complémentaire (visibilité minimale, vent variable) |
 | `mtr-wind`, `mtr-wind-text` | Case du vent, vitesse |
 | `mtr-dirbox`, `mtr-compass`, `mtr-compass-n`, `mtr-compass-ring`, `mtr-compass-needle`, `mtr-dirtext` | Boussole du vent : bloc, boussole, lettre N, cercle, flèche dans le sens où va le vent, direction et degrés |
 | `mtr-clouds`, `mtr-clouds-head`, `mtr-layers`, `mtr-layer`, `mtr-layer-text`, `mtr-layer-alt` | Nuages : bloc, titre, couches, description et altitude |
+| `mtr-clouds-body`, `mtr-cloud-scale`, `mtr-cloud-ground`, `mtr-cloud-mark`, `mtr-cloud-mark-alt` | Nuages : schéma de la hauteur des couches (sol en bas, chaque couche à sa hauteur avec son altitude) |
 | `mtr-none` | Texte absent (message en italique) |
+| `mtr-score-head`, `mtr-score-hint` | Score météo : titre et échelle (0 : ciel bleu, 14 : déluge) |
 | `mtr-score`, `mtr-score-bar`, `mtr-score-fill`, `mtr-score-value` | Score météo : barre, partie remplie, valeur |
 | `mtr-details-head`, `mtr-details-chevron`, `mtr-details-title`, `mtr-details-count`, `mtr-details-some`, `mtr-details-list` | Autres informations : titre cliquable, flèche, texte du titre, nombre d'informations présentes (`mtr-details-some` : au moins une), liste ; `mtr-open` sur `mtr-details` : bloc ouvert |
-| `mtr-details`, `mtr-detail`, `mtr-detail-last`, `mtr-detail-label`, `mtr-detail-value` | Autres informations : bloc, ligne (`mtr-detail-temps_recent`, `mtr-detail-pistes`, `mtr-detail-rvr`, `mtr-detail-cisaillement`, `mtr-detail-remarques`), dernière ligne, nom, valeur (`mtr-none` : "Aucune") |
+| `mtr-details`, `mtr-detail`, `mtr-detail-last`, `mtr-detail-label`, `mtr-detail-value` | Autres informations : bloc, ligne (`mtr-detail-date` pour les dates : `mtr-detail-metar-date`, `mtr-detail-taf-date` ; `mtr-detail-temps_recent`, `mtr-detail-pistes`, `mtr-detail-rvr`, `mtr-detail-cisaillement`, `mtr-detail-remarques`), dernière ligne, nom, valeur (`mtr-none` : "Aucune") |
 | `mtr-card`, `mtr-card-head`, `mtr-card-title` | Cadre d'un texte, en-tête et titre |
 | `mtr-bulletin`, `mtr-taf`, `mtr-taf-temps` | Bulletin météo, prévisions (TAF), températures maxi / mini prévues |
 | `mtr-text`, `mtr-clamp`, `mtr-open` | Texte ; limité à quelques lignes ; `mtr-open` : texte entier |
@@ -86,5 +89,7 @@ Exemples de règles pour la personnalisation avancée :
 /* Image du temps de taille fixe */
 .mtr-widget .mtr-art { width: 70px; height: 70px; }
 /* Sans le score météo */
-.mtr-widget .mtr-score { display: none; }
+.mtr-widget .mtr-score, .mtr-widget .mtr-score-head { display: none; }
+/* Sans le schéma de la hauteur des nuages */
+.mtr-widget .mtr-cloud-scale { display: none !important; }
 ```

@@ -2,21 +2,21 @@
 
 <img src="{{site.baseurl}}/plugin-temperature/{{site.img}}/temperature_icon.png" class="pluginLogo" width="100" />
 
-### Compatibilité
-
-- [UPDATE] La version minimale du core Jeedom requise passe à la 4.6.
-- [UPDATE] La version minimale de Debian requise passe à la 12.
-
-## Info Changelog BETA
-
-### Important
+## Important
 
 > **_Pour rappel_**, s'il n'y a pas d'information sur la mise à jour, c'est que celle-ci concerne uniquement de la mise à jour de documentation, de traduction ou de corrections de bugs mineurs.
+> La version minimale du core Jeedom requise passe à la 4.5.
+> La version minimale de Debian requise passe à la 12.
+
+> **_Autres info_**, Ce changelog est hébergé provisoirement en attendant la remise en service du site officiel
+
+## Info Changelog BETA
 
 ## 2026
 
 ### 26/12/2026
 
+- Sécurité : affichage de la valeur des commandes de la configuration limité aux commandes info (une commande action n'est jamais exécutée)
 - Widget : taille de l'icône (ou de l'image) et de la valeur principale adaptée à la largeur de la tuile
 - Widget : images animées dans l'en-tête (rosée, givre, rosée + givre, humidité absolue, température ressentie) et flèches de tendance animées, en version claire et sombre selon le thème de Jeedom
 - Nouvelle icône du plugin
@@ -31,7 +31,7 @@
 ### 19/12/2026
 
 - Configuration Clef API : Désactivation et accès restreint
-- Core mini : 4.6
+- Core mini : 4.5
 - Debian Mini : 12
 - Suppression code pour Core 3.x
 

@@ -2,16 +2,15 @@
 
 <img src="{{site.baseurl}}/plugin-horoscope/{{site.img}}/horoscope_icon.png" class="pluginLogo" width="100" />
 
-### Compatibilité
-
-- [UPDATE] La version minimale du core Jeedom requise passe à la 4.6.
-- [UPDATE] La version minimale de Debian requise passe à la 12.
-
-## Info Changelog BETA
-
-### Important
+## Important
 
 > **_Pour rappel_**, s'il n'y a pas d'information sur la mise à jour, c'est que celle-ci concerne uniquement de la mise à jour de documentation, de traduction ou de corrections de bugs mineurs.
+> La version minimale du core Jeedom requise passe à la 4.5.
+> La version minimale de Debian requise passe à la 12.
+
+> **_Autres info_**, Ce changelog est hébergé provisoirement en attendant la remise en service du site officiel
+
+## Info Changelog BETA
 
 ## 2026
 
@@ -38,14 +37,14 @@
 - Traduction : découpage du texte sans couper les caractères accentués
 - Si le site ne répond pas, le message d'erreur est affiché à la sauvegarde ou à l'actualisation de l'équipement
 - Correction : messages de la mise à jour du plugin écrits dans le log du plugin Freebox_OS
-- Page de l'équipement sans jQuery (core 4.6) ; suppression du fichier ajax inutilisé
+- Page de l'équipement sans jQuery (core 4.5) ; suppression du fichier ajax inutilisé
 - Nouvelle documentation beta
 - Nouvelles images des signes, colorées selon leur élément (feu, terre, air, eau) : versions pour les thèmes clair et sombre (widget Signe du zodiaque), cartes des équipements et page de configuration
 
 ### 19/12/2026
 
 - Configuration Clef API : Désactivation et accès restreint
-- Core mini : 4.6
+- Core mini : 4.5
 - Debian Mini : 12
 - Suppression code pour Core 3.x
 

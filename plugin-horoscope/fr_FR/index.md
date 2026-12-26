@@ -2,10 +2,13 @@
 
 <img src="{{site.baseurl}}/plugin-horoscope/{{site.img}}/horoscope_icon.png" class="pluginLogo" width="100" />
 
-### Compatibilité
+## Important
 
-- [UPDATE] La version minimale du core Jeedom requise passe à la 4.6.
-- [UPDATE] La version minimale de Debian requise passe à la 12.
+> **_Pour rappel_**, s'il n'y a pas d'information sur la mise à jour, c'est que celle-ci concerne uniquement de la mise à jour de documentation, de traduction ou de corrections de bugs mineurs.
+> La version minimale du core Jeedom requise passe à la 4.5.
+> La version minimale de Debian requise passe à la 12.
+
+> **_Autres info_**, Ce changelog est hébergé provisoirement en attendant la remise en service du site officiel
 
 ## Description
 

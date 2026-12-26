@@ -2,20 +2,15 @@
 
 <img src="{{site.baseurl}}/plugin-metar_infos/{{site.img}}/metar_infos_icon.png" class="pluginLogo" width="100" />
 
-### Compatibilité
-
-- [UPDATE] La version minimale du core Jeedom requise passe à la 4.6.
-- [UPDATE] La version minimale de Debian requise passe à la 12.
-
-## Info Changelog BETA
-
-### Important
+## Important
 
 > **_Pour rappel_**, s'il n'y a pas d'information sur la mise à jour, c'est que celle-ci concerne uniquement de la mise à jour de documentation, de traduction ou de corrections de bugs mineurs.
+> La version minimale du core Jeedom requise passe à la 4.5.
+> La version minimale de Debian requise passe à la 12.
 
-### Info
+> **_Autres info_**, Ce changelog est hébergé provisoirement en attendant la remise en service du site officiel
 
-> Ce changelog est hébergé provisoirement en attendant la remise en service du site officiel
+## Info Changelog BETA
 
 ## 2026
 
@@ -32,6 +27,11 @@
 - Widget : la case "Afficher" des commandes est respectée (donnée décochée masquée). Les commandes affichées par le widget sont cochées à la création et, une seule fois, à la mise à jour du plugin (sauf Remarques, masquée par défaut)
 - Temps présent : intensité après le phénomène ("Bruine (faible)" au lieu de "Il y a de faibles bruine", "à proximité" pour VC, "Pluie et bruine" pour plusieurs phénomènes)
 - Liste des aéroports mise à jour depuis la NOAA (5645 stations METAR actives dans 226 pays) : choix du pays puis de l'aéroport, aéroports avec prévisions marqués TAF, pays affichés dans la langue de Jeedom. Type "METAR + TAF" impossible pour un aéroport sans prévisions TAF (METAR choisi automatiquement)
+- Widget : schéma de la hauteur des nuages (couches dessinées à leur hauteur au-dessus du sol) et titre "Score météo" avec son échelle
+- Widget : validité du METAR et du TAF affichée (badges verts ou rouges) ; commandes METAR valide et TAF valide cochées "Afficher" (une seule fois à la mise à jour)
+- Téléchargement en https et contrôle du contenu reçu (station et type METAR/TAF demandés, nouvelle tentative sinon) : plus de données d'une autre station ou d'un autre type
+- Configuration : la liste Pays / Aéroport suit le code OACI saisi à la main (son pays et son aéroport, ou "hors liste") ; données mises à jour à chaque enregistrement
+- Widget : dates du METAR et du TAF (avec leur âge) dans "Autres informations", date du TAF dans la langue de Jeedom
 - Nuages : hauteur exacte dans les textes (152 mètres au lieu de 150), identique à la commande Altitude Nuages
 - TAF : en-tête "TAF AMD" (ou COR) répété retiré, phénomènes et couches de nuages en minuscules dans les prévisions
 - Nouvelles commandes : température ressentie, CAVOK, visibilité minimale et sa direction, vent variable (plage de direction), portée visuelle de piste, état des pistes, cisaillement du vent, temps récent, remarques, âge de l'observation ; TAF : début et fin de validité, températures maxi / mini prévues. Elles sont ajoutées aux équipements existants à la mise à jour du plugin (ou en sauvegardant l'équipement) et affichées dans le widget
@@ -39,7 +39,7 @@
 - Widget : mesures présentées comme les plugins Rosée, Température et Tendance Baro (icône colorée, valeur, nom) ; vent affiché avec une boussole (direction et degrés)
 - Nouveau widget de l'équipement (Dashboard et mobile) : image animée du temps, aéroport, état du ciel, température, mesures, vent avec flèche, nuages, score météo, bulletin, prévisions TAF, données brutes ; taille adaptée à la largeur de la tuile ; classes CSS décrites dans la Documentation CSS
 - Images animées pour le thème sombre : nuages gris avec le thème clair (invisibles auparavant sur fond clair), nuages blancs avec le thème sombre, aussi pour le widget de la commande "Icône météo"
-- Page de l'équipement : JavaScript sans jQuery (core 4.6)
+- Page de l'équipement : JavaScript sans jQuery (core 4.5)
 - Traductions du décodage : épaisseur et étendue des dépôts sur piste, moins, de / jusqu'à (prévisions), cumulus / cumulonimbus et contamination traduits ; plus de seconde traduction de textes déjà traduits
 - PHP 8 : TAF sans prévisions ou sans station lu sans avertissement
 - Création des commandes depuis un fichier de description (core/config/json/cmd/Metar_infos.json), comme les plugins Rosée, Tendance Baro, Température et Horoscope ; les commandes TAF sont créées seulement pour le type "Observations (METAR) + Prévisions (TAF)"
@@ -53,7 +53,7 @@
 ### 19/12/2026
 
 - Configuration Clef API : Désactivation et accès restreint
-- Core mini : 4.6
+- Core mini : 4.5
 - Debian Mini : 12
 - Suppression code pour Core 3.x
 
