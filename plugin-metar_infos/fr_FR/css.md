@@ -81,6 +81,8 @@ Toutes les classes du widget commencent par `mtr-`.
 
 La couleur d'accent est la variable `--mtr-c1`. La taille de l'image (`mtr-art`), de la température et des valeurs suit la largeur de la tuile (unités `cqw` : `mtr-body` est un conteneur CSS).
 
+La taille des textes suit aussi la largeur de la tuile : texte de base de 10 à 16 px (12 px pour un contenu de 340 px), et chaque texte est défini avec la variable `--mtr-u` (1 px pour un contenu de 340 px), par exemple `font-size: calc(11 * var(--mtr-u))`. Pour agrandir ou réduire tous les textes d'un coup, redéfinir la variable sur `.mtr-widget .mtr-body`, par exemple `.mtr-widget .mtr-body { --mtr-u: calc(clamp(12px, 4cqw, 18px) / 12); }`.
+
 Exemples de règles pour la personnalisation avancée :
 
 ```css

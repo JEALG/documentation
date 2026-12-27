@@ -16,6 +16,8 @@
 
 ### 27/12/2026
 
+- Widget : taille des textes adaptée à la largeur de la tuile (texte de base de 10 à 16 px)
+- Widget : présentation adaptée à la largeur de la tuile (tuile étroite : image et espaces réduits, image au-dessus des valeurs si très étroite) ; mesures sous l'en-tête, sur toute la largeur (grande image alignée sur les valeurs principales)
 - Correction : fautes d'orthographe dans les messages, commande "Pré Alerte Humidex" renommée "Préalerte Humidex" à la mise à jour (même id, scénarios et historique conservés), sauf si son nom a été modifié
 - Calculs : contrôle des commandes sources, une valeur non mise à jour depuis plus de 24 h est signalée dans le log et par un message dans le centre de messages (retiré automatiquement quand la valeur est de nouveau à jour)
 - Configuration : paramètre "Direction du Vent", utilisé uniquement par le widget, déplacé dans la nouvelle rubrique "Paramètres supplémentaires pour le widget"

@@ -191,10 +191,10 @@ Box en mode routeur. Voir la partie **Gestion réseau** plus bas.
 | Nom Appareil | Action (message) | `Non` | Toujours |
 | Commentaire | Action (message) | `Non` | Toujours |
 | Modifier Appareil | Action (bouton) | `Non` | Toujours |
-| Baux statiques | Info (texte) | `Non` | Toujours |
-| Début plage adresse IP | Info (texte) | `Non` | Toujours |
-| Fin plage adresse IP | Info (texte) | `Non` | Toujours |
-| Gateway IP | Info (texte) | `Non` | Toujours |
+| Baux statiques | Info (texte) | `Oui` | Toujours |
+| Début plage adresse IP | Info (texte) | `Oui` | Toujours |
+| Fin plage adresse IP | Info (texte) | `Oui` | Toujours |
+| Gateway IP | Info (texte) | `Oui` | Toujours |
 | Sélection du contrôle parental | Action (liste) | `Non` | Toujours |
 | Sélection du filtrage MAC | Action (liste) | `Non` | Toujours |
 | Redirections de ports actives | Info (texte) | `Oui` | Toujours |

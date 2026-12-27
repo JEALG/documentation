@@ -41,6 +41,8 @@ Les styles du plugin sont regroupés dans deux fichiers :
 
 Le widget est construit à partir de la classe **`fbx-widget`** (et **`fbx-mobile`** en plus sur la version mobile).
 
+La taille des textes suit aussi la largeur de la tuile : texte de base de 10 à 16 px (12 px pour un contenu de 340 px), et chaque texte est défini avec la variable `--fbx-u` (1 px pour un contenu de 340 px), par exemple `font-size: calc(11 * var(--fbx-u))`. Pour agrandir ou réduire tous les textes d'un coup, redéfinir la variable sur `.fbx-widget .fbx-body`, par exemple `.fbx-widget .fbx-body { --fbx-u: calc(clamp(12px, 4cqw, 18px) / 12); }`. Les fenêtres, les champs de saisie, les boutons et la télécommande gardent des tailles fixes.
+
 | Élément | Classe | Description |
 | --- | --- | --- |
 | Corps | `fbx-body` | En-tête puis parties empilées |

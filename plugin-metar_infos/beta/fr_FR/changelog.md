@@ -16,6 +16,7 @@
 
 ### 27/12/2026
 
+- Widget : taille des textes adaptée à la largeur de la tuile (texte de base de 10 à 16 px)
 - Commande "Etat du ciel" renommée "État du ciel" ; renommage de la commande existante à la mise à jour du plugin, sauf si son nom a été modifié
 - Correction : direction du vent bloquée à 360° (et autres commandes à valeur fixe) sur les équipements créés avec d'anciennes versions : formule de calcul réduite à un nombre (ex. 360) supprimée à la mise à jour du plugin, les formules de l'utilisateur sont conservées
 

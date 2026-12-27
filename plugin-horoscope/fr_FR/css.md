@@ -33,6 +33,8 @@ Toutes les classes du widget commencent par `hrw-`.
 
 La taille de l'image du signe (`hrw-art`) suit la largeur de la tuile (unités `cqw` : le contenu du widget, classe `hrw-body`, est un conteneur CSS). Exemple pour la fixer :
 
+La taille des textes suit aussi la largeur de la tuile : texte de base de 10 à 16 px (12 px pour un contenu de 340 px), et chaque texte est défini avec la variable `--hrw-u` (1 px pour un contenu de 340 px), par exemple `font-size: calc(11 * var(--hrw-u))`. Pour agrandir ou réduire tous les textes d'un coup, redéfinir la variable sur `.hrw-widget .hrw-body`, par exemple `.hrw-widget .hrw-body { --hrw-u: calc(clamp(12px, 4cqw, 18px) / 12); }`.
+
 ```css
 .hrw-widget .hrw-art { width: 70px; height: 70px; }
 ```

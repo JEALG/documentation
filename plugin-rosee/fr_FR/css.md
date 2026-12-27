@@ -55,7 +55,7 @@ Toutes les classes du widget commencent par `mtw-`.
 | `mtw-big`, `mtw-biglabel` | Valeur principale et son nom |
 | `mtw-msg` | Message (tendance, givre, confort) |
 | `mtw-scale`, `mtw-scale-bar`, `mtw-scale-cursor` | Échelle de confort de la température ressentie (du froid au chaud) |
-| `mtw-measures`, `mtw-chip`, `mtw-chip-value`, `mtw-chip-label` | Mesures choisies dans la configuration (température, humidité, pression, vent) |
+| `mtw-measures`, `mtw-chip`, `mtw-chip-value`, `mtw-chip-label` | Mesures choisies dans la configuration (température, humidité, pression, vent), sous l'en-tête, sur toute la largeur |
 | `mtw-compass`, `mtw-dirtext` | Boussole et texte de la direction du vent |
 | `mtw-alerts`, `mtw-alert`, `mtw-on` | Alertes ; `mtw-on` : alerte en cours |
 | `mtw-level-info`, `mtw-level-frost`, `mtw-level-warning`, `mtw-level-danger` | Niveau de l'alerte : rosée, givre, préalerte Humidex, alerte Humidex |
@@ -65,7 +65,9 @@ Toutes les classes du widget commencent par `mtw-`.
 
 Les images animées sont dans le dossier `plugins/rosee/core/template/img/animate` : `<calcul>.svg` pour le thème clair et `<calcul>_dark.svg` pour le thème sombre (changées aussitôt quand le thème de Jeedom change). Les images de la tendance sont `plugins/rosee/core/template/img/tendance_<0 à 5>_light.svg` et `_dark.svg`.
 
-La taille de la grande image, de l'icône et de la valeur principale suit la largeur de la tuile (unités `cqw` : le contenu du widget, classe `mtw-body`, est un conteneur CSS). Exemple pour la fixer :
+La taille de la grande image, de l'icône et de la valeur principale suit la largeur de la tuile (unités `cqw` : le contenu du widget, classe `mtw-body`, est un conteneur CSS). Tuile étroite (contenu de moins de 380 px) : image, espaces et libellés réduits ; moins de 280 px : image au-dessus des valeurs. Exemple pour fixer la taille :
+
+La taille des textes suit aussi la largeur de la tuile : texte de base de 10 à 16 px (12 px pour un contenu de 340 px), et chaque texte est défini avec la variable `--mtw-u` (1 px pour un contenu de 340 px), par exemple `font-size: calc(11 * var(--mtw-u))`. Pour agrandir ou réduire tous les textes d'un coup, redéfinir la variable sur `.mtw-widget .mtw-body`, par exemple `.mtw-widget .mtw-body { --mtw-u: calc(clamp(12px, 4cqw, 18px) / 12); }`.
 
 ```css
 .mtw-widget .mtw-img { width: 64px; height: 64px; }
