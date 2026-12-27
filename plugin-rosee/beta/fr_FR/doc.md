@@ -20,10 +20,17 @@ Il est aussi possible de calculer la tendance Météo à venir en se basant sur 
 
 ## Configuration
 
-Le plugin ne comporte pas de configuration générale. Pour chaque équipement :
+Le plugin ne comporte pas de configuration générale. La page de chaque équipement est organisée en trois parties :
 
-- **Type de Calcul** : Humidité absolue, Point de Givre, Point de Rosée, Point de Rosée et Point de Givre (fait tous les calculs), Tendance Météo ou Température ressentie.
+- **Paramètres spécifiques** (partie gauche) : les paramètres utilisés par les calculs ;
+- **Paramètres supplémentaires pour le widget** (en bas de la partie gauche) : les paramètres utilisés uniquement par le widget ;
+- **Récupérer les infos météo** (partie droite, sous l'icône) : aide pour remplir les champs avec les commandes d'autres plugins météo.
 
+### Paramètres spécifiques
+
+Partie gauche de la page : les paramètres utilisés par les calculs.
+
+- **Type de Calcul** : Humidité absolue, Point de Givre, Point de Rosée, Point de Rosée et Point de Givre (fait tous les calculs), Tendance Météo ou Température ressentie. Seuls les champs utiles au calcul choisi sont affichés.
 - **Recopie des mesures** (case "Recopier les données des paramètres dans les commandes") :
 
   - Cochée : recopie les mesures choisies (température, humidité, pression, vitesse du vent) dans des commandes info de l'équipement.
@@ -42,11 +49,52 @@ Paramètres utilisés selon le type de calcul :
 | Humidité Relative | % | Obligatoire (sauf Tendance Météo) |
 | Pression Atmosphérique | hPa | Obligatoire pour la Tendance Météo (commande historisée, "Répéter les valeurs identiques" sur Oui) ; pour les autres calculs, 1013.25 hPa par défaut si non renseignée |
 | Vitesse du Vent | km/h | Obligatoire (Température ressentie) ; une commande en m/s est convertie en km/h |
-| Direction du Vent | ° ou N, NE, E... | Facultatif : sert uniquement au widget (boussole), pas aux calculs |
 | Seuil de l'Alerte Rosée | °C | 2 °C par défaut (dépression du point de rosée T° - Tr°), à ajuster en fonction des observations locales |
 | Seuil d'Humidité Absolue | g/m³ | 2.8 par défaut : en dessous, il est peu probable qu'il givre |
 | Seuil Préalerte Humidex | °C | 30 °C par défaut |
 | Seuil Alerte Haute Humidex | °C | 40 °C par défaut (seuil de danger) |
+
+### Paramètres supplémentaires pour le widget
+
+En bas de la partie gauche (type de calcul Température ressentie) : les paramètres utilisés uniquement par le widget, jamais par les calculs.
+
+| Paramètre | Unité | Infos |
+| :-------- | :---: | :---- |
+| Direction du Vent | ° ou N, NE, E... | Facultatif : boussole du widget. Une commande du plugin Metar en vent variable (VRB) est affichée "Variable" |
+
+<img src="{{site.baseurl}}/plugin-rosee/{{site.img}}/rosee_config_widget.png" alt="Paramètres supplémentaires pour le widget" width="700" />
+
+### Récupérer les infos météo
+
+Dans la partie droite, sous l'icône, cette rubrique aide à remplir les champs de la configuration avec les commandes des plugins Metar, Météo, weatherForecast ou Netatmo :
+
+1. Choisir la **Source** : un équipement Metar, Météo, weatherForecast, ou "Netatmo : choisir les sondes".
+2. Une liste s'affiche pour chaque mesure utilisée par le type de calcul (température, humidité, pression, vitesse du vent), avec la commande de la source choisie déjà sélectionnée. Chaque mesure peut être prise d'une autre source (par exemple la vitesse du vent du plugin Metar avec la température d'une sonde Netatmo), ou laissée sur "Ne pas remplir".
+3. Cliquer sur **Valider** : les champs de la configuration sont remplis.
+4. Vérifier les champs, qui restent modifiables, puis sauvegarder l'équipement.
+
+<img src="{{site.baseurl}}/plugin-rosee/{{site.img}}/rosee_config_recuperer.png" alt="Récupérer les infos météo" width="700" />
+
+Exemple avec le type de calcul Température ressentie : la direction du vent, utilisée uniquement par le widget, est proposée à part.
+
+<img src="{{site.baseurl}}/plugin-rosee/{{site.img}}/rosee_config_recuperer_ressentie.png" alt="Récupérer les infos météo - Température ressentie" width="700" />
+
+Remarques :
+
+- Netatmo : les sondes proposées en premier sont le module extérieur pour la température et l'humidité, la station (module intérieur) pour la pression et l'anémomètre pour le vent. Sans anémomètre, choisir une autre source pour le vent (Metar par exemple).
+- Une pression en Pa (valeur supérieure à 2000) n'est pas proposée : le calcul attend des hPa. Les plugins Netatmo et Météo affichent l'unité Pa mais renvoient des hPa : leur pression est bien proposée.
+- La direction du vent, qui sert uniquement au widget, est proposée à part, sous "Paramètres supplémentaires pour le widget".
+- Les équipements des plugins non installés ne sont pas proposés. Pour Netatmo, seuls les modules météo sont proposés (pas les caméras, détecteurs ou thermostats).
+
+### Contrôle des commandes sources
+
+À chaque calcul, la date de mise à jour de chaque commande source utilisée par le calcul est contrôlée. Si une valeur n'a pas été mise à jour depuis plus de 24 h :
+
+- le calcul est fait avec la dernière valeur connue ;
+- un avertissement est ajouté au log ;
+- un message est envoyé dans le centre de messages de Jeedom (un seul message par équipement et par champ, mis à jour s'il se répète).
+
+Le message est retiré automatiquement dès que la valeur est de nouveau à jour.
 
 ## Commandes créées
 

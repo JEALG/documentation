@@ -18,7 +18,14 @@ Ce plugin permet de calculer la tendance météo à venir en se basant sur les �
 
 ## Configuration
 
-Le plugin ne comporte pas de configuration générale. Pour chaque équipement :
+Le plugin ne comporte pas de configuration générale. La page de chaque équipement est organisée en deux parties :
+
+- **Paramètres spécifiques** (partie gauche) : le paramètre utilisé par le calcul ;
+- **Récupérer les infos météo** (partie droite, sous l'icône) : aide pour remplir les champs avec les commandes d'autres plugins météo.
+
+### Paramètres spécifiques
+
+Partie gauche de la page : le paramètre utilisé par le calcul de la tendance.
 
 - **Recopie de la mesure** (case "Recopier la donnée du paramètre dans la commande") :
 
@@ -32,6 +39,33 @@ Le plugin ne comporte pas de configuration générale. Pour chaque équipement :
 | Paramètre | Unité | Infos |
 | :-------- | :---: | :---- |
 | Pression Atmosphérique | hPa | Obligatoire : commande historisée, avec "Répéter les valeurs identiques" sur Oui |
+
+### Récupérer les infos météo
+
+Dans la partie droite, sous l'icône, cette rubrique aide à remplir les champs de la configuration avec les commandes des plugins Metar, Météo, weatherForecast ou Netatmo :
+
+1. Choisir la **Source** : un équipement Metar, Météo, weatherForecast, ou "Netatmo : choisir les sondes".
+2. Une liste s'affiche pour la pression atmosphérique, avec la commande de la source choisie déjà sélectionnée. Elle peut être remplacée par celle d'une autre source.
+3. Cliquer sur **Valider** : le champ Pression Atmosphérique est rempli.
+4. Vérifier le champ, qui reste modifiable, puis sauvegarder l'équipement.
+
+<img src="{{site.baseurl}}/plugin-tendance_baro/{{site.img}}/baro_config_recuperer.png" alt="Récupérer les infos météo" width="700" />
+
+Remarques :
+
+- Netatmo : la station (module intérieur) est proposée en premier.
+- Une pression en Pa (valeur supérieure à 2000) n'est pas proposée : le calcul attend des hPa. Les plugins Netatmo et Météo affichent l'unité Pa mais renvoient des hPa : leur pression est bien proposée.
+- Les équipements des plugins non installés ne sont pas proposés. Pour Netatmo, seuls les modules météo sont proposés (pas les caméras, détecteurs ou thermostats).
+
+### Contrôle des commandes sources
+
+À chaque calcul, la date de mise à jour de chaque commande source utilisée par le calcul est contrôlée. Si une valeur n'a pas été mise à jour depuis plus de 24 h :
+
+- le calcul est fait avec la dernière valeur connue ;
+- un avertissement est ajouté au log ;
+- un message est envoyé dans le centre de messages de Jeedom (un seul message par équipement et par champ, mis à jour s'il se répète).
+
+Le message est retiré automatiquement dès que la valeur est de nouveau à jour.
 
 ## Commandes créées
 

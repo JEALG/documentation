@@ -46,6 +46,7 @@ EN COURS
   - Nouveau bouton "Réinitialiser l'affichage" (administrateurs) : affiche tous les équipements standards et remet l'affichage d'origine de leurs commandes
   - Correction :
     - Vérification des droits et messages de l'assistant
+    - Commandes bloquées sur une valeur fixe (équipements créés avec d'anciennes versions) : formule de calcul réduite à un nombre supprimée à la mise à jour, les formules de l'utilisateur sont conservées
     - Tâche RefreshToken supprimée
     - Santé : page lente, batterie "N/A" en vert, commandes des téléchargements
     - Démon : erreurs "kill: No such process" à l'arrêt

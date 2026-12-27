@@ -14,6 +14,10 @@
 
 ## 2026
 
+### 27/12/2026
+
+- Correction : commandes bloquées sur une valeur fixe sur les équipements créés avec d'anciennes versions : formule de calcul réduite à un nombre (ex. 360) supprimée à la mise à jour du plugin, les formules de l'utilisateur sont conservées
+
 ### 26/12/2026
 
 - Widget : taille de l'icône (ou de l'image) et de la valeur principale adaptée à la largeur de la tuile
