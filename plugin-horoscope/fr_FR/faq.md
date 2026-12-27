@@ -4,11 +4,11 @@
 
 ## FAQ
 
-- Est-ce que ce plugin s'appuie sur des API tiers ?
+- Est-ce que ce plugin s'appuie sur des API tierces ?
 
-> Pour les données FreeHoroscope : le plugin utilise l'api : https://freehoroscopeapi.com/
+> Pour les données FreeHoroscope : le plugin utilise l'API : https://freehoroscopeapi.com/
 >
-> Pour les données Astroway : le plugin utilise l'api : https://astroway.info/fr/blog/
+> Pour les données Astroway : le plugin utilise l'API : https://astroway.info/fr/blog/
 
 - Combien de requêtes le plugin envoie-t-il vers les sites ?
 

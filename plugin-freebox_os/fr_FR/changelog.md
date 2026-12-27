@@ -4,14 +4,14 @@
 
 ## Important
 
-> **_Pour rappel_**, s'il n'y a pas d'information sur la mise à jour, c'est que celle-ci concerne uniquement de la mise à jour de documentation, de traduction ou de corrections de bugs mineurs.
+> **_Pour rappel_**, s'il n'y a pas d'information sur la mise à jour, c'est qu'elle concerne uniquement la documentation, les traductions ou des corrections de bugs mineurs.
 > La version minimale du core Jeedom requise passe à la 4.5.
 > La version minimale de Debian requise passe à la 12.
 > La version minimale du Freebox Server requise passe à la {{ site.data.freebox_os.firmware_min }}.
 >
 > **Attention : Il est nécessaire d'avoir la Freebox serveur en version {{ site.data.freebox_os.firmware_min }} pour que le plugin fonctionne.**
 
-> **_Autres info_**, Ce changelog est hébergé provisoirement en attendant la remise en service du site officiel
+> **_Autres infos_** : ce changelog est hébergé provisoirement en attendant la remise en service du site officiel.
 
 ## Info Changelog
 
@@ -116,17 +116,17 @@
 ### 15/07/2025
 
 - Traitement de l'erreur "Nodev" en mode Debug uniquement (Adresse mac introuvable)
-- Gestion du mode bridge pour ne pas récupèrer certaines information du player
+- Gestion du mode bridge pour ne pas récupérer certaines informations du player
 
 ### 12/07/2025
 
 - **Global**
 - Amélioration récupération des données
-- Correction Bug Variable par défaut lors de la mise a jour ou de l'installation du plugin
+- Correction Bug Variable par défaut lors de la mise à jour ou de l'installation du plugin
 - Traitement des messages d'erreur de la freebox
 
 - **Gestion du réseau**
-- Réecriture de la mise à jour et action de l'équipement Gestion du réseau
+- Réécriture de la mise à jour et action de l'équipement Gestion du réseau
 - Ajout d'info sur le DHCP
 
 > **ATTENTION : IL FAUT RELANCER UNE RECHERCHE DES EQUIPEMENTS STANDARDS**
@@ -135,7 +135,7 @@
 - Correction Bug liste des équipements réseaux 
 
 - **Afficheur LCD**
-- Afficheur possiblité d'éteindre la LED pour les box compatibles
+- Afficheur : possibilité d'éteindre la LED pour les box compatibles
 
 - **Freeplugs**
 - Correction Bug récupération données Freeplug
@@ -147,7 +147,7 @@
 - Amélioration mise à jour de la partie système
 
 - **Wifi**
-- Amélioration retour info etat Wifi
+- Amélioration retour info état Wifi
 
 - **Player**
 - Amélioration Player (clean code + non création des commandes si la variable n'existe pas)
@@ -175,7 +175,7 @@
 - **VM**
 - Correction requête VM (trop de / dans la requête)
 - Correction de la désactivation de l'équipement VM
-- Correction action "stop" - " Redéamrrer" - "start"
+- Correction action "stop" - "Redémarrer" - "start"
 
 ### 04/05/2025
 
@@ -185,13 +185,13 @@
 - Amélioration mise à jour des commandes
 - Correction Warning PHP et bugs
 - Amélioration création des commandes
-- Ajout date de la derniere fois que le player a été vue sur le réseau
+- Ajout date de la dernière fois que le player a été vu sur le réseau
 - Ajout fonction Mute (son)
-- Ajour fonction changer le volume
+- Ajout fonction changer le volume
 - Ajout info numéro de chaîne
-- Ajour info nom de la chaîne
+- Ajout info nom de la chaîne
 - Ajout de l'adresse IP4 dans l'équipement du player
-- Ajout commmande multiple :
+- Ajout commande multiple :
       - Ouvrir le menu "Replay"
       - Ouvrir le menu "Radio"
       - Ouvrir Netfix, Prime Vidéo, Youtube, Mes enregistrements
@@ -227,7 +227,7 @@
 
 - Correction version API en cas de reset : Passage de V10 à v13
 - Correction bouton "Lancement de l'authentification"
-- Changement dépot Plugin > [Voir GITHUB](https://github.com/JEALG/Jeedom-Freebox_OS)
+- Changement de dépôt du plugin > [Voir GITHUB](https://github.com/JEALG/Jeedom-Freebox_OS)
 - Changement icône Plugin
 
 ## 28/01/2025
@@ -245,7 +245,7 @@
 - **Scan équipements standards**
 - Correction création des équipements de type VM sur les freebox non compatible
 
-> [Voir le sujet sur communnity](https://community.jeedom.com/t/api-non-compatible-avec-les-vm-sur-les-freebox-revolution/137141?u=jag)
+> [Voir le sujet sur Community](https://community.jeedom.com/t/api-non-compatible-avec-les-vm-sur-les-freebox-revolution/137141?u=jag)
 
 > **ATTENTION : IL FAUT RELANCER UNE RECHERCHE DES EQUIPEMENTS STANDARDS**
 
@@ -307,7 +307,7 @@
 
 - Correction bug bouton lancement de l'authentification
 - Correction type de regroupement d'appareil pour les débits
-- Correction du demon : il sera redemarré uniquement si l'authentification a été faite lors de la première installation.
+- Correction du démon : il sera redémarré uniquement si l'authentification a été faite lors de la première installation.
 
 ### 27/09/2024
 
@@ -316,7 +316,7 @@
 ### 25 et 26 /09/2024
 
 - Traduction
-- Ajout Firmware dans le lien communauty
+- Ajout Firmware dans le lien Community
 - Clean code
 - Correction PHP 8
 - Traduction
@@ -353,7 +353,7 @@
 - Ajout commandes pour forcer l'orientation
 - Ajout commandes pour cacher la clef Wifi
 
-- **Systeme**
+- **Système**
 
 - Ajout commande info sur la mise à jour du firmware de la Freebox Serveur avec les valeurs suivantes
       - Le processus de mise à jour est en cours d\'initialisation
@@ -745,7 +745,7 @@
 
   > - Ajout Cron refresh global pour la partie domotique (merci @Nebz et @Foulek57)
   > - Correction Bug création des caméras
-    > **Attention Il est possible que les caméras soient créees en double dans le plugin Camera**
+    > **Attention Il est possible que les caméras soient créées en double dans le plugin Camera**
   > - Correction Bug création des Prises
   > - Ajout Icône pour les équipements (merci @Skillix)
   > - Amélioration gestion des différents types de volet
@@ -772,12 +772,12 @@
 
 - **Tiles**
 
-  - **Homeadapteur**
+  - **Homeadapter**
 
     - Amélioration de l'update des commandes
     - Correction Bug sur la création des commandes
 
-  - **Page santée**
+  - **Page santé**
     - Amélioration affichage
     - Correction Bug des niveaux des batteries pour les télécommandes de l'alarme
 
@@ -986,7 +986,7 @@
 
   - Ajout des infos suivantes
     - Nom Freebox
-    - Mode Feeebox
+    - Mode Freebox
     - Ip
   - Optimisation de la récupération des données (moins de requêtes)
 
@@ -1139,7 +1139,7 @@
   - Ajout Cron Jour pour rechercher les nouveaux appareils.
   - Possibilité de masquer les adresses IP sur le widget
   - Le widget a été renommé
-    > Il faut faire une **recherche des équipements supplémentaires** pour avoir le nouveau widget
+    > Il faut faire une **recherche des équipements supplémentaires** pour avoir le nouveau widget.
 - **Téléchargements**
   - Ajout info flux RSS
 - **Disque Dur**
@@ -1179,7 +1179,7 @@
 - Réécriture de la partie création des équipements standards
 - **Contrôle Parental**
   - Possibilité de bloquer ou de débloquer pendant un temps sélectionné
-    > Pour pourvoir bénéficier de ces nouveautés, il faudra supprimer les équipements "Contrôle parental" et refaire une recherche
+    > Pour pouvoir bénéficier de ces nouveautés, il faudra supprimer les équipements "Contrôle parental" et refaire une recherche
 - **Ensemble des Tiles**
   - Correction des commandes des volets de type slider
 - **Téléchargement**

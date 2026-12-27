@@ -18,7 +18,7 @@
 ![exemple équipement givre](../{{site.img}}/rosee_screenshot2_g.png)
 ![exemple commandes givre](../{{site.img}}/rosee_screenshot3_g.png)
 
-### Calcul "Point de rosée"
+### Calcul "Point de Rosée"
 
 ![exemple équipement rosée](../{{site.img}}/rosee_screenshot2_r.png)
 ![exemple commandes rosée](../{{site.img}}/rosee_screenshot3_r.png)

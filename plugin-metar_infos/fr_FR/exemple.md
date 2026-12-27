@@ -4,7 +4,7 @@
 
 ## Important
 
-> Cette documentation est hébergé provisoirement en attendant la remise en service du site officiel
+> Cette documentation est hébergée provisoirement en attendant la remise en service du site officiel.
 
 
 Exemple de configuration

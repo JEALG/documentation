@@ -2,7 +2,7 @@
 
 <img src="{{site.baseurl}}/plugin-horoscope/{{site.img}}/horoscope_icon.png" class="pluginLogo" width="100" />
 
-## Troubleshotting
+## Troubleshooting
 
 - Je n'ai pas d'informations qui remontent
 
@@ -10,11 +10,11 @@
 
 - Je n'ai pas d'actualisation automatique
 
-> Il faut vérifier que la valeur d'Auto-actualisation ne soit pas vide
+> Il faut vérifier que la valeur d'auto-actualisation n'est pas vide
 >
 > <img src="../{{site.img}}/horoscope_actualisation.png" alt="Auto actualisation" width="900" />
 
-- Je n'ai pas d'informations qui s'affiche sur le dashboard
+- Je n'ai pas d'informations qui s'affichent sur le Dashboard
 
 > Il faut cocher les cases des informations voulues dans l'équipement
 >

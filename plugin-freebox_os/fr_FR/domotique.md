@@ -102,7 +102,7 @@ Depuis la version du plugin 20210507, un cron d'actualisation global est activé
 
 Si cette option est désactivée, chaque équipement est actualisé par son propre cron (voir le tableau de la partie **Création des équipements**).
 
-> Plus le temps est court, plus il y aura de la charge sur la CPU de la Freebox.
+> Plus le temps est court, plus il y aura de charge sur le processeur de la Freebox.
 
 ## Équipement non reconnu (Debug Tiles)
 
@@ -110,13 +110,13 @@ Chaque équipement n'est pas forcément intégré dans le plugin, vu l'évolutio
 
 Afin de pouvoir intégrer les nouveaux équipements, il faut :
 
-1. Mettre le plugin en mode debug
+1. Mettre le plugin en mode Debug
 2. Redémarrer le démon
 3. Cliquer sur le bouton **_Debug Tiles_** de la page du plugin
 
 <p><span style="display:inline-flex;flex-direction:column;align-items:center;justify-content:flex-start;box-sizing:border-box;width:130px;height:130px;padding:22px 6px 0;text-align:center;vertical-align:top;background:rgb(232, 232, 234);color:rgb(115, 115, 115)"><i class="fas fa-question-circle" style="font-size:38px;font-weight:900;line-height:38px;margin-bottom:12px;color:rgb(115, 115, 115) !important"></i><span style="font-size:14px;line-height:18px;color:rgb(115, 115, 115)">Debug Tiles</span></span></p>
 
-Ouvrir un sujet sur le community (si aucun sujet ne traite déjà cette demande) et fournir les infos suivantes :
+Ouvrir un sujet sur Community (si aucun sujet ne traite déjà cette demande) et fournir les infos suivantes :
 
 - une copie d'écran de l'équipement
 

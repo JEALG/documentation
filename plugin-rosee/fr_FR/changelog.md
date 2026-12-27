@@ -4,11 +4,11 @@
 
 ## Important
 
-> **_Pour rappel_**, s'il n'y a pas d'information sur la mise à jour, c'est que celle-ci concerne uniquement de la mise à jour de documentation, de traduction ou de corrections de bugs mineurs.
+> **_Pour rappel_**, s'il n'y a pas d'information sur la mise à jour, c'est qu'elle concerne uniquement la documentation, les traductions ou des corrections de bugs mineurs.
 > La version minimale du core Jeedom requise passe à la 4.5.
 > La version minimale de Debian requise passe à la 12.
 
-> **_Autres info_**, Ce changelog est hébergé provisoirement en attendant la remise en service du site officiel
+> **_Autres infos_** : ce changelog est hébergé provisoirement en attendant la remise en service du site officiel.
 
 ## Info Changelog
 
@@ -87,7 +87,7 @@ _ Correction unité
 
 - Traduction
 - Amélioration mise à jour des commandes
-- Changement logicalId pour la commande grivrage (givrage => frost_point)
+- Changement logicalId pour la commande givrage (givrage => frost_point)
 - Changement logicalId pour la commande Humidité Relative (humidityabs => humidityabs_m3)
 - Tendance : plus de calcul si l'historique est null
 - Typo CRON
@@ -281,7 +281,7 @@ _ Correction unité
 - Correction type de générique
 - Possibilité d'enregistrer l'équipement sans les champs obligatoires si l'équipement n'est pas actif
 - Modification affichage des commandes
-  > - Ajout la possibilité d'inverser les commandes binaires
+  > - Ajout de la possibilité d'inverser les commandes binaires
   > - Suppression de l'historique sur les commandes messages
 - Ajout des nouvelles commandes en automatique sans recréer les commandes (Merci à Kiboost et à Mips)
 - Modification du type de données pour les seuils => Uniquement numérique

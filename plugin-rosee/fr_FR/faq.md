@@ -4,9 +4,9 @@
 
 ## FAQ
 
-- Est-ce que le plugin s'appuie sur des API tiers ?
+- Est-ce que le plugin s'appuie sur des API tierces ?
 
-> Non, le plugin fait le calcul en interne par rapport à la température et l'humidité extérieure.
+> Non, le plugin fait le calcul en interne par rapport à la température et l'humidité extérieures.
 
 - C'est quoi le point de rosée ?
 

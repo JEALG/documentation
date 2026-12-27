@@ -4,9 +4,9 @@ lang: fr_FR
 title: Liste des plugins
 ---
 
-# infos
+# Infos
 
-Ici vous trouverez l'ensemble de la documentation des plugins JAG pour Jeedom
+Ici vous trouverez l'ensemble de la documentation des plugins JAG pour Jeedom.
 
 # Les Plugins
 
@@ -14,6 +14,6 @@ Ici vous trouverez l'ensemble de la documentation des plugins JAG pour Jeedom
 
 # Les Plugins Tiers
 
-Ici vous trouverez l'ensemble de la documentation des plugins que je gère aussi
+Ici vous trouverez l'ensemble de la documentation des plugins que je gère aussi.
 
 {% include plugins-table.html lang=page.lang tiers="true" %}

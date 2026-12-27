@@ -4,14 +4,14 @@
 
 ## Important
 
-> **_Pour rappel_**, s'il n'y a pas d'information sur la mise à jour, c'est que celle-ci concerne uniquement de la mise à jour de documentation, de traduction ou de corrections de bugs mineurs.
+> **_Pour rappel_**, s'il n'y a pas d'information sur la mise à jour, c'est qu'elle concerne uniquement la documentation, les traductions ou des corrections de bugs mineurs.
 > La version minimale du core Jeedom requise passe à la 4.5.
 > La version minimale de Debian requise passe à la 12.
 > La version minimale du Freebox Server requise passe à la {{ site.data.freebox_os.firmware_min }}.
 >
 > **Attention : Il est nécessaire d'avoir la Freebox serveur en version {{ site.data.freebox_os.firmware_min }} pour que le plugin fonctionne.**
 
-> **_Autres info_**, Ce changelog est hébergé provisoirement en attendant la remise en service du site officiel
+> **_Autres infos_** : ce changelog est hébergé provisoirement en attendant la remise en service du site officiel.
 
 ## Info Changelog BETA
 
@@ -47,6 +47,8 @@ EN COURS
   - Correction :
     - Vérification des droits et messages de l'assistant
     - Commandes bloquées sur une valeur fixe (équipements créés avec d'anciennes versions) : formule de calcul réduite à un nombre supprimée à la mise à jour, les formules de l'utilisateur sont conservées
+    - Fautes d'orthographe dans les messages et dans le nom de certaines commandes (ex. "Status du disque" devient "Statut du disque", "Vider le journal d appels" devient "Vider le journal des appels") : les commandes existantes sont renommées à la mise à jour (même id, scénarios et historique conservés), sauf si leur nom a été modifié
+    - Accents sur les majuscules dans le nom des commandes, tiles compris (ex. "Etat Wifi" devient "État Wifi", "Nb Emis" devient "Nb Émis", "Ecran virtuel" devient "Écran virtuel") : les commandes existantes sont renommées à la mise à jour (même id, scénarios et historique conservés)
     - Tâche RefreshToken supprimée
     - Santé : page lente, batterie "N/A" en vert, commandes des téléchargements
     - Démon : erreurs "kill: No such process" à l'arrêt

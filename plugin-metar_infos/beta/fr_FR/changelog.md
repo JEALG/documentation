@@ -4,11 +4,11 @@
 
 ## Important
 
-> **_Pour rappel_**, s'il n'y a pas d'information sur la mise à jour, c'est que celle-ci concerne uniquement de la mise à jour de documentation, de traduction ou de corrections de bugs mineurs.
+> **_Pour rappel_**, s'il n'y a pas d'information sur la mise à jour, c'est qu'elle concerne uniquement la documentation, les traductions ou des corrections de bugs mineurs.
 > La version minimale du core Jeedom requise passe à la 4.5.
 > La version minimale de Debian requise passe à la 12.
 
-> **_Autres info_**, Ce changelog est hébergé provisoirement en attendant la remise en service du site officiel
+> **_Autres infos_** : ce changelog est hébergé provisoirement en attendant la remise en service du site officiel.
 
 ## Info Changelog BETA
 
@@ -16,6 +16,7 @@
 
 ### 27/12/2026
 
+- Commande "Etat du ciel" renommée "État du ciel" ; renommage de la commande existante à la mise à jour du plugin, sauf si son nom a été modifié
 - Correction : direction du vent bloquée à 360° (et autres commandes à valeur fixe) sur les équipements créés avec d'anciennes versions : formule de calcul réduite à un nombre (ex. 360) supprimée à la mise à jour du plugin, les formules de l'utilisateur sont conservées
 
 ### 26/12/2026

@@ -4,11 +4,11 @@
 
 ## Important
 
-> **_Pour rappel_**, s'il n'y a pas d'information sur la mise à jour, c'est que celle-ci concerne uniquement de la mise à jour de documentation, de traduction ou de corrections de bugs mineurs.
+> **_Pour rappel_**, s'il n'y a pas d'information sur la mise à jour, c'est qu'elle concerne uniquement la documentation, les traductions ou des corrections de bugs mineurs.
 > La version minimale du core Jeedom requise passe à la 4.5.
 > La version minimale de Debian requise passe à la 12.
 
-> **_Autres info_**, Ce changelog est hébergé provisoirement en attendant la remise en service du site officiel
+> **_Autres infos_** : ce changelog est hébergé provisoirement en attendant la remise en service du site officiel.
 
 ## Info Changelog
 
@@ -76,7 +76,7 @@
 ### 01/11/2024
 
 - Correction min/max humidité [https://community.jeedom.com/t/bug-humidite/133056](https://community.jeedom.com/t/bug-humidite/133056)
-- Correction convertion vitesse du vent
+- Correction conversion vitesse du vent
 - Suppression des parenthèses sur les messages vocaux[https://community.jeedom.com/t/bug-humidite/133056/4](https://community.jeedom.com/t/bug-humidite/133056/4)
 - Traduction en français de la date pour les commandes "Bulletin météo" et "Heure locale du télégramme"
 

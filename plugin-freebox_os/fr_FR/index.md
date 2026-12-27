@@ -4,18 +4,18 @@
 
 ## Important
 
-> **_Pour rappel_**, s'il n'y a pas d'information sur la mise à jour, c'est que celle-ci concerne uniquement de la mise à jour de documentation, de traduction ou de corrections de bugs mineurs.
+> **_Pour rappel_**, s'il n'y a pas d'information sur la mise à jour, c'est qu'elle concerne uniquement la documentation, les traductions ou des corrections de bugs mineurs.
 > La version minimale du core Jeedom requise passe à la 4.5.
 > La version minimale de Debian requise passe à la 12.
 > La version minimale du Freebox Server requise passe à la {{ site.data.freebox_os.firmware_min }}.
 
-> **_Autres info_**, Ce changelog est hébergé provisoirement en attendant la remise en service du site officiel
+> **_Autres infos_** : ce changelog est hébergé provisoirement en attendant la remise en service du site officiel.
 
 ## Documentation
 
 ## Description
 
-Ce plugin permet de récupérer les informations de votre FreeboxOS (Serveur Freebox Révolution ou 4K ou DELTA ou POP ou Ultra) et d’interagir avec via des widgets ou des scénarios reprenant les commandes créées.
+Ce plugin permet de récupérer les informations de votre Freebox OS (Freebox Server Révolution, 4K, Delta, Pop ou Ultra) et d'interagir avec elle via des widgets ou des scénarios reprenant les commandes créées.
 
 >
 > **Il est nécessaire d'avoir la Freebox Serveur en version {{ site.data.freebox_os.firmware_min }} pour que le plugin fonctionne**
@@ -23,10 +23,10 @@ Ce plugin permet de récupérer les informations de votre FreeboxOS (Serveur Fre
 Les informations et les commandes disponibles de votre Freebox Server dans Jeedom sont (le détail des commandes de chaque équipement est dans la partie **Les équipements standards**) :
 
 - **Système** : informations de la box (modèle, firmware, IP, allumée depuis...), températures et ventilateurs, langue, redémarrage et 4G _(si la box la gère)_
-- **Freebox débits** : débits montant et descendant, données reçues et émises, état et type de connexion, IPv4 / IPv6, informations fibre et xDSL 4G
+- **Freebox débits** : débits montant et descendant, données reçues et émises, état et type de connexion, IPv4 / IPv6, informations fibre, xDSL et 4G
 - **Wifi** : activer ou couper le Wifi, planning, filtrage MAC (listes blanche et noire), sessions WPS, Éco-WiFi et steering _(si la box les gère)_
 - **Afficheur LCD** : luminosité, orientation, masquage de la clé Wifi, LED et bandeau lumineux _(si la box les gère)_
-- **Téléphone** (dernières 24h) : appels manqués, reçus et passés (nombre et liste), messages vocaux, vider le journal ou tout marquer comme lu
+- **Téléphone** (dernières 24 h) : appels manqués, reçus et passés (nombre et liste), messages vocaux, vider le journal ou tout marquer comme lu
 - **Disque Dur** : occupation des partitions, température, état des RAID
 - **Téléchargements** : nombre de tâches par état, vitesses, mode de téléchargement, démarrer / arrêter
 - **Partages réseau** : partages de fichiers Windows et Mac, FTP, imprimante
@@ -218,13 +218,13 @@ Toujours créé.
 
 | Commande | Type | Visible | Création |
 | --- | --- | --- | --- |
-| Etat Lumininosité écran LCD<br>Lumininosité écran LCD | Info (numérique)<br>Action (curseur) | Non<br>Oui | Toujours |
+| Etat Luminosité écran LCD<br>Luminosité écran LCD | Info (numérique)<br>Action (curseur) | Non<br>Oui | Toujours |
 | Cacher Clef Wifi<br>Cacher Clef Wifi On / Off | Info (binaire)<br>Action (bouton) | Non<br>Oui | Toujours |
 | Etat Orientation<br>Orientation | Info (texte)<br>Action (liste) | Non<br>Oui | Si la box gère l'orientation du texte |
 | Forcer Orientation<br>Forcer Orientation On / Off | Info (binaire)<br>Action (bouton) | Non<br>Oui | Si la box gère l'orientation du texte |
 | Bandeau LED Eteint<br>Eteindre LED On / Allumer LED Off | Info (binaire)<br>Action (bouton) | Non<br>Oui | Si la box permet d'éteindre la LED |
 | Animation du bandeau lumineux<br>Choix animation du bandeau lumineux | Info (texte)<br>Action (liste) | Non<br>Oui | Si la box a un bandeau LED |
-| Etat Luninosité du bandeau LED<br>Luninosité du bandeau LED | Info (numérique)<br>Action (curseur) | Non<br>Oui | Si la box a un bandeau LED |
+| Etat Luminosité du bandeau LED<br>Luminosité du bandeau LED | Info (numérique)<br>Action (curseur) | Non<br>Oui | Si la box a un bandeau LED |
 | Etat du bandeau de LED<br>Bandeau LED On / Off | Info (binaire)<br>Action (bouton) | Non<br>Oui | Si la box a un bandeau LED |
 
 ### Air Média
@@ -323,7 +323,7 @@ Box en mode routeur. Voir la partie **Gestion réseau** plus bas.
 | Fin plage adresse IP | Info (texte) | Non | Toujours |
 | Gateway IP | Info (texte) | Non | Toujours |
 | Etat DHCP Assignation IP fixe par machine<br>DHCP Assignation IP fixe par machine On / Off | Info (binaire)<br>Action (bouton) | Non<br>Oui | Toujours |
-| Etat Forcer la réponse en brodcast<br>DHCP Forcer la réponse en brodcast On / Off | Info (binaire)<br>Action (bouton) | Non<br>Oui | Toujours |
+| Etat Forcer la réponse en broadcast<br>DHCP Forcer la réponse en broadcast On / Off | Info (binaire)<br>Action (bouton) | Non<br>Oui | Toujours |
 | Etat Ignorer les requêtes hors de la plage<br>DHCP Ignorer les requêtes hors de la plage On / Off | Info (binaire)<br>Action (bouton) | Non<br>Oui | Toujours |
 
 ### Partages réseau
@@ -431,7 +431,7 @@ Box en mode routeur, et seulement si un disque est présent et actif.
 
 ### Téléphone
 
-Toujours créé. Les appels sont ceux des dernières 24h.
+Toujours créé. Les appels sont ceux des dernières 24 h.
 
 | Commande | Type | Visible | Création |
 | --- | --- | --- | --- |
@@ -499,7 +499,7 @@ Pour ajouter les nouvelles commandes d'un équipement (nouvel appareil connecté
 
 <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/recherche_commandes.png" alt="Recherche des commandes" width="800" /></p>
 
-> Pour les équipements **Appareils connectés**, **Appareils connectés Wifi Invité**, **Disque Dur** et **Home Adapters**, cette recherche est aussi faite automatiquement chaque nuit (1h02).
+> Pour les équipements **Appareils connectés**, **Appareils connectés Wifi Invité**, **Disque Dur** et **Home Adapters**, cette recherche est aussi faite automatiquement chaque nuit (1 h 02).
 
 ## Le contrôle parental
 
@@ -558,7 +558,7 @@ Toutes les actions se font de la même façon :
 Chaque option DHCP a une commande info (**Etat …**) et deux commandes action **… On** et **… Off**, pour l'activer ou la désactiver :
 
 > - DHCP Assignation IP fixe par machine
-> - DHCP Forcer la réponse en brodcast
+> - DHCP Forcer la réponse en broadcast
 > - DHCP Ignorer les requêtes hors de la plage
 
 L'équipement affiche aussi la plage d'adresses du DHCP (**Début plage adresse IP**, **Fin plage adresse IP**), la passerelle (**Gateway IP**) et les IP fixes (**Baux statiques**).
@@ -638,13 +638,13 @@ Chaque équipement n'est pas forcément intégré dans le plugin, vu l'évolutio
 
 Afin de pouvoir intégrer les nouveaux équipements, il faut :
 
-1. Mettre le plugin en mode debug (le bouton **Debug Tiles** n'est visible qu'en mode debug)
+1. Mettre le plugin en mode Debug (le bouton **Debug Tiles** n'est visible qu'en mode Debug)
 2. Redémarrer le démon
 3. Cliquer sur le bouton **Debug Tiles** de la page du plugin
 
 <p><span style="display:inline-flex;flex-direction:column;align-items:center;justify-content:flex-start;box-sizing:border-box;width:130px;height:130px;padding:22px 6px 0;text-align:center;vertical-align:top;background:rgb(232, 232, 234);color:rgb(115, 115, 115)"><i class="fas fa-question-circle" style="font-size:38px;font-weight:900;line-height:38px;margin-bottom:12px;color:rgb(115, 115, 115) !important"></i><span style="font-size:14px;line-height:18px;color:rgb(115, 115, 115)">Debug Tiles</span></span></p>
 
-Ouvrir un sujet sur le community (si aucun sujet ne traite déjà cette demande) et fournir les infos suivantes :
+Ouvrir un sujet sur Community (si aucun sujet ne traite déjà cette demande) et fournir les infos suivantes :
 
 - une copie d'écran de l'équipement
 
@@ -660,14 +660,14 @@ Ouvrir un sujet sur le community (si aucun sujet ne traite déjà cette demande)
 
 - Il est possible de modifier le Cron de rafraichissement de chaque équipement, par défaut :
 
-  > Home Adapter, FREEBOX - Télécommande (Alarme), Contrôle parental et Mes équipements sauf disque Dur = **Cron sera réglé à 5 minutes**
+  > Home Adapter, FREEBOX - Télécommande (Alarme), Contrôle parental et Mes équipements sauf Disque Dur = **cron réglé à 5 minutes**
   >
-  > Disque Dur = **Cron sera réglé à 1 heure**
+  > Disque Dur = **cron réglé à 1 heure**
 
-- Ce Cron permet de rafraichir les différentes commandes de type infos, l'équipement est actualisé automatiquement en cas d'action d'une commande.
+- Ce Cron permet de rafraichir les différentes commandes de type info, l'équipement est actualisé automatiquement en cas d'action d'une commande.
   > Les commandes d'action ne sont pas concernées par ce Cron.
   >
-  > Plus le temps est court, plus il y aura de la charge sur la CPU de la Freebox.
+  > Plus le temps est court, plus il y aura de charge sur le processeur de la Freebox.
 
 - Pour la **partie domotique** de la Freebox Delta, un cron d'actualisation global est activé par défaut (option **Actualisation Globale des Tiles** de l'étape **Freebox Delta** de l'assistant d'appairage). Si cette option est désactivée, chaque équipement est actualisé par son propre cron (voir le tableau de la partie **Création des équipements**).
 

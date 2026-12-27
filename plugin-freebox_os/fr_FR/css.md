@@ -14,7 +14,7 @@ Les styles du plugin sont regroupés dans deux fichiers :
 
 > **Important**
 >
-> Ces fichiers sont remplacés à chaque mise à jour du plugin : ne le modifiez pas directement, vos changements seraient perdus.
+> Ces fichiers sont remplacés à chaque mise à jour du plugin : ne les modifiez pas directement, vos changements seraient perdus.
 >
 > Mettez vos propres règles dans la personnalisation avancée de Jeedom : **Réglages → Système → Personnalisation avancée**, onglet CSS (voir la [documentation Jeedom de la personnalisation avancée](https://doc.jeedom.com/core/4.6/fr_FR/custom)). Elles sont conservées lors des mises à jour. Si une règle n'est pas prise en compte, ajoutez `!important` à la fin de la valeur.
 
@@ -54,7 +54,7 @@ Le widget est construit à partir de la classe **`fbx-widget`** (et **`fbx-mobil
 | Statistiques | `fbx-stats` | Min \| moyenne \| max, en petit à gauche de la valeur (option "Afficher les statistiques" de la commande) |
 | Tendance | `fbx-trend` | Flèche de tendance après les statistiques (monte, descend ou stable) |
 | Valeur en alerte | `fbx-alert` | Valeur affichée en rouge |
-| Donnée masquée | `fbx-secret` | Donnée sensible (nom du réseau Wifi, adresses IP) : 3 premiers caractères puis `*`, oeil du titre de la partie pour l'afficher |
+| Donnée masquée | `fbx-secret` | Donnée sensible (nom du réseau Wifi, adresses IP) : 3 premiers caractères puis `*`, œil du titre de la partie pour l'afficher |
 | Barre | `fbx-bar` | Barre sous une ligne (débits, disques) ; `fbx-up` = bleu, `fbx-warn` = orange, `fbx-full` = rouge |
 | Interrupteur | `fbx-switch` | Libellé à gauche, bascule à droite : icône `fa-toggle-on` (verte, `icon_green`) si activé, `fa-toggle-off` (grise) si désactivé |
 | Ligne avec contrôle | `fbx-line` | Liste de choix ou curseur à droite |

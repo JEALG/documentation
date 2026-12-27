@@ -16,7 +16,7 @@
 
 - Pourquoi l'équipement Air Média n'est-il pas créé ?
 
-> L'équipement Air Média n'est créé que si l'option **Créer l'équipement Air Média** est cochée dans les réglages de l'assistant d'authentification, puis une recherche des équipements relancée. L'option n'est pas cochée par défaut, car le fonctionnement d'AirMedia est vraiment aléatoire selon les players. Lors de la mise à jour du plugin, elle est cochée si l'équipement Air Média existait déjà.
+> L'équipement Air Média n'est créé que si l'option **Créer l'équipement Air Média** est cochée dans les réglages de l'assistant d'appairage, puis une recherche des équipements relancée. L'option n'est pas cochée par défaut, car le fonctionnement d'AirMedia est vraiment aléatoire selon les players. Lors de la mise à jour du plugin, elle est cochée si l'équipement Air Média existait déjà.
 
 - Quels players peut-on utiliser avec Air Média ?
 
