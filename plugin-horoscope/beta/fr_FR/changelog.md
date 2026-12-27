@@ -16,7 +16,7 @@
 
 ### 27/12/2026
 
-- Widget : taille des textes adaptée à la largeur de la tuile (texte de base de 10 à 16 px)
+- Widget : taille des textes adaptée à la largeur de la tuile (texte de base de 10,5 à 12 px), image du signe plus petite, texte limité à 5 lignes (bouton Lire la suite)
 - Correction : commandes bloquées sur une valeur fixe sur les équipements créés avec d'anciennes versions : formule de calcul réduite à un nombre (ex. 360) supprimée à la mise à jour du plugin, les formules de l'utilisateur sont conservées
 
 ### 26/12/2026
