@@ -49,7 +49,7 @@ EN COURS
     - Commandes bloquées sur une valeur fixe (équipements créés avec d'anciennes versions) : formule de calcul réduite à un nombre supprimée à la mise à jour, les formules de l'utilisateur sont conservées
     - Fautes d'orthographe dans les messages et dans le nom de certaines commandes (ex. "Status du disque" devient "Statut du disque", "Vider le journal d appels" devient "Vider le journal des appels") : les commandes existantes sont renommées à la mise à jour (même id, scénarios et historique conservés), sauf si leur nom a été modifié
     - Gestion réseau : Baux statiques, Début / Fin plage adresse IP et Gateway IP affichés par défaut (en-tête du widget vide après "Réinitialiser l'affichage") ; à la mise à jour, si aucune commande de l'équipement n'est affichée, l'affichage d'origine est remis
-    - Widgets : taille des textes adaptée à la largeur de la tuile (texte de base de 10 à 16 px) ; Gestion réseau : plage DHCP et champ de recherche coupés
+    - Widgets : taille des textes adaptée à la largeur de la tuile (texte de base de 10 à 16 px), listes de choix coupées au lieu de déborder, tuile étroite : libellé et liste l'un sous l'autre ; Gestion réseau : plage DHCP et champ de recherche coupés
     - Accents sur les majuscules dans le nom des commandes, tiles compris (ex. "Etat Wifi" devient "État Wifi", "Nb Emis" devient "Nb Émis", "Ecran virtuel" devient "Écran virtuel") : les commandes existantes sont renommées à la mise à jour (même id, scénarios et historique conservés)
     - Tâche RefreshToken supprimée
     - Santé : page lente, batterie "N/A" en vert, commandes des téléchargements
