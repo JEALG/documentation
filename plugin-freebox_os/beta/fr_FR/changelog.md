@@ -51,6 +51,7 @@ EN COURS
     - Gestion réseau : Baux statiques, Début / Fin plage adresse IP et Gateway IP affichés par défaut (en-tête du widget vide après "Réinitialiser l'affichage") ; à la mise à jour, si aucune commande de l'équipement n'est affichée, l'affichage d'origine est remis
     - Widgets : taille des textes adaptée à la largeur de la tuile (texte de base de 10 à 16 px), listes de choix coupées au lieu de déborder, tuile étroite : libellé et liste l'un sous l'autre ; Gestion réseau : plage DHCP et champ de recherche coupés
     - Accents sur les majuscules dans le nom des commandes, tiles compris (ex. "Etat Wifi" devient "État Wifi", "Nb Emis" devient "Nb Émis", "Ecran virtuel" devient "Écran virtuel") : les commandes existantes sont renommées à la mise à jour (même id, scénarios et historique conservés)
+    - Widgets : valeurs figées après un redessin du widget (anciennes données réaffichées, mises à jour en direct ignorées)
     - Tâche RefreshToken supprimée
     - Santé : page lente, batterie "N/A" en vert, commandes des téléchargements
     - Démon : erreurs "kill: No such process" à l'arrêt
@@ -114,6 +115,8 @@ EN COURS
   - <span style="color:red"><b>Contrôle parental</b> : un appareil n'appartient qu'à un seul profil, l'ajouter à un profil le retire de l'ancien</span>
   - Types de périphériques lus sur la Freebox, listes triées et mises à jour à chaque actualisation
   - Nouvelle fenêtre "Réseau local" (Dashboard) : mode réseau, adresse IP de la box, domaine local, noms de la box (DNS, mDNS, Netbios) et serveur DHCP (plage d'adresses, DNS, démarrage TFTP, options) ; options DHCP modifiables (assignation fixe, broadcast, requêtes hors de la plage)
+  - Nouvelle fenêtre "Configuration IPv6" (Dashboard) : firewall IPv6, firewall sur les préfixes secondaires, délégation de préfixe (Next Hop), serveur DHCPv6 et serveurs DNS IPv6 personnalisés, modifiables par les administrateurs
+  - Nouvelle commande "État Firewall IPv6", affichée dans le widget (Actif / Inactif) : au-dessus du bouton "Configuration IPv6" sur le Dashboard, dans l'en-tête sur mobile
 
 - **Partages réseau**
   - Nouvelles commandes : serveur TFTP, icône Finder, utilisateur Mac

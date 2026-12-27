@@ -195,6 +195,7 @@ Box en mode routeur. Voir la partie **Gestion réseau** plus bas.
 | Début plage adresse IP | Info (texte) | `Oui` | Toujours |
 | Fin plage adresse IP | Info (texte) | `Oui` | Toujours |
 | Gateway IP | Info (texte) | `Oui` | Toujours |
+| État Firewall IPv6 | Info (binaire) | `Oui` | Toujours |
 | Sélection du contrôle parental | Action (liste) | `Non` | Toujours |
 | Sélection du filtrage MAC | Action (liste) | `Non` | Toujours |
 | Redirections de ports actives | Info (texte) | `Oui` | Toujours |
@@ -581,7 +582,7 @@ Chaque option DHCP a une commande info (**État …**) et deux commandes action 
 > - DHCP Forcer la réponse en broadcast
 > - DHCP Ignorer les requêtes hors de la plage
 
-L'équipement affiche aussi la plage d'adresses du DHCP (**Début plage adresse IP**, **Fin plage adresse IP**), la passerelle (**Gateway IP**) et le nombre d'IP fixes (**Baux statiques**).
+L'équipement affiche aussi la plage d'adresses du DHCP (**Début plage adresse IP**, **Fin plage adresse IP**), la passerelle (**Gateway IP**), l'état du firewall IPv6 (**État Firewall IPv6** : Actif ou Inactif, sur le Dashboard au-dessus du bouton **Voir et modifier la configuration IPv6**, sur mobile dans l'en-tête) et le nombre d'IP fixes (**Baux statiques**).
 
 La commande **Rafraîchir** met à jour l'équipement : listes, IP fixes, profils, options DHCP et redirections de ports.
 
@@ -599,6 +600,24 @@ Sur le Dashboard, le bouton **Voir le trafic des appareils** du widget **Gestion
 La liste est triée par données reçues (de la plus grande à la plus petite). Un clic sur un titre de colonne change le tri. La zone de recherche filtre par nom ou adresse IP, la case **Appareils connectés seulement** masque les appareils déconnectés (affichés estompés), et le bouton d'actualisation relit les compteurs.
 
 > Ce sont les compteurs de la box : ils repartent de zéro quand un appareil se reconnecte ou change de point d'accès. La fenêtre n'enregistre rien (pas de commande ni d'historique).
+
+### La configuration IPv6
+
+Sur le Dashboard, le bouton **Voir et modifier la configuration IPv6** du widget **Gestion réseau** ouvre la fenêtre **Connexion Internet / Configuration IPv6**, avec les mêmes onglets que Freebox OS :
+
+| Onglet | Contenu |
+| --- | --- |
+| **Général** | Adresse IPv6 lien local (masquée, cliquez sur l'œil pour l'afficher), **Activer le firewall IPv6**, **Firewall sur les préfixes secondaires** (seulement si le firewall IPv6 est activé), et la délégation de préfixe : chaque préfixe (masqué, cliquez sur l'œil pour l'afficher) avec son **Next Hop** |
+| **DHCPv6** | **Activer le serveur DHCPv6** |
+| **DNS IPv6** | **Forcer l'utilisation de serveurs DNS IPv6 personnalisés**, avec les serveurs DNS IPv6 primaire et secondaire |
+
+Les modifications sont réservées aux administrateurs. Un interrupteur est envoyé à la Freebox dès le clic, comme dans les autres fenêtres du plugin. Les **Next Hop** et les serveurs DNS IPv6 sont envoyés avec le bouton **Appliquer** (pour forcer des serveurs DNS IPv6 personnalisés : activer l'interrupteur, saisir les serveurs, puis **Appliquer**). La fenêtre affiche ensuite les valeurs relues sur la box. Les autres utilisateurs voient la configuration sans pouvoir la modifier.
+
+> - Un **Next Hop** sur le premier préfixe : il n'est plus annoncé par la Freebox sur votre réseau, les appareils en IPv6 ne fonctionnent plus sans un routeur qui gère ce préfixe.
+> - Le serveur **DHCPv6** : certains appareils Android peuvent perdre leur connexion IPv6.
+> - Les adresses saisies (Next Hop, serveurs DNS) doivent être des adresses IPv6 valides, ou rester vides.
+
+La commande **État Firewall IPv6** est mise à jour par la commande **Rafraîchir** et après chaque modification dans la fenêtre.
 
 ### Les redirections de ports
 
