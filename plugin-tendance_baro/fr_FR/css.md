@@ -50,8 +50,6 @@ Toutes les classes du widget commencent par `mtw-`.
 | `mtw-alerts`, `mtw-alert`, `mtw-on` | Alertes ; `mtw-on` : alerte en cours |
 | `mtw-level-info`, `mtw-level-frost`, `mtw-level-warning`, `mtw-level-danger` | Niveau de l'alerte : rosée, givre, préalerte Humidex, alerte Humidex |
 | `mtw-tiles`, `mtw-tile`, `mtw-tile-value`, `mtw-tile-label` | Tuiles des autres résultats |
-| `mtw-stats` | Statistiques (minimum, moyenne, maximum) |
-| `mtw-trendicon`, `mtw-up`, `mtw-down` | Petite flèche de tendance d'une commande historisée |
 
 Les images de la tendance sont `plugins/baro/core/template/img/tendance_<0 à 5>_light.svg` (thème clair) et `_dark.svg` (thème sombre), changées aussitôt quand le thème de Jeedom change.
 

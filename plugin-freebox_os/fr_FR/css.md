@@ -53,8 +53,6 @@ La taille des textes suit aussi la largeur de la tuile : texte de base de 10 à 
 | Titre de partie | `fbx-title` | Titre à gauche, boutons d'outil (`fbx-tool`) à droite, ex. le calendrier |
 | Bouton d'outil planning | `fbx-planning` | Icône bleue du bouton qui ouvre un planning (Wifi, pauses du contrôle parental) |
 | Ligne d'info | `fbx-info` | Libellé à gauche, valeur à droite |
-| Statistiques | `fbx-stats` | Min \| moyenne \| max, en petit à gauche de la valeur (option "Afficher les statistiques" de la commande) |
-| Tendance | `fbx-trend` | Flèche de tendance après les statistiques (monte, descend ou stable) |
 | Valeur en alerte | `fbx-alert` | Valeur affichée en rouge |
 | Donnée masquée | `fbx-secret` | Donnée sensible (nom du réseau Wifi, adresses IP) : 3 premiers caractères puis `*`, œil du titre de la partie pour l'afficher |
 | Barre | `fbx-bar` | Barre sous une ligne (débits, disques) ; `fbx-up` = bleu, `fbx-warn` = orange, `fbx-full` = rouge |

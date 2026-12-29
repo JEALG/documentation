@@ -36,13 +36,14 @@ EN COURS
   - Nouveaux logs séparés pour les recherches des équipements et pour le WebSocket
   - Erreur lors d'une requête : adresse de la requête et nom de l'équipement ajoutés au message
   - Nouveau widget dédié (Dashboard et mobile) pour tous les équipements standards et le contrôle parental, activé par défaut lors de cette mise à jour
-  - Widgets : actions réservées aux administrateurs, commandes masquées non affichées, clic sur une valeur historisée pour ouvrir l'historique, statistiques et tendance comme les widgets du core
+  - Widgets : actions réservées aux administrateurs, commandes masquées non affichées, clic sur une valeur historisée pour ouvrir l'historique
   - WebSocket (box compatibles) : appareils du réseau et VM mis à jour en temps réel
   - Recherches d'équipements et modifications réservées aux administrateurs
   - Nouvel assistant d'appairage : plus rapide, plus de redémarrage inutile du démon, [page de documentation dédiée]({{site.baseurl}}/plugin-freebox_os/fr_FR/appairage)
   - Assistant d'appairage (Freebox Delta) : liaison des pièces Freebox avec les objets Jeedom remise en service, appliquée aux équipements créés lors des prochains scans des Tiles
   - Fenêtres Authentification et Santé migrées vers jeeDialog (core 4.5)
   - Droits de l'application mémorisés à l'appairage et à chaque session : les équipements et commandes qui dépendent d'un droit refusé ne sont plus créés, droits ajoutés aux informations Community
+  - Jeton d'application de la box désormais chiffré en base (migration automatique lors de cette mise à jour)
   - Nouveau bouton "Réinitialiser l'affichage" (administrateurs) : affiche tous les équipements standards et remet l'affichage d'origine de leurs commandes
   - Correction :
     - Vérification des droits et messages de l'assistant

@@ -60,8 +60,6 @@ Toutes les classes du widget commencent par `mtw-`.
 | `mtw-alerts`, `mtw-alert`, `mtw-on` | Alertes ; `mtw-on` : alerte en cours |
 | `mtw-level-info`, `mtw-level-frost`, `mtw-level-warning`, `mtw-level-danger` | Niveau de l'alerte : rosée, givre, préalerte Humidex, alerte Humidex |
 | `mtw-tiles`, `mtw-tile`, `mtw-tile-value`, `mtw-tile-label` | Tuiles des autres résultats |
-| `mtw-stats` | Statistiques (minimum, moyenne, maximum) |
-| `mtw-trendicon`, `mtw-up`, `mtw-down` | Petite flèche de tendance d'une commande historisée |
 
 Les images animées sont dans le dossier `plugins/rosee/core/template/img/animate` : `<calcul>.svg` pour le thème clair et `<calcul>_dark.svg` pour le thème sombre (changées aussitôt quand le thème de Jeedom change). Les images de la tendance sont `plugins/rosee/core/template/img/tendance_<0 à 5>_light.svg` et `_dark.svg`.
 

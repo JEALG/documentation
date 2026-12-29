@@ -34,7 +34,7 @@
 - Optimisation des calculs (humidité absolue, point de rosée, point de givrage, tendance, température ressentie)
 - Optimisation des logs
 - Nouvelles icônes du widget Tendance, adaptées aux thèmes clair et sombre
-- Nouveau widget universel de l'équipement (Dashboard et mobile) : mesures choisies dans la configuration, résultats des calculs, icône de la tendance, statistiques et historique des commandes historisées (option "Template de widget" de la configuration avancée de l'équipement)
+- Nouveau widget universel de l'équipement (Dashboard et mobile) : mesures choisies dans la configuration, résultats des calculs, icône de la tendance et historique des commandes historisées (option "Template de widget" de la configuration avancée de l'équipement)
 - Température ressentie : nouveau paramètre facultatif "Direction du Vent", utilisé uniquement par le widget (boussole)
 - Nouvelle option "Recopier les données des paramètres dans les commandes" (Température, Humidité Relative, Pression Atmosphérique, Vitesse du Vent) : désactivée par défaut pour les nouveaux équipements, activée à la mise à jour pour les équipements qui ont déjà ces commandes
 - Création des commandes à partir d'un fichier de description (core/config/json/cmd/rosee.json)

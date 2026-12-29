@@ -32,7 +32,7 @@
 - Nouvelle icône du plugin
 - Nouvelles icônes du widget Tendance, adaptées aux thèmes clair et sombre
 - Tendance numérique : historisée à la création, avec la case "Afficher les statistiques" cochée
-- Nouveau widget universel de l'équipement (Dashboard et mobile) : mesures choisies dans la configuration, résultats des calculs, icône de la tendance, statistiques et historique des commandes historisées (option "Template de widget" de la configuration avancée de l'équipement)
+- Nouveau widget universel de l'équipement (Dashboard et mobile) : mesures choisies dans la configuration, résultats des calculs, icône de la tendance et historique des commandes historisées (option "Template de widget" de la configuration avancée de l'équipement)
 - Affichage de la valeur actuelle de la commande choisie dans la configuration
 - Nouvelle option "Recopier la donnée du paramètre dans la commande" (Pression Atmosphérique) : désactivée par défaut pour les nouveaux équipements, activée à la mise à jour pour les équipements qui ont déjà la commande
 - Correction : erreur si le champ Pression Atmosphérique est vide

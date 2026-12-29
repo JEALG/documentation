@@ -32,7 +32,7 @@
 - Widget : taille de l'icône (ou de l'image) et de la valeur principale adaptée à la largeur de la tuile
 - Widget : images animées dans l'en-tête (rosée, givre, rosée + givre, humidité absolue, température ressentie) et flèches de tendance animées, en version claire et sombre selon le thème de Jeedom
 - Nouvelle icône du plugin
-- Nouveau widget universel de l'équipement (Dashboard et mobile) : mesures choisies dans la configuration, résultats des calculs, statistiques et historique des commandes historisées (option "Template de widget" de la configuration avancée de l'équipement)
+- Nouveau widget universel de l'équipement (Dashboard et mobile) : mesures choisies dans la configuration, résultats des calculs et historique des commandes historisées (option "Template de widget" de la configuration avancée de l'équipement)
 - Nouveau paramètre facultatif "Direction du Vent", utilisé uniquement par le widget (boussole)
 - Affichage de la valeur actuelle des commandes choisies dans la configuration
 - Nouvelle option "Recopier les données des paramètres dans les commandes" (Température, Humidité Relative, Vitesse du Vent) : désactivée par défaut pour les nouveaux équipements, activée à la mise à jour pour les équipements qui ont déjà ces commandes
