@@ -15,6 +15,8 @@ Ejemplo de configuración
 
 ## Ejemplo de configuración
 
-<img src="../images/metar_infos_screenshot2.png" alt="Equipamiento" width="900" />
+<img src="../images/metar_infos_screenshot2.png" alt="Equipement" width="900" />
 
-<img src="../images/metar_infos_screenshot3.png" alt="Panel de control" width="500" />
+<img src="../images/metar_widget_dark.png" alt="Dashboard" width="500" />
+
+<img src="../images/metar_widget.png" alt="Dashboard" width="500" />

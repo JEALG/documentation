@@ -21,4 +21,4 @@
 
 > Check the boxes next to the desired information for the device
 >
-> ![Command](../{{site.img}}/horoscope_command.png)
+> ![Command](../{{site.img}}/horoscope_commande.png)

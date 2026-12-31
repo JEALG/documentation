@@ -36,7 +36,7 @@ The plugin does not require any special configuration.
 
 > In the device settings, select the airport or manually enter the ICAO code
 
-<img src="../images/airport_selection.png" alt="Airport Selection" width="900" />
+<img src="../images/choix_aeroport.png" alt="Airport Selection" width="900" />
 
 > Information type: Select the data type—either METAR or METAR and TAF
 

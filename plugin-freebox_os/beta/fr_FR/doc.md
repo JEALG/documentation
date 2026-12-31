@@ -62,7 +62,7 @@ Les équipements suivants vont être créés. Pour chaque équipement, le tablea
 
 ### Afficheur LCD
 
-<img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/eq_LCD.png" alt="LCD" width="40" />
+<img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/eq_lcd.png" alt="LCD" width="40" />
 
 Toujours créé.
 
@@ -386,7 +386,7 @@ Les contacts sont ceux du répertoire de la Freebox (celui des téléphones de l
 
 ### VM
 
-<img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/eq_VM.png" alt="VM" width="40" />
+<img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/eq_vm.png" alt="VM" width="40" />
 
 Un équipement par VM, seulement si la box est compatible.
 

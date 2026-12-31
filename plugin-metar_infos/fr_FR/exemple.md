@@ -17,4 +17,6 @@ Exemple de configuration
 
 <img src="../images/metar_infos_screenshot2.png" alt="Equipement" width="900" />
 
-<img src="../images/metar_infos_screenshot3.png" alt="Dashboard" width="500" />
+<img src="../images/metar_widget_dark.png" alt="Dashboard" width="500" />
+
+<img src="../images/metar_widget.png" alt="Dashboard" width="500" />
