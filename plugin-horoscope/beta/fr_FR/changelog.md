@@ -10,6 +10,12 @@
 
 ## Info Changelog BETA
 
+## 2027
+
+### 02/01/2027
+
+- Mise à jour de(s) widget(s)
+
 ## 2026
 
 ### 27/12/2026
