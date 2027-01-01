@@ -2,6 +2,15 @@
 
 <img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/Freebox_OS_icon.png" class="pluginLogo" width="100" />
 
+## Wichtig
+
+> **_Zur Erinnerung_**: Wenn keine Informationen zum Update vorliegen, bedeutet dies, dass es sich ausschließlich um Aktualisierungen der Dokumentation, Übersetzungen oder Korrekturen kleinerer Fehler handelt.
+> Die mindestens erforderliche Version des Jeedom-Cores steigt auf {{ site.data.versions.core_min }}.
+> Die mindestens erforderliche Debian-Version steigt auf {{ site.data.versions.debian_min }}.
+> Die mindestens erforderliche Version des Freebox Servers steigt auf {{ site.data.versions.freebox_firmware_min }}.
+>
+> **Achtung: Damit das Plugin funktioniert, muss die Freebox-Server-Version {{ site.data.versions.freebox_firmware_min }} installiert sein.**
+
 ## Dokumentation
 
 ## Beschreibung
@@ -9,7 +18,7 @@
 Mit diesem Plugin können Sie die Informationen Ihres FreeboxOS (Freebox Server Révolution, 4K, DELTA, POP oder Ultra) abrufen und über Widgets oder Szenarien mit den erstellten Befehlen damit interagieren.
 
 >
-> **Der Freebox Server muss die Version {{ site.data.freebox_os.firmware_min }} haben, damit das Plugin funktioniert**
+> **Der Freebox Server muss die Version {{ site.data.versions.freebox_firmware_min }} haben, damit das Plugin funktioniert**
 
 Die in Jeedom verfügbaren Informationen und Befehle Ihres Freebox Servers sind (die Befehle der einzelnen Geräte stehen im Teil **Standardausstattung**):
 
@@ -40,7 +49,7 @@ Die Kopplung ist nur einmal durchzuführen, nach der Installation des Plugins (o
 
 > **Voraussetzungen**
 >
-> - Der Freebox Server muss mindestens die Version **{{ site.data.freebox_os.firmware_min }}** haben.
+> - Der Freebox Server muss mindestens die Version **{{ site.data.versions.freebox_firmware_min }}** haben.
 > - Jeedom muss einen Namen haben (**Einstellungen → System → Konfiguration**, Reiter **Allgemein**): ohne Namen kann die Kopplung nicht fortgesetzt werden.
 > - Während der Kopplung muss die Freebox erreichbar sein: Die Autorisierungsanfrage muss innerhalb kurzer Zeit auf dem Display der Freebox bestätigt werden.
 
@@ -77,7 +86,7 @@ Schaltflächen:
 
 ### Authentifizierung
 
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_04_authentification.png" alt="Authentifizierung" width="600" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_03.png" alt="Authentifizierung" width="600" /></p>
 
 Wenn die Freebox noch nicht mit Jeedom verbunden ist:
 
@@ -153,7 +162,7 @@ Die Anwendung des Plugins benötigt Zugriffsrechte, die direkt in Freebox OS ein
 
 ### Scannen von Geräten
 
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_07_scan.png" alt="Scannen von Geräten" width="600" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_07.png" alt="Scannen von Geräten" width="600" /></p>
 
 - **Scannen von Standardgeräten**: Systemgeräte der Freebox (System, Wifi, Netzwerk, Festplatten, Telefon, Player...).
 - **Scannen der Kindersicherung**: ein Gerät pro Profil der Kindersicherung.

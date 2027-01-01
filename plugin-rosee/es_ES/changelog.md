@@ -2,18 +2,48 @@
 
 <img src="{{site.baseurl}}/plugin-rosee/{{site.img}}/rosee_icon.png" class="pluginLogo" width="100" />
 
+## Importante
+
+> **_Recordatorio_**: si no hay información sobre la actualización, es porque esta se refiere únicamente a la documentación, a las traducciones o a correcciones de errores menores.
+> La versión mínima del core de Jeedom requerida pasa a ser la {{ site.data.versions.core_min }}.
+> La versión mínima de Debian requerida pasa a ser la {{ site.data.versions.debian_min }}.
+
 ## Información sobre el historial de cambios
 
-### Importante
-
-> **_Recordatorio_**: si no hay información sobre la actualización, es porque esta se refiere únicamente a la actualización de la documentación, a traducciones o a correcciones de errores menores.
-
 ## 2026
+
+### 30/12/2026
+
+- Widget: tamaño de los textos adaptado al ancho del mosaico (texto base de 10 a 16 px); presión en Pa de una fuente en hPa (Netatmo, Météo) mostrada en hPa
+- Widget: presentación adaptada al ancho del mosaico (mosaico estrecho: imagen y espacios reducidos, imagen por encima de los valores si es muy estrecho); mediciones bajo el encabezado, en todo el ancho (imagen grande alineada con los valores principales)
+- Corrección: faltas de ortografía en los mensajes, comando «Pré Alerte Humidex» renombrado «Préalerte Humidex» en la actualización (mismo id, escenarios e historial conservados), salvo si se ha modificado su nombre
+- Cálculos: control de los comandos fuente, un valor no actualizado desde hace más de 24 h se señala en el registro y mediante un mensaje en el centro de mensajes (retirado automáticamente cuando el valor vuelve a estar actualizado)
+- Configuración: parámetro «Dirección del viento», utilizado únicamente por el widget, trasladado a la nueva sección «Parámetros adicionales para el widget»
+- Configuración: nueva sección «Recuperar la información meteorológica», rellena los campos con los comandos de los complementos Metar, Météo, weatherForecast o de las sondas Netatmo, una fuente por medición (modificable)
+- Widget: dirección del viento del complemento Metar con viento variable (VRB) mostrada como «Variable» sin flecha, como el widget Metar (en lugar de N 0°)
+- Corrección: comandos bloqueados en un valor fijo en los dispositivos creados con versiones antiguas: fórmula de cálculo reducida a un número (p. ej. 360) eliminada en la actualización del complemento, las fórmulas del usuario se conservan
+- Corrección: widget congelado tras un redibujado (valores antiguos mostrados de nuevo, actualizaciones en directo ignoradas hasta recargar la página)
+- Seguridad: visualización del valor de los comandos de la configuración limitada a los comandos de información (un comando de acción nunca se ejecuta)
+- Widget: tamaño del icono (o de la imagen) y del valor principal adaptado al ancho del mosaico
+- Widget: imágenes animadas en el encabezado (rocío, escarcha, rocío + escarcha, humedad absoluta, temperatura percibida) y flechas de tendencia animadas, en versión clara y oscura según el tema de Jeedom
+- Optimización de los cálculos (humedad absoluta, punto de rocío, punto de escarcha, tendencia, temperatura percibida)
+- Optimización de los registros
+- Nuevos iconos del widget Tendencia, adaptados a los temas claro y oscuro
+- Nuevo widget universal del dispositivo (Panel de control y móvil): mediciones elegidas en la configuración, resultados de los cálculos, icono de la tendencia e historial de los comandos con historial (opción «Plantilla de widget» de la configuración avanzada del dispositivo)
+- Temperatura percibida: nuevo parámetro opcional «Dirección del viento», utilizado únicamente por el widget (brújula)
+- Nueva opción «Copiar los datos de los parámetros en los comandos» (Temperatura, Humedad relativa, Presión atmosférica, Velocidad del viento): desactivada por defecto para los nuevos dispositivos, activada en la actualización para los dispositivos que ya tienen estos comandos
+- Creación de los comandos a partir de un archivo de descripción (core/config/json/cmd/rosee.json)
+- Tendencia numérica: con historial activado al crearse, con la casilla «Mostrar las estadísticas» marcada
+- Corrección: error si un comando fuente (temperatura, humedad, presión, viento) no devuelve un número
+- Corrección: un dispositivo en error ya no impide la actualización de los demás dispositivos por el cron
+- Corrección: control de los comandos huérfanos (temperatura, humedad, presión, viento del dispositivo)
+- Corrección: la actualización del complemento crea los nuevos comandos de los dispositivos
+- Corrección: la alerta de historial de la presión solo concierne ya a la tendencia
 
 ### 19/12/2026
 
 - Configuración de la clave API: desactivación y acceso restringido
-- Core mini: 4,6
+- Core mini: 4.5
 - Debian Mini: 12
 - Eliminación de código para Core 3.x
 

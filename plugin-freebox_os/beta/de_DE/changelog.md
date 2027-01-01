@@ -2,13 +2,16 @@
 
 <img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/Freebox_OS_icon.png" class="pluginLogo" width="100" />
 
-## Info zum Änderungsprotokoll BETA
-
-### Wichtig
+## Wichtig
 
 > **_Zur Erinnerung_**: Wenn keine Informationen zum Update vorliegen, bedeutet dies, dass es sich ausschließlich um Aktualisierungen der Dokumentation, Übersetzungen oder Korrekturen kleinerer Fehler handelt.
+> Die mindestens erforderliche Version des Jeedom-Cores steigt auf {{ site.data.versions.core_min }}.
+> Die mindestens erforderliche Debian-Version steigt auf {{ site.data.versions.debian_min }}.
+> Die mindestens erforderliche Version des Freebox Servers steigt auf {{ site.data.versions.freebox_firmware_min }}.
 >
-> **Achtung: Damit das Plugin funktioniert, muss die Freebox-Server-Version {{ site.data.freebox_os.firmware_min }} installiert sein.**
+> **Achtung: Damit das Plugin funktioniert, muss die Freebox-Server-Version {{ site.data.versions.freebox_firmware_min }} installiert sein.**
+
+## Info zum Änderungsprotokoll BETA
 
 ### Newsfeed
 
@@ -22,7 +25,7 @@ IN ARBEIT
 > **ACHTUNG: ES MUSS EINE NEUE SUCHE NACH STANDARDGERÄTEN UND DER KINDERSICHERUNG DURCHGEFÜHRT WERDEN**
 
 - **Wichtige Informationen**
-  - Mindest-Core: 4.6
+  - Mindest-Core: 4.5
   - Mindest-Debian: 12 (PHP 8.2)
   - Umstellung auf die Freebox-API v16
 

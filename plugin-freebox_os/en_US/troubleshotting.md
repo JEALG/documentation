@@ -23,14 +23,14 @@
 
 - **I'm getting the message "Unknown API version"**
 
-  > **You must have Freebox Server version {{ site.data.freebox_os.firmware_min }} or higher for the plugin to work**
+  > **You must have Freebox Server version {{ site.data.versions.freebox_firmware_min }} or higher for the plugin to work**
 
   > - The Freebox API version is detected automatically: every day, and at each scan of the standard devices. A Jeedom message is added if it has changed.
   > - The version used is shown in the **Settings** step of the pairing wizard (**Freebox API version** field, read-only).
   > - To force a new detection, run the **standard devices scan** again (**Device scan** step of the pairing wizard, or the **Scan standard devices** button on the plugin page).
   > - If the message persists, update the Freebox Server, then run the scan again.
   >
-  > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_07_scan.png" alt="Device scan" width="500" /></p>
+  > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_07.png" alt="Device scan" width="500" /></p>
 
 - **I'm getting the message "unknown host, use IP address or maFreebox.Freebox.fr" and the Demon is not working**
 
@@ -57,7 +57,7 @@
   >
   > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/nom_jeedom_1.png" alt="Missing device_name" width="800" /></p>
   >
-  > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_02_reglage_sans_nom.png" alt="Jeedom Name" width="600" /></p>
+  > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_02_ERROR.png" alt="Jeedom Name" width="600" /></p>
 
 - **CronDaily error with device names that include icons**
 
@@ -112,7 +112,7 @@
 
 - **What is the minimum Freebox Server version?**
 
- > The plugin requires Freebox Server version **{{ site.data.freebox_os.firmware_min }}** or higher.
+ > The plugin requires Freebox Server version **{{ site.data.versions.freebox_firmware_min }}** or higher.
  >
  > The version of your Freebox is shown in Freebox OS:
  > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/firmware.png" alt="Freebox Firmware" width="800" /></p>

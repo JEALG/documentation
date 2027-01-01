@@ -5,9 +5,9 @@
 ## Important
 
 > **_Pour rappel_**, s'il n'y a pas d'information sur la mise à jour, c'est qu'elle concerne uniquement la documentation, les traductions ou des corrections de bugs mineurs.
-> La version minimale du core Jeedom requise passe à la 4.5.
-> La version minimale de Debian requise passe à la 12.
-> La version minimale du Freebox Server requise passe à la {{ site.data.freebox_os.firmware_min }}.
+> La version minimale du core Jeedom requise passe à la {{ site.data.versions.core_min }}.
+> La version minimale de Debian requise passe à la {{ site.data.versions.debian_min }}.
+> La version minimale du Freebox Server requise passe à la {{ site.data.versions.freebox_firmware_min }}.
 
 ## Documentation
 
@@ -16,7 +16,7 @@
 Ce plugin permet de récupérer les informations de votre Freebox OS (Freebox Server Révolution, 4K, Delta, Pop ou Ultra) et d'interagir avec elle via des widgets ou des scénarios reprenant les commandes créées.
 
 >
-> **Il est nécessaire d'avoir la Freebox Serveur en version {{ site.data.freebox_os.firmware_min }} pour que le plugin fonctionne**
+> **Il est nécessaire d'avoir la Freebox Serveur en version {{ site.data.versions.freebox_firmware_min }} pour que le plugin fonctionne**
 
 Les informations et les commandes disponibles de votre Freebox Server dans Jeedom sont (le détail des commandes de chaque équipement est dans la partie **Les équipements standards**) :
 
@@ -47,7 +47,7 @@ L'appairage est à faire une seule fois, après l'installation du plugin (ou apr
 
 > **Prérequis**
 >
-> - Le Freebox Server doit être en version **{{ site.data.freebox_os.firmware_min }}** minimum.
+> - Le Freebox Server doit être en version **{{ site.data.versions.freebox_firmware_min }}** minimum.
 > - Jeedom doit avoir un nom (**Réglages → Système → Configuration**, onglet **Général**) : sans nom, l'appairage ne peut pas continuer.
 > - Il faut pouvoir accéder à la Freebox pendant l'appairage : la demande d'autorisation est à valider sur l'écran de la Freebox, dans un délai court.
 
@@ -84,7 +84,7 @@ Boutons :
 
 ### Authentification
 
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_04_authentification.png" alt="Authentification" width="600" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_03.png" alt="Authentification" width="600" /></p>
 
 Si la Freebox n'est pas encore reliée à Jeedom :
 
@@ -160,7 +160,7 @@ L'application du plugin doit avoir des droits d'accès, à régler directement d
 
 ### Scan des équipements
 
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_07_scan.png" alt="Scan des équipements" width="600" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_07.png" alt="Scan des équipements" width="600" /></p>
 
 - **Scan des équipements standards** : équipements système de la Freebox (système, Wifi, réseau, disques, téléphone, players...).
 - **Scan des Contrôles parentaux** : un équipement par profil du contrôle parental.

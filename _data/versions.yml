@@ -1,0 +1,16 @@
+# Valeurs de version communes à toute la documentation (tous les plugins).
+# Un seul endroit à modifier pour changer une version minimale.
+#
+# Utilisation dans une page :
+#   {{ site.data.versions.core_min }}              -> core Jeedom minimum (tous les plugins)
+#   {{ site.data.versions.debian_min }}            -> Debian minimum (tous les plugins)
+#   {{ site.data.versions.freebox_firmware_min }}  -> Freebox Server minimum (plugin Freebox_OS)
+
+# Version minimale du core Jeedom pour tous les plugins
+core_min: "4.5"
+
+# Version minimale de Debian pour tous les plugins
+debian_min: "12"
+
+# Version minimale du Freebox Server pour que le plugin Freebox_OS fonctionne
+freebox_firmware_min: "4.13.12"

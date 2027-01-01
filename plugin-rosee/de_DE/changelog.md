@@ -2,18 +2,48 @@
 
 <img src="{{site.baseurl}}/plugin-rosee/{{site.img}}/rosee_icon.png" class="pluginLogo" width="100" />
 
+## Wichtig
+
+> **_Zur Erinnerung_**: Wenn keine Informationen zum Update vorliegen, bedeutet dies, dass es sich ausschließlich um die Dokumentation, Übersetzungen oder Korrekturen kleinerer Fehler handelt.
+> Die mindestens erforderliche Version des Jeedom-Cores steigt auf {{ site.data.versions.core_min }}.
+> Die mindestens erforderliche Debian-Version steigt auf {{ site.data.versions.debian_min }}.
+
 ## Info zum Änderungsprotokoll
 
-### Wichtig
-
-> **_Zur Erinnerung_**: Wenn keine Informationen zum Update vorliegen, bedeutet dies, dass es sich ausschließlich um Aktualisierungen der Dokumentation, Übersetzungen oder Korrekturen kleinerer Fehler handelt.
-
 ## 2026
+
+### 30/12/2026
+
+- Widget: Textgröße an die Kachelbreite angepasst (Basistext von 10 bis 16 px); Druck in Pa aus einer Quelle in hPa (Netatmo, Météo) in hPa angezeigt
+- Widget: Darstellung an die Kachelbreite angepasst (schmale Kachel: Bild und Abstände verkleinert, Bild über den Werten bei sehr schmaler Kachel); Messwerte unter der Kopfzeile, über die gesamte Breite (großes Bild an den Hauptwerten ausgerichtet)
+- Korrektur: Rechtschreibfehler in den Meldungen, Befehl „Pré Alerte Humidex“ beim Update in „Préalerte Humidex“ umbenannt (gleiche id, Szenarien und Verlauf erhalten), außer wenn sein Name geändert wurde
+- Berechnungen: Kontrolle der Quellbefehle, ein seit mehr als 24 h nicht aktualisierter Wert wird im Log und durch eine Meldung im Nachrichtenzentrum gemeldet (automatisch entfernt, wenn der Wert wieder aktuell ist)
+- Konfiguration: Parameter „Windrichtung“, nur vom Widget verwendet, in den neuen Abschnitt „Zusätzliche Parameter für das Widget“ verschoben
+- Konfiguration: neuer Abschnitt „Wetterinfos abrufen“, füllt die Felder mit den Befehlen der Plugins Metar, Météo, weatherForecast oder der Netatmo-Fühler aus, eine Quelle pro Messwert (bearbeitbar)
+- Widget: Windrichtung vom Metar-Plugin mit variablem Wind (VRB) als „Variabel“ ohne Pfeil angezeigt, wie das Metar-Widget (statt N 0°)
+- Korrektur: auf einen festen Wert blockierte Befehle auf Geräten, die mit älteren Versionen erstellt wurden: auf eine Zahl reduzierte Berechnungsformel (z. B. 360) beim Plugin-Update entfernt, die Formeln des Benutzers bleiben erhalten
+- Korrektur: Widget nach einem Neuzeichnen eingefroren (alte Werte erneut angezeigt, Live-Aktualisierungen bis zum Neuladen der Seite ignoriert)
+- Sicherheit: Anzeige des Werts der Konfigurationsbefehle auf Info-Befehle beschränkt (ein Aktionsbefehl wird niemals ausgeführt)
+- Widget: Größe des Symbols (oder des Bildes) und des Hauptwerts an die Kachelbreite angepasst
+- Widget: animierte Bilder in der Kopfzeile (Tau, Reif, Tau + Reif, absolute Luftfeuchtigkeit, gefühlte Temperatur) und animierte Trendpfeile, in heller und dunkler Version je nach Jeedom-Theme
+- Optimierung der Berechnungen (absolute Luftfeuchtigkeit, Taupunkt, Vereisungspunkt, Trend, gefühlte Temperatur)
+- Optimierung der Logs
+- Neue Symbole des Trend-Widgets, an das helle und dunkle Theme angepasst
+- Neues universelles Geräte-Widget (Dashboard und mobil): in der Konfiguration gewählte Messwerte, Berechnungsergebnisse, Trendsymbol und Verlauf der Befehle mit aktiviertem Verlauf (Option „Widget-Vorlage“ der erweiterten Konfiguration des Geräts)
+- Gefühlte Temperatur: neuer optionaler Parameter „Windrichtung“, nur vom Widget verwendet (Kompass)
+- Neue Option „Parameterdaten in die Befehle kopieren“ (Temperatur, Relative Luftfeuchtigkeit, Luftdruck, Windgeschwindigkeit): standardmäßig deaktiviert für neue Geräte, beim Update aktiviert für Geräte, die diese Befehle bereits haben
+- Erstellung der Befehle aus einer Beschreibungsdatei (core/config/json/cmd/rosee.json)
+- Numerischer Trend: bei der Erstellung mit aktiviertem Verlauf, mit aktiviertem Kontrollkästchen „Statistiken anzeigen“
+- Korrektur: Fehler, wenn ein Quellbefehl (Temperatur, Luftfeuchtigkeit, Druck, Wind) keine Zahl zurückgibt
+- Korrektur: ein fehlerhaftes Gerät verhindert nicht mehr die Aktualisierung der anderen Geräte durch den Cron
+- Korrektur: Kontrolle der verwaisten Befehle (Temperatur, Luftfeuchtigkeit, Druck, Wind des Geräts)
+- Korrektur: das Plugin-Update erstellt die neuen Befehle der Geräte
+- Korrektur: die Verlaufswarnung des Drucks betrifft nur noch den Trend
 
 ### 19/12/2026
 
 - API-Schlüssel-Konfiguration: Deaktivierung und eingeschränkter Zugriff
-- Core mini: 4,6
+- Core mini: 4.5
 - Debian Mini: 12
 - Entfernung von Code für Core 3.x
 

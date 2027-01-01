@@ -13,7 +13,7 @@
 ### 19/12/2026
 
 - Configuración de la clave API: desactivación y acceso restringido
-- Core mini: 4,6
+- Core mini: 4.5
 - Debian Mini: 12
 - Eliminación de código para Core 3.x
 

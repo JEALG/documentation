@@ -23,14 +23,14 @@
 
 - **Me aparece el mensaje "Versión de API desconocida"**
 
-  > **Para que el complemento funcione, es necesario tener el Freebox Server en la versión {{ site.data.freebox_os.firmware_min }} como mínimo**
+  > **Para que el complemento funcione, es necesario tener el Freebox Server en la versión {{ site.data.versions.freebox_firmware_min }} como mínimo**
 
   > - La versión de la API de la Freebox se detecta automáticamente: cada día y en cada escaneo de los equipos estándar. Se añade un mensaje de Jeedom si ha cambiado.
   > - La versión utilizada se muestra en el paso **Ajustes** del asistente de emparejamiento (campo **Versión API de la Freebox**, no modificable).
   > - Para forzar una nueva detección, vuelva a lanzar el **escaneo de los equipos estándar** (paso **Escaneo de los equipos** del asistente de emparejamiento, o botón **Escaneo de equipos estándar** de la página del complemento).
   > - Si el mensaje persiste, actualice el Freebox Server y vuelva a lanzar el escaneo.
   >
-  > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_07_scan.png" alt="Escaneo de los equipos" width="500" /></p>
+  > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_07.png" alt="Escaneo de los equipos" width="500" /></p>
 
 - **Me aparece el mensaje "host desconocido, utiliza la dirección IP o maFreebox.Freebox.fr" y el demonio no funciona**
 
@@ -57,7 +57,7 @@
   >
   > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/nom_jeedom_1.png" alt="Falta el nombre del dispositivo" width="800" /></p>
   >
-  > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_02_reglage_sans_nom.png" alt="Nombre de Jeedom" width="600" /></p>
+  > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_02_ERROR.png" alt="Nombre de Jeedom" width="600" /></p>
 
 - **Error de CronDaily con nombres de dispositivos que incluyen iconos**
 
@@ -112,7 +112,7 @@
 
 - **¿Cuál es la versión mínima del Freebox Server?**
 
- > El complemento necesita el Freebox Server en la versión **{{ site.data.freebox_os.firmware_min }}** como mínimo.
+ > El complemento necesita el Freebox Server en la versión **{{ site.data.versions.freebox_firmware_min }}** como mínimo.
  >
  > La versión de su Freebox se muestra en Freebox OS:
  > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/firmware.png" alt="Firmware de Freebox" width="800" /></p>

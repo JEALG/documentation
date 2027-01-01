@@ -2,38 +2,38 @@
 
 <img src="{{site.baseurl}}/plugin-rosee/{{site.img}}/rosee_icon.png" class="pluginLogo" width="100" />
 
-## Configuration Example
+## Configuration example
 
-### View the list of devices
+### View of the device list
 
-![example overview](../{{site.img}}/rosee_screenshot1.png)
+![overview example](../{{site.img}}/rosee_screenshot1.png)
 
-### "Dew Point and Frost Point" Calculation
+### "Dew Point and Frost Point" calculation
 
-![example equipment](../{{site.img}}/rosee_screenshot2.png)
-![Example Commands](../{{site.img}}/rosee_screenshot3.png)
+![device example](../{{site.img}}/rosee_screenshot2.png)
+![commands example](../{{site.img}}/rosee_screenshot3.png)
 
-### "Dew Point" Calculation
+### "Frost Point" calculation
 
-![example of frost protection equipment](../{{site.img}}/rosee_screenshot2_g.png)
-![Example commands for frost protection](../{{site.img}}/rosee_screenshot3_g.png)
+![frost device example](../{{site.img}}/rosee_screenshot4.png)
+![frost commands example](../{{site.img}}/rosee_screenshot5.png)
 
-### "Dew Point" Calculation
+### "Dew Point" calculation
 
-![example: Rosée equipment](../{{site.img}}/rosee_screenshot2_r.png)
-![example commands for Rosée](../{{site.img}}/rosee_screenshot3_r.png)
+![dew device example](../{{site.img}}/rosee_screenshot6.png)
+![dew commands example](../{{site.img}}/rosee_screenshot7.png)
 
-### "Absolute Humidity" Calculation
+### "Absolute humidity" calculation
 
-![Example: Humidity Monitoring Equipment](../{{site.img}}/rosee_screenshot2_h.png)
-![Example Humidity Commands](../{{site.img}}/rosee_screenshot3_h.png)
+![Humidity device example](../{{site.img}}/rosee_screenshot8.png)
+![Humidity commands example](../{{site.img}}/rosee_screenshot9.png)
 
-### "Weather Trend" Calculation
+### "Weather Trend" calculation
 
-![Example of Trendy Equipment](../{{site.img}}/rosee_screenshot2_t.png)
-![Example Commands: Trend](../{{site.img}}/rosee_screenshot3_t.png)
+![Trend device example](../{{site.img}}/baro_screenshot1.png)
+![Trend commands example](../{{site.img}}/baro_screenshot2.png)
 
-### "Feels-Like Temperature" Calculation
+### "Feels-like temperatures" calculation
 
-![Example equipment: Perceived temperatures](../{{site.img}}/rosee_screenshot2_tt.png)
-![Example Commands: Perceived Temperatures](../{{site.img}}/rosee_screenshot3_tt.png)
+![Feels-like temperatures device example](../{{site.img}}/temperature_screenshot1.png)
+![Feels-like temperatures commands example](../{{site.img}}/temperature_screenshot2.png)

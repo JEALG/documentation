@@ -4,7 +4,11 @@
 
 ## Importante
 
-> Esta documentación se encuentra alojada de forma provisional a la espera de que vuelva a estar operativo el sitio web oficial.
+> **_Recordatorio_**: si no hay información sobre la actualización, es porque esta se refiere únicamente a la actualización de la documentación, a traducciones o a correcciones de errores menores.
+> La versión mínima requerida del core de Jeedom pasa a la {{ site.data.versions.core_min }}.
+> La versión mínima requerida de Debian pasa a la {{ site.data.versions.debian_min }}.
+
+> **_Otra información_**: este registro de cambios se aloja de forma provisional a la espera de que vuelva a estar operativo el sitio web oficial.
 
 ## Descripción
 

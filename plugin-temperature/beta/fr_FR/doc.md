@@ -5,8 +5,8 @@
 ## Important
 
 > **_Pour rappel_**, s'il n'y a pas d'information sur la mise à jour, c'est qu'elle concerne uniquement la documentation, les traductions ou des corrections de bugs mineurs.
-> La version minimale du core Jeedom requise passe à la 4.5.
-> La version minimale de Debian requise passe à la 12.
+> La version minimale du core Jeedom requise passe à la {{ site.data.versions.core_min }}.
+> La version minimale de Debian requise passe à la {{ site.data.versions.debian_min }}.
 
 ## Documentation BETA
 

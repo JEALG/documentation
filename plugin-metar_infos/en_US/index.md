@@ -4,7 +4,11 @@
 
 ## Important
 
-> This documentation is temporarily hosted while we await the official website's return to service
+> **_Please note_**: If there is no information about the update, it means that the update consists solely of documentation updates, translations, or minor bug fixes.
+> The minimum required Jeedom core version is now {{ site.data.versions.core_min }}.
+> The minimum required Debian version is now {{ site.data.versions.debian_min }}.
+
+> **_Other info_**: this changelog is temporarily hosted while we await the official website's return to service.
 
 ## Description
 

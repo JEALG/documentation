@@ -23,14 +23,14 @@
 
 - **J'ai le message "Version d'API inconnue"**
 
-  > **Il est nécessaire d'avoir le Freebox Server en version {{ site.data.freebox_os.firmware_min }} minimum pour que le plugin fonctionne.**
+  > **Il est nécessaire d'avoir le Freebox Server en version {{ site.data.versions.freebox_firmware_min }} minimum pour que le plugin fonctionne.**
 
   > - La version de l'API de la Freebox est détectée automatiquement : chaque jour, et à chaque scan des équipements standards. Un message Jeedom est ajouté si elle a changé.
   > - La version utilisée est affichée dans l'étape **Réglages** de l'assistant d'appairage (champ **Version API de la Freebox**, non modifiable).
   > - Pour forcer une nouvelle détection, relancer le **Scan des équipements standards** (étape **Scan des équipements** de l'assistant d'appairage, ou bouton **Scan - équipements standards** de la page du plugin).
   > - Si le message persiste, mettre à jour le Freebox Server puis relancer le scan.
   >
-  > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_07_scan.png" alt="Scan des équipements" width="500" /></p>
+  > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_07.png" alt="Scan des équipements" width="500" /></p>
 
 - **J'ai le message "unknown host, use IP address or maFreebox.Freebox.fr" et le démon NOK**
 
@@ -57,7 +57,7 @@
   >
   > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/nom_jeedom_1.png" alt="Missing device_name" width="800" /></p>
   >
-  > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_02_reglage_sans_nom.png" alt="Nom Jeedom" width="600" /></p>
+  > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_02_ERROR.png" alt="Nom Jeedom" width="600" /></p>
 
 - **Erreur CronDaily avec des noms d'appareils avec des icônes**
 
@@ -112,7 +112,7 @@
 
 - **Quelle est la version minimale du Freebox Server ?**
 
- > Le plugin nécessite le Freebox Server en version **{{ site.data.freebox_os.firmware_min }}** minimum.
+ > Le plugin nécessite le Freebox Server en version **{{ site.data.versions.freebox_firmware_min }}** minimum.
  >
  > La version de votre Freebox est affichée dans Freebox OS :
  > <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/firmware.png" alt="Firmware Freebox" width="800" /></p>

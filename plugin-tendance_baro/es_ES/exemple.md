@@ -4,11 +4,7 @@
 
 ## Ejemplo de configuración
 
-### Vista de la lista de equipos
+### Cálculo «Tendencia meteorológica»
 
-![Ejemplo: visión general](../{{site.img}}/baro_screenshot1.png)
-
-### Ejemplo de configuración
-
-![ejemplo de equipamiento](../{{site.img}}/baro_screenshot2.png)
-![Ejemplos de comandos](../{{site.img}}/baro_screenshot3.png)
+![ejemplo dispositivo Tendencia](../{{site.img}}/baro_screenshot1.png)
+![ejemplo comandos Tendencia](../{{site.img}}/baro_screenshot2.png)

@@ -4,36 +4,36 @@
 
 ## Ejemplo de configuración
 
-### Vista de la lista de equipos
+### Vista de la lista de dispositivos
 
-![Ejemplo: visión general](../{{site.img}}/rosee_screenshot1.png)
+![ejemplo vista de conjunto](../{{site.img}}/rosee_screenshot1.png)
 
-### Cálculo del «punto de rocío y punto de escarcha»
+### Cálculo «Punto de rocío y punto de escarcha»
 
-![ejemplo de equipamiento](../{{site.img}}/rosee_screenshot2.png)
-![Ejemplos de comandos](../{{site.img}}/rosee_screenshot3.png)
+![ejemplo dispositivo](../{{site.img}}/rosee_screenshot2.png)
+![ejemplo comandos](../{{site.img}}/rosee_screenshot3.png)
 
-### Cálculo del «punto de escarcha»
+### Cálculo «Punto de escarcha»
 
-![ejemplo de equipo contra las heladas](../{{site.img}}/rosee_screenshot2_g.png)
-![Ejemplo de comandos para la escarcha](../{{site.img}}/rosee_screenshot3_g.png)
+![ejemplo dispositivo escarcha](../{{site.img}}/rosee_screenshot4.png)
+![ejemplo comandos escarcha](../{{site.img}}/rosee_screenshot5.png)
 
-### Cálculo del «punto de rocío»
+### Cálculo «Punto de rocío»
 
-![Ejemplo de equipamiento Rosée](../{{site.img}}/rosee_screenshot2_r.png)
-![Ejemplo de comandos de Rosée](../{{site.img}}/rosee_screenshot3_r.png)
+![ejemplo dispositivo rocío](../{{site.img}}/rosee_screenshot6.png)
+![ejemplo comandos rocío](../{{site.img}}/rosee_screenshot7.png)
 
-### Cálculo de la «humedad absoluta»
+### Cálculo «Humedad absoluta»
 
-![Ejemplo de equipo: humedad](../{{site.img}}/rosee_screenshot2_h.png)
-![Ejemplo de comandos de humedad](../{{site.img}}/rosee_screenshot3_h.png)
+![ejemplo dispositivo Humedad](../{{site.img}}/rosee_screenshot8.png)
+![ejemplo comandos Humedad](../{{site.img}}/rosee_screenshot9.png)
 
-### Cálculo de la «tendencia meteorológica»
+### Cálculo «Tendencia meteorológica»
 
-![Ejemplo de equipamiento de última tendencia](../{{site.img}}/rosee_screenshot2_t.png)
-![Ejemplos de comandos de Tendance](../{{site.img}}/rosee_screenshot3_t.png)
+![ejemplo dispositivo Tendencia](../{{site.img}}/baro_screenshot1.png)
+![ejemplo comandos Tendencia](../{{site.img}}/baro_screenshot2.png)
 
-### Cálculo de las «temperaturas percibidas»
+### Cálculo «Temperaturas percibidas»
 
-![Ejemplo de equipamiento: temperaturas percibidas](../{{site.img}}/rosee_screenshot2_tt.png)
-![Ejemplo de comandos: Temperaturas percibidas](../{{site.img}}/rosee_screenshot3_tt.png)
+![ejemplo dispositivo Temperaturas percibidas](../{{site.img}}/temperature_screenshot1.png)
+![ejemplo comandos Temperaturas percibidas](../{{site.img}}/temperature_screenshot2.png)

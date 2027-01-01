@@ -2,6 +2,15 @@
 
 <img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/Freebox_OS_icon.png" class="pluginLogo" width="100" />
 
+## Important
+
+> **_Please note_**: If there is no information about the update, it means that the update consists solely of documentation updates, translations, or minor bug fixes.
+> The minimum required Jeedom core version is now {{ site.data.versions.core_min }}.
+> The minimum required Debian version is now {{ site.data.versions.debian_min }}.
+> The minimum required Freebox Server version is now {{ site.data.versions.freebox_firmware_min }}.
+>
+> **Note: You must have Freebox Server version {{ site.data.versions.freebox_firmware_min }} for the plugin to work.**
+
 ## Documentation
 
 ## Description
@@ -9,7 +18,7 @@
 This plugin retrieves information from your FreeboxOS (Freebox Server Révolution, 4K, DELTA, POP or Ultra) and lets you interact with it through widgets or scenarios using the created commands.
 
 >
-> **The Freebox Server must be on version {{ site.data.freebox_os.firmware_min }} for the plugin to work**
+> **The Freebox Server must be on version {{ site.data.versions.freebox_firmware_min }} for the plugin to work**
 
 The information and commands available from your Freebox Server in Jeedom are (the commands of each device are detailed in the **Standard equipment** part):
 
@@ -40,7 +49,7 @@ The pairing only has to be done once, after installing the plugin (or after chan
 
 > **Prerequisites**
 >
-> - The Freebox Server must be on version **{{ site.data.freebox_os.firmware_min }}** or later.
+> - The Freebox Server must be on version **{{ site.data.versions.freebox_firmware_min }}** or later.
 > - Jeedom must have a name (**Settings → System → Configuration**, **General** tab): without a name, the pairing cannot continue.
 > - You must be able to reach the Freebox during the pairing: the authorization request has to be confirmed on the Freebox screen within a short time.
 
@@ -77,7 +86,7 @@ Buttons:
 
 ### Authentication
 
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_04_authentification.png" alt="Authentication" width="600" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_03.png" alt="Authentication" width="600" /></p>
 
 If the Freebox is not yet linked to Jeedom:
 
@@ -153,7 +162,7 @@ The plugin application needs access rights, to be set directly in Freebox OS:
 
 ### Equipment scanning
 
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_07_scan.png" alt="Equipment scanning" width="600" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_07.png" alt="Equipment scanning" width="600" /></p>
 
 - **Scanning standard equipment**: system devices of the Freebox (system, Wifi, network, disks, phone, players...).
 - **Parental Controls Scan**: one device per parental control profile.

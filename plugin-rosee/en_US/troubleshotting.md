@@ -4,70 +4,92 @@
 
 ## Troubleshooting
 
-- I don't have any information on that
+- I don't get any information
 
-> Be sure to specify the equipment required for the various calculations.<br/>
-> You can search for devices using the device search button.
+> You must fill in the devices required for the various calculations (temperature, humidity, pressure...).<br/>
+> For each field, the "Search for a command" button lets you select the source command.
 
-- The freezing point is 5°C
+- The frost point is equal to 5 °C
 
-> The temperature exceeds 5°C, so the frost point is no longer calculated and its value is set to 5.
+> When the temperature exceeds 5 °C, the frost point is no longer calculated: its value is set to 5 °C.
 
-- The trend is not calculated
+- The trend calculation is not performed
 
-> You must wait 4 hours to get accurate results when creating the device.
-> The device must have "History" enabled to function and have "Repeat identical values" set to Yes.
+> After the device is created, you must wait 4 h to have a sufficient history and get correct results.<br/>
+> The pressure command history must be enabled, preferably with "Repeat identical values" set to Yes.
 
-## Error message
+- A pressure expressed in Pascals (Pa)
 
-### The "Calculation" field cannot be left blank
+> The calculation expects hectopascals (hPa). A pressure returned in Pa (value above 2000) is automatically converted to hPa (division by 100). A value below 2000 is considered already in hPa and kept as is.
 
-```
-Le champ "Calcul" ne peut être vide
-```
+## Messages
 
-> Make sure the "calculation" field is not empty or equal to "none"<br/>
-
-![Empty Calculation](../{{site.img}}/erreur_calcul_vide.png)
-
-### The "Temperature" field cannot be left blank
+### The CALCULATION TYPE field cannot be empty
 
 ```
-Le champ "Température" ne peut être vide
+Le champ TYPE DE CALCUL ne peut être vide pour l'équipement : <nom de l'équipement>
 ```
 
-> Make sure that a device is selected in the field marked with the blue arrow (see image below)<br/>
+> You must choose a calculation type in the "Calculation Type" field: it cannot be left empty or on "None".
 
-### The "Relative Humidity" field cannot be left blank
+![Empty Calculation Type](../{{site.img}}/type_calcul.png)
 
-```
-Le champ "Humidité Relative" ne peut être vide
-```
-
-> Make sure a device is selected in the field marked with the red arrow (see image below)<br/>
-
-### The "Atmospheric Pressure" field cannot be left blank
+### The ... field cannot be empty
 
 ```
-Le champ "Pression Atmosphérique" ne peut être vide
+Configuration : Le champ <Température / Humidité Relative / Pression Atmosphérique ...> ne peut être vide [<nom de l'équipement>]
 ```
 
-> Make sure a device is selected in the field with the orange arrow (see image below). This error appears only if the **Calculation Type** field has the value **_Weather Trend_**<BR/>
+> A required source command is not filled in. You must select a command using the "Search for a command" button in the field concerned: Temperature (blue arrow), Relative Humidity (red arrow), or Atmospheric Pressure (orange arrow), see image below.
 
-![Empty Calculation](../{{site.img}}/erreur_champ_vide.png)
+![Empty Field](../{{site.img}}/erreur_champ_vide.png)
 
-### The "Pressure" command history must be enabled
+### The ... value cannot be empty
 
 ```
-L'historique de la commande xxx doit être activé
+La valeur : <libellé> (<nom de la commande>) pour l'équipement [<nom de l'équipement>] ne peut être vide
 ```
 
-> The command history for command xx must be enabled.
-(see image below)<br/>
+> The command is indeed selected, but it returns no value. You must check that the source device works and does return a value.
+
+### The ... value must be a number
+
+```
+La valeur : <libellé> (<nom de la commande>) pour l'équipement [<nom de l'équipement>] doit être un nombre : <valeur>
+```
+
+> The command returns a value that is not numeric (text, unit stuck to the value...). You must check the source command so that it returns a numeric value.
+
+### The ... value has not been updated for more than 24 h
+
+```
+La valeur : <libellé> (<nom de la commande>) n'a pas été mise à jour depuis plus de 24 h (<date>). Vérifier l'équipement source
+```
+
+> This message from the message center reports a source command that is no longer updating. The value used for the calculation may be outdated: you must check the source device. The message disappears as soon as the value is up to date again.
+
+### The Pressure command history must be enabled
+
+```
+L'historique de la commande <nom de la commande> doit être activé
+```
+
+> Message from the message center shown for the "Weather Trend" calculation: the pressure command history must be enabled (see images below).
 
 ![History](../{{site.img}}/pression1.png)
 <br/>
 ![History](../{{site.img}}/pression2.png)
 
-In some cases, it is also recommended to enable "Repeat identical values" to avoid errors during calculations
+In some cases, it is also recommended to enable "Repeat identical values" to avoid the error during the calculations.
+
 ![History](../{{site.img}}/pression3.png)
+
+> When the history is properly enabled, the device log confirms it in green: "The command ... history is properly enabled".
+
+### Atmospheric pressure too low for the calculation
+
+```
+Pression atmosphérique trop faible pour le calcul : <valeur> hPa
+```
+
+> The pressure used is too low to be usable (aberrant value or incorrect unit). You must check the pressure command and its unit.

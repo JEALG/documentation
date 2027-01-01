@@ -8,7 +8,7 @@ L'appairage relie Jeedom à la Freebox : la Freebox autorise l'application du pl
 
 > **Prérequis**
 >
-> - Le Freebox Server doit être en version **{{ site.data.freebox_os.firmware_min }}** minimum.
+> - Le Freebox Server doit être en version **{{ site.data.versions.freebox_firmware_min }}** minimum.
 > - Jeedom doit avoir un nom (**Réglages → Système → Configuration**, onglet **Général**) : sans nom, l'appairage ne peut pas continuer.
 > - Il faut pouvoir accéder à la Freebox pendant l'appairage : la demande d'autorisation est à valider sur l'écran de la Freebox, dans un délai court.
 
@@ -20,14 +20,19 @@ Sur la page principale du plugin, cliquer sur **Appairage**.
 
 ### Présentation de l'assistant
 
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_01_accueil.png" alt="Assistant d'appairage" width="600" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_01.png" alt="Assistant d'appairage" width="700" /></p>
 
 - **Tout en haut** : la barre de progression de l'appairage (verte à la fin, rouge en cas d'erreur).
 - **Sous la barre de progression** : le logo de la Freebox à gauche, celui de Jeedom à droite, reliés par des flèches animées dans les deux sens (en rouge de la Freebox vers Jeedom, en vert de Jeedom vers la Freebox). Au milieu des flèches, un cadenas indique l'état de la connexion :
   - **cadenas fermé**, qui passe du rouge au vert : connexion sécurisée (HTTPS) active ;
   - **cadenas ouvert**, qui clignote en orange et se balance : connexion non sécurisée (HTTP), à activer à l'étape **Sécurité**.
-- **Sous les logos** : les étapes de l'assistant. L'étape en cours est en rouge, les étapes passées en vert.
+
+<div style="display:flex;flex-wrap:wrap;gap:15px;align-items:flex-start"><figure style="flex:1 1 300px;margin:0;text-align:center"><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_08_HTTP-1.png" alt="En-tête, cadenas ouvert" style="width:100%" /><figcaption><i>Cadenas ouvert : connexion non sécurisée (HTTP)</i></figcaption></figure><figure style="flex:1 1 300px;margin:0;text-align:center"><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_08_HTTPS-1.png" alt="En-tête, cadenas fermé" style="width:100%" /><figcaption><i>Cadenas fermé : connexion sécurisée (HTTPS)</i></figcaption></figure></div>
+
+- **Sous les logos** : les étapes de l'assistant (Accueil, Réglages, Authentification, Droits, Sécurité, Freebox Delta, Scan des équipements, Fin). L'étape en cours est en rouge, les étapes passées en vert.
 - **Sous les étapes** : tous les boutons, toujours à la même position : **Précédent** à gauche, au centre le bouton **Documentation** (qui ouvre cette page) avec les boutons propres à l'étape en cours (Sauvegarder, Lancement de l'authentification, Vérification des droits...), **Suivant** à droite.
+
+> En cas de blocage, un triangle orange de danger remplace le cadenas au milieu des flèches : il signale l'étape à corriger avant de pouvoir continuer (Jeedom sans nom, droits obligatoires manquants...).
 
 ### Étape 1 : Accueil
 
@@ -35,7 +40,7 @@ Cliquer sur **Suivant** pour commencer.
 
 ### Étape 2 : Réglages
 
-<div style="display:flex;flex-wrap:wrap;gap:15px;align-items:flex-start"><figure style="flex:1 1 300px;margin:0;text-align:center"><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_02_reglage.png" alt="Réglages" style="width:100%" /><figcaption><i>&nbsp;</i></figcaption></figure><figure style="flex:1 1 300px;margin:0;text-align:center"><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_02_reglage_debug.png" alt="Réglages en mode debug" style="width:100%" /><figcaption><i>Log du plugin en mode Debug</i></figcaption></figure></div>
+<div style="display:flex;flex-wrap:wrap;gap:15px;align-items:flex-start"><figure style="flex:1 1 300px;margin:0;text-align:center"><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_02.png" alt="Réglages" style="width:100%" /><figcaption><i>&nbsp;</i></figcaption></figure><figure style="flex:1 1 300px;margin:0;text-align:center"><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_02_DEBUG.png" alt="Réglages en mode debug" style="width:100%" /><figcaption><i>Log du plugin en mode Debug</i></figcaption></figure></div>
 
 - **IP Freebox** : adresse de connexion de la Freebox _(par défaut : mafreebox.freebox.fr)_.
 - **Nom de l'équipement connecté** : le nom de Jeedom, non modifiable ici.
@@ -63,39 +68,13 @@ Boutons :
 
   Les valeurs sont enregistrées tout de suite (pas besoin de cliquer sur **Sauvegarder**). L'appairage est conservé : il n'est pas nécessaire de refaire l'authentification. L'objet par défaut, l'option Air Média, les réglages de la Freebox Delta et les équipements ne sont pas modifiés.
 
-### Étape 3 : Sécurité
-
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_03_securite.png" alt="Sécurité : connexion non sécurisée" width="600" /></p>
-
-Cette étape active la connexion sécurisée (HTTPS) entre Jeedom et la Freebox : les échanges sont chiffrés, le jeton de session et les réglages envoyés à la box ne circulent plus en clair sur le réseau. Le certificat de la box est vérifié avec les autorités de certification Freebox (et Iliadbox pour l'Italie) fournies avec le plugin. Free demande à toutes les applications de passer en HTTPS : l'accès en HTTP sera supprimé un jour.
-
-Elle est placée avant l'authentification : la clé de l'application, donnée par la Freebox lors de l'authentification, est ainsi échangée par une connexion sécurisée.
-
-- **Adresse de la Freebox** : adresse saisie à l'étape **Réglages**, rappelée ici.
-- **Connexion sécurisée (HTTPS)** : case à cocher, enregistrée avec le bouton **Sauvegarder**.
-
-Boutons :
-
-- **Tester** : teste la connexion sécurisée sans rien enregistrer et affiche le résultat : adresse testée, certificat de la box, autorité qui l'a émis, date de fin de validité, modèle de la box et temps de réponse. En cas d'échec, l'erreur est affichée avec un conseil.
-- **Sauvegarder** : enregistre le choix. Pour l'activation, la connexion est d'abord testée : elle n'est activée que si le test réussit. Si le démon tourne, il est relancé pour rouvrir la connexion avec la Freebox.
-
-Quand la connexion sécurisée est active, le test est lancé automatiquement à l'ouverture de l'étape : le résultat et les informations du certificat s'affichent sans cliquer sur **Tester**.
-
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_03_securite_actif.png" alt="Sécurité : connexion sécurisée active" width="600" /></p>
-
-> Par défaut, la connexion sécurisée est activée pour une nouvelle installation et après un **Reset de la configuration**. Après une mise à jour du plugin, la connexion reste en HTTP jusqu'à ce qu'elle soit activée dans cette étape. Il n'est pas nécessaire de refaire l'authentification : ouvrir l'assistant, aller à l'étape **Sécurité**, activer la connexion puis fermer la fenêtre.
+> **Jeedom sans nom.** Si Jeedom n'a pas de nom, le champ **Nom de l'équipement connecté** est vide, un triangle de danger s'affiche dans l'en-tête et le message _« Votre Jeedom n'a pas de Nom, il est impossible de continuer l'appairage »_ apparaît : l'appairage est bloqué. Donner un nom à Jeedom (**Réglages → Système → Configuration**, onglet **Général**), puis rouvrir l'assistant.
 >
-> Le chiffrement demande un peu plus de temps à chaque échange avec la Freebox : quelques millisecondes par requête sur le réseau local, ce qui peut rallonger légèrement les actualisations et la recherche des équipements. Le temps de réponse mesuré est affiché après le test.
->
-> Le certificat est établi pour le nom de la box : avec une adresse IP (ex. 192.168.1.254) dans **IP Freebox**, la vérification échoue. Utiliser l'adresse **mafreebox.freebox.fr**.
->
-> L'état de la connexion sécurisée est aussi affiché dans la fenêtre **Santé** du plugin et dans les informations envoyées sur Community.
->
-> Si la connexion sécurisée est active et que l'adresse saisie à l'étape **Réglages** ne permet pas de vérifier le certificat (adresse IP par exemple), le plugin repasse en HTTP lors de la sauvegarde et un message l'indique.
+> <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_02_ERROR.png" alt="Réglages : Jeedom sans nom" width="600" /></p>
 
-### Étape 4 : Authentification
+### Étape 3 : Authentification
 
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_04_authentification.png" alt="Authentification" width="600" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_03.png" alt="Authentification" width="700" /></p>
 
 Si la Freebox n'est pas encore reliée à Jeedom :
 
@@ -116,9 +95,9 @@ L'assistant suit la demande et affiche son état :
 
 Si la Freebox est déjà reliée, cliquer directement sur **Suivant**.
 
-### Étape 5 : Droits
+### Étape 4 : Droits
 
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_05_droits.png" alt="Droits" width="600" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_04.png" alt="Droits : tous les droits accordés" width="700" /></p>
 
 L'application du plugin doit avoir des droits d'accès, à régler directement dans Freebox OS :
 
@@ -149,6 +128,10 @@ Vérification :
 - Quand tous les droits obligatoires sont accordés, le bouton **Suivant** devient visible.
 - **Ignorer Vérification des droits** passe à l'étape suivante sans vérification (déconseillé : les fonctions sans droit ne marcheront pas).
 
+Tant qu'il manque un droit obligatoire, un triangle de danger s'affiche dans l'en-tête, le tableau passe en rouge (**NOK**) et le résumé liste les droits manquants.
+
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_04_NOK.png" alt="Droits : droits obligatoires manquants" width="700" /></p>
+
 | Droit | Obligatoire | Utilisé pour |
 |---|---|---|
 | Accès au contrôle parental (Parental) | Oui | Contrôle parental, gestion réseau |
@@ -172,9 +155,55 @@ Vérification :
 >
 > Les droits sont aussi indiqués dans les informations envoyées sur Community (ligne **Droits**).
 
+### Étape 5 : Sécurité
+
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_05.png" alt="Sécurité : connexion sécurisée active" width="700" /></p>
+
+Cette étape active la connexion sécurisée (HTTPS) entre Jeedom et la Freebox : les échanges sont chiffrés, le jeton de session et les réglages envoyés à la box ne circulent plus en clair sur le réseau. Le certificat de la box est vérifié avec les autorités de certification Freebox (et Iliadbox pour l'Italie) fournies avec le plugin. Free demande à toutes les applications de passer en HTTPS : l'accès en HTTP sera supprimé un jour.
+
+- **Adresse de la Freebox** : adresse saisie à l'étape **Réglages**, rappelée ici.
+- **Chiffrer les échanges Jeedom ↔ Freebox** : interrupteur de la connexion sécurisée (HTTPS), enregistré avec le bouton **Sauvegarder**.
+
+Boutons :
+
+- **Tester** : teste la connexion sécurisée sans rien enregistrer et affiche le résultat : adresse testée, certificat de la box, autorité qui l'a émis, date de fin de validité, modèle de la box et temps de réponse. En cas d'échec, l'erreur est affichée avec un conseil. Le détail est aussi accessible via **Détails de la connexion sécurisée**, en bas de la fenêtre.
+- **Sauvegarder** : enregistre le choix. Pour l'activation, la connexion est d'abord testée : elle n'est activée que si le test réussit. Si le démon tourne, il est relancé pour rouvrir la connexion avec la Freebox.
+- **Lancer Diagnostic** : ouvre le diagnostic du plugin pour aller plus loin en cas de souci.
+
+Quand la connexion sécurisée est active, le test est lancé automatiquement à l'ouverture de l'étape : le bandeau vert _« Connexion sécurisée OK : certificat de la Freebox vérifié »_ et les informations du certificat s'affichent sans cliquer sur **Tester**.
+
+#### Recommandations de sécurité de la box
+
+En plus du chiffrement, cette étape affiche un état des principaux réglages de sécurité de la Freebox, avec pour chacun un conseil et, si besoin, un bouton pour appliquer la correction directement depuis l'assistant :
+
+- **Accès distant & connexion sécurisée** : accès distant en HTTPS uniquement _(conseillé : HTTPS uniquement, ou désactivé s'il ne sert pas)_.
+- **VPN** : serveurs VPN ouverts. Conseil : n'en garder qu'un seul ouvert (WireGuard de préférence), fermer les autres (OpenVPN routé et bridge, IPsec IKE et NAT-T, WireGuard, PPTP). Le bouton **Voir la liste** déplie les serveurs et chaque bouton **Fermer VPN...** ferme celui choisi.
+- **Pare-feu IPv6** _(conseillé : activé)_.
+- **FTP** _(conseillé : fermé)_.
+- **BitTorrent** _(conseillé : fermé s'il ne sert pas)_.
+- **DMZ** _(conseillé : désactivée)_.
+- **UPnP IGD** _(conseillé : désactivé, sauf besoin : consoles, jeux)_.
+- **Redirections de ports** _(conseillé : aucune, sauf besoin précis)_.
+
+> Ces recommandations sont des conseils : le plugin ne modifie rien sans votre action. Chaque bouton (Désactiver le pare-feu IPv6, Ouvrir/Fermer..., Activer l'UPnP IGD...) agit sur la Freebox immédiatement.
+
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_05_NON_SAFETY.png" alt="Sécurité : connexion non sécurisée" width="700" /></p>
+
+Quand la connexion n'est pas chiffrée (HTTP), le cadenas de l'en-tête reste ouvert (un triangle de danger peut le remplacer), l'interrupteur **Chiffrer les échanges** est décoché et le bandeau bleu indique _« Connexion non chiffrée (HTTP). Activez le chiffrement puis Sauvegarder pour sécuriser les échanges avec la Freebox »_.
+
+> Par défaut, la connexion sécurisée est activée pour une nouvelle installation et après un **Reset de la configuration**. Après une mise à jour du plugin, la connexion reste en HTTP jusqu'à ce qu'elle soit activée dans cette étape. Il n'est pas nécessaire de refaire l'authentification : ouvrir l'assistant, aller à l'étape **Sécurité**, activer la connexion puis fermer la fenêtre.
+>
+> Le chiffrement demande un peu plus de temps à chaque échange avec la Freebox : quelques millisecondes par requête sur le réseau local, ce qui peut rallonger légèrement les actualisations et la recherche des équipements. Le temps de réponse mesuré est affiché après le test.
+>
+> Le certificat est établi pour le nom de la box : avec une adresse IP (ex. 192.168.1.254) dans **IP Freebox**, la vérification échoue. Utiliser l'adresse **mafreebox.freebox.fr**.
+>
+> L'état de la connexion sécurisée est aussi affiché dans la fenêtre **Santé** du plugin et dans les informations envoyées sur Community.
+>
+> Si la connexion sécurisée est active et que l'adresse saisie à l'étape **Réglages** ne permet pas de vérifier le certificat (adresse IP par exemple), le plugin repasse en HTTP lors de la sauvegarde et un message l'indique.
+
 ### Étape 6 : Freebox Delta
 
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_06_delta.png" alt="Freebox Delta" width="600" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_06.png" alt="Freebox Delta" width="700" /></p>
 
 > Cette étape n'apparaît qu'avec une Freebox Delta : pour les autres box, l'assistant passe directement à l'étape suivante.
 
@@ -186,7 +215,7 @@ Vérification :
 
 ### Étape 7 : Scan des équipements
 
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_07_scan.png" alt="Scan des équipements" width="600" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_07.png" alt="Scan des équipements" width="700" /></p>
 
 Chaque carte lance une recherche : cliquer n'importe où sur la carte ou sur son bouton.
 
@@ -200,41 +229,53 @@ Une fois la recherche terminée, la carte devient grise et la barre de progressi
 
 ### Étape 8 : Fin
 
-<div style="display:flex;flex-wrap:wrap;gap:15px;align-items:flex-start"><figure style="flex:1 1 300px;margin:0;text-align:center"><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_08_fin_securite_actif.png" alt="Appairage terminé, connexion sécurisée" style="width:100%" /><figcaption><i>Connexion sécurisée (HTTPS)</i></figcaption></figure><figure style="flex:1 1 300px;margin:0;text-align:center"><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_08_fin.png" alt="Appairage terminé, connexion non sécurisée" style="width:100%" /><figcaption><i>Connexion non sécurisée (HTTP)</i></figcaption></figure></div>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_08.png" alt="Appairage terminé" width="700" /></p>
 
 L'appairage est terminé : la Freebox et Jeedom sont reliés par des signes =, avec au milieu le cadenas de la connexion : fermé en HTTPS, ouvert en HTTP. Cliquer sur **Fermer** pour fermer la fenêtre. Le démon du plugin démarre automatiquement si sa gestion automatique est activée.
+
+<div style="display:flex;flex-wrap:wrap;gap:15px;align-items:flex-start"><figure style="flex:1 1 300px;margin:0;text-align:center"><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_08_HTTP-2.png" alt="Fin, connexion non sécurisée" style="width:100%" /><figcaption><i>Connexion non sécurisée (HTTP) : cadenas ouvert</i></figcaption></figure><figure style="flex:1 1 300px;margin:0;text-align:center"><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_08_HTTPS-2.png" alt="Fin, connexion sécurisée" style="width:100%" /><figcaption><i>Connexion sécurisée (HTTPS) : cadenas fermé</i></figcaption></figure></div>
 
 ### Problème d'appairage
 
 En cas de problème, passer le log du plugin en mode **Debug** et fournir le log **Freebox_OS** sur le forum. Chaque étape de l'assistant y est indiquée :
 
 ```
-0000|[2026-12-25 12:48:04] INFO  ──────────▶︎ Étape : setting
-0001|[2026-12-25 12:48:04] INFO  ───▶︎ IP : mafreebox.freebox.fr
-0002|[2026-12-25 12:48:04] INFO  ───▶︎ Nom API : Plugin Freebox OS
-0003|[2026-12-25 12:48:04] INFO  ───▶︎ Id API : plugin.freebox.jeedom
-0004|[2026-12-25 12:48:04] INFO  ───▶︎ Nom de votre Jeedom : JAG Jeedom-VM2
-0005|[2026-12-25 12:48:04] INFO  ───▶︎ Objet par défaut : 16
-0006|[2026-12-25 12:48:04] INFO  ───▶︎ Création de l'équipement Air Média : OK
-0007|[2026-12-25 12:48:04] INFO  ───▶︎ Version API Freebox : v16
-0008|[2026-12-25 12:48:05] INFO  ──────────▶︎ Étape : security
-0009|[2026-12-25 12:48:05] DEBUG  [HTTPS] GET https://mafreebox.freebox.fr/api_version ───▶︎ HTTP 200 (10 ms)
-0010|[2026-12-25 12:48:05] INFO  ───▶︎ Connexion sécurisée : OK
-0011|[2026-12-25 12:48:05] INFO  ───▶︎ Test de la connexion sécurisée : OK
-0012|[2026-12-25 12:48:05] INFO  ──────────▶︎ Étape : authentification
-0013|[2026-12-25 12:48:06] INFO  ──────────▶︎ Étape : rights
-0014|[2026-12-25 12:48:06] DEBUG  OK  [Freebox Password]
-0015|[2026-12-25 12:48:06] DEBUG  [get Freebox Open Session Data] : 
-0016|[2026-12-25 12:48:06] INFO  ───▶︎ Les droits sont OK
-0017|[2026-12-25 12:48:07] INFO  ──────────▶︎ Étape : room
-0018|[2026-12-25 12:48:07] INFO  ┌── Recherche des équipements (box) : détails dans le log Freebox_OS_EQ
-0019|[2026-12-25 12:48:07] INFO  ───▶︎ Cron Global Titles ACTIVATION : NOK
-0020|[2026-12-25 12:48:07] INFO  └── Fin de la recherche des équipements (box)
-0021|[2026-12-25 12:48:07] INFO  ┌── Recherche des équipements domotique (Tiles_group) : détails dans le log Freebox_OS_Tiles
-0022|[2026-12-25 12:48:07] INFO  └── Fin de la recherche des équipements domotique (Tiles_group)
-0023|[2026-12-25 12:48:07] INFO  ───▶︎ Compatibilité avec la partie domotique : OK
-0024|[2026-12-25 12:48:08] INFO  ──────────▶︎ Étape : scan
-0025|[2026-12-25 12:48:08] INFO  ──────────▶︎ Étape : end
+0001|[2027-01-01 15:37:22] INFO  ──────────▶︎ Étape : setting
+0002|[2027-01-01 15:37:22] INFO  ───▶︎ Nom API : Plugin Freebox OS
+0003|[2027-01-01 15:37:22] INFO  ───▶︎ IP : mafreebox.freebox.fr
+0004|[2027-01-01 15:37:22] INFO  ───▶︎ Id API : plugin.freebox.jeedom
+0005|[2027-01-01 15:37:22] INFO  ───▶︎ Création de l'équipement Air Média : OK
+0006|[2027-01-01 15:37:22] INFO  ───▶︎ Nom de votre Jeedom : JAG Jeedom-VM2
+0007|[2027-01-01 15:37:22] INFO  ───▶︎ Objet par défaut : 16
+0008|[2027-01-01 15:37:22] INFO  ───▶︎ Version API Freebox : v16
+0009|[2027-01-01 15:37:23] INFO  ──────────▶︎ Étape : authentification
+0010|[2027-01-01 15:37:24] INFO  ──────────▶︎ Étape : rights
+0011|[2027-01-01 15:37:24] DEBUG  OK  [Freebox Password]
+0012|[2027-01-01 15:37:24] DEBUG  [get Freebox Open Session Data] : OK - Droits : parental OK, contacts OK, explorer OK, tv OK, wdo OK, downloader OK, profile OK, camera OK, settings OK, calls OK, home OK, pvr OK, vm OK, player OK
+0013|[2027-01-01 15:37:24] INFO  ───▶︎ Les droits sont OK
+0014|[2027-01-01 15:37:25] INFO  ──────────▶︎ Étape : security
+0015|[2027-01-01 15:37:25] DEBUG  [Freebox Request Connexion] : GET sur l'adresse : https://mafreebox.freebox.fr/api/v16/fw/incoming/
+0016|[2027-01-01 15:37:25] DEBUG  [Freebox Request Result] : 
+0017|[2027-01-01 15:37:25] DEBUG  [Freebox Request Connexion] : GET sur l'adresse : https://mafreebox.freebox.fr/api/v16/connection/ipv6/config/
+0018|[2027-01-01 15:37:25] INFO  ───▶︎ Connexion sécurisée : OK
+0019|[2027-01-01 15:37:25] DEBUG  [HTTPS] GET https://mafreebox.freebox.fr/api_version ───▶︎ HTTP 200 (10 ms)
+0020|[2027-01-01 15:37:25] DEBUG  [Freebox Request Result] :
+0021|[2027-01-01 15:37:25] DEBUG  [Freebox Request Connexion] : GET sur l'adresse : https://mafreebox.freebox.fr/api/v16/ftp/config/
+0022|[2027-01-01 15:37:25] INFO  ───▶︎ Test de la connexion sécurisée : OK
+0023|[2027-01-01 15:37:25] DEBUG  [Freebox Request Result] :
+0024|[2027-01-01 15:37:25] DEBUG  [Freebox Request Connexion] : GET sur l'adresse : https://mafreebox.freebox.fr/api/v16/downloads/
+0025|[2027-01-01 15:37:25] DEBUG  [Freebox Request Connexion] : GET sur l'adresse : https://mafreebox.freebox.fr/api/v16/fw/dmz/
+0026|[2027-01-01 15:37:25] DEBUG  [Freebox Request Result] : {"success":true,"result":{"enabled":false,"ip":""}}
+0027|[2027-01-01 15:37:25] DEBUG  [Freebox Request Connexion] : GET sur l'adresse : https://mafreebox.freebox.fr/api/v16/upnpigd/config/
+0028|[2027-01-01 15:37:25] DEBUG  [Freebox Request Result] : {"success":true,"result":{"enabled":false,"version":1}}
+0029|[2027-01-01 15:37:25] DEBUG  [Freebox Request Connexion] : GET sur l'adresse : https://mafreebox.freebox.fr/api/v16/fw/redir/
+0030|[2027-01-01 15:37:25] INFO  ──────────▶︎ Étape : room
+0031|[2027-01-01 15:37:25] INFO  ┌── Recherche des équipements (box) : détails dans le log Freebox_OS_EQ
+0032|[2027-01-01 15:37:25] INFO  ───▶︎ Cron Global Titles ACTIVATION : NOK
+0033|[2027-01-01 15:37:25] INFO  └── Fin de la recherche des équipements (box)
+0034|[2027-01-01 15:37:25] INFO  ──────────▶︎ Étape : scan
+0035|[2027-01-01 15:37:25] INFO  ───▶︎ Compatibilité avec la partie domotique : NOK
+0036|[2027-01-01 15:37:26] INFO  ──────────▶︎ Étape : end
 ```
 
 <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/debug_log.png" alt="Activation du log en debug" width="600" /></p>

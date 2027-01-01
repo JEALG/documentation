@@ -2,13 +2,16 @@
 
 <img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/Freebox_OS_icon.png" class="pluginLogo" width="100" />
 
-## Changelog Info
-
-### Important
+## Important
 
 > **_Please note_**: If there is no information about the update, it means that the update consists solely of documentation updates, translations, or minor bug fixes.
+> The minimum required Jeedom core version is now {{ site.data.versions.core_min }}.
+> The minimum required Debian version is now {{ site.data.versions.debian_min }}.
+> The minimum required Freebox Server version is now {{ site.data.versions.freebox_firmware_min }}.
 >
-> **Note: You must have Freebox Server version {{ site.data.freebox_os.firmware_min }} for the plugin to work.**
+> **Note: You must have Freebox Server version {{ site.data.versions.freebox_firmware_min }} for the plugin to work.**
+
+## Changelog Info
 
 ### News Feed
 

@@ -4,36 +4,36 @@
 
 ## Konfigurationsbeispiel
 
-### Übersicht über die Geräteliste
+### Ansicht der Geräteliste
 
-![Beispiel: Übersicht](../{{site.img}}/rosee_screenshot1.png)
+![Beispiel Übersicht](../{{site.img}}/rosee_screenshot1.png)
 
-### Berechnung von „Taupunkt und Frostpunkt“
+### Berechnung „Taupunkt und Frostpunkt“
 
-![Beispiel für eine Ausstattung](../{{site.img}}/rosee_screenshot2.png)
-![Beispielbefehle](../{{site.img}}/rosee_screenshot3.png)
+![Beispiel Gerät](../{{site.img}}/rosee_screenshot2.png)
+![Beispiel Befehle](../{{site.img}}/rosee_screenshot3.png)
 
-### Berechnung des „Frostpunkts“
+### Berechnung „Gefrierpunkt“
 
-![Beispiel: Frostschutzausrüstung](../{{site.img}}/rosee_screenshot2_g.png)
-![Beispiel: Befehle für die Frostschutzfunktion](../{{site.img}}/rosee_screenshot3_g.png)
+![Beispiel Gerät Reif](../{{site.img}}/rosee_screenshot4.png)
+![Beispiel Befehle Reif](../{{site.img}}/rosee_screenshot5.png)
 
-### Berechnung des „Taupunkts“
+### Berechnung „Taupunkt“
 
-![Beispiel: Rosée-Ausstattung](../{{site.img}}/rosee_screenshot2_r.png)
-![Beispiel: Befehle für Rosée](../{{site.img}}/rosee_screenshot3_r.png)
+![Beispiel Gerät Tau](../{{site.img}}/rosee_screenshot6.png)
+![Beispiel Befehle Tau](../{{site.img}}/rosee_screenshot7.png)
 
-### Berechnung der „absoluten Luftfeuchtigkeit“
+### Berechnung „Absolute Luftfeuchtigkeit“
 
-![Beispiel: Geräte zur Feuchtigkeitsmessung](../{{site.img}}/rosee_screenshot2_h.png)
-![Beispielbefehle für die Luftfeuchtigkeit](../{{site.img}}/rosee_screenshot3_h.png)
+![Beispiel Gerät Luftfeuchtigkeit](../{{site.img}}/rosee_screenshot8.png)
+![Beispiel Befehle Luftfeuchtigkeit](../{{site.img}}/rosee_screenshot9.png)
 
 ### Berechnung „Wettertrend“
 
-![Beispiel für eine Ausstattung im Trend](../{{site.img}}/rosee_screenshot2_t.png)
-![Beispielbestellungen bei Tendance](../{{site.img}}/rosee_screenshot3_t.png)
+![Beispiel Gerät Trend](../{{site.img}}/baro_screenshot1.png)
+![Beispiel Befehle Trend](../{{site.img}}/baro_screenshot2.png)
 
-### Berechnung der „gefühlten Temperaturen“
+### Berechnung „Gefühlte Temperaturen“
 
-![Beispiel für eine Ausstattung: Gefühlte Temperaturen](../{{site.img}}/rosee_screenshot2_tt.png)
-![Beispielbefehle für gefühlte Temperaturen](../{{site.img}}/rosee_screenshot3_tt.png)
+![Beispiel Gerät Gefühlte Temperaturen](../{{site.img}}/temperature_screenshot1.png)
+![Beispiel Befehle Gefühlte Temperaturen](../{{site.img}}/temperature_screenshot2.png)

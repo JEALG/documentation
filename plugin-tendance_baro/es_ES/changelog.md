@@ -2,18 +2,42 @@
 
 <img src="{{site.baseurl}}/plugin-tendance_baro/{{site.img}}/baro_icon.png" class="pluginLogo" width="100" />
 
-## Información sobre el historial de cambios
-
-### Importante
+## Importante
 
 > **_Recordatorio_**: si no hay información sobre la actualización, es porque esta se refiere únicamente a la actualización de la documentación, a traducciones o a correcciones de errores menores.
+> La versión mínima del core de Jeedom requerida pasa a la {{ site.data.versions.core_min }}.
+> La versión mínima de Debian requerida pasa a la {{ site.data.versions.debian_min }}.
+
+## Información sobre el historial de cambios
 
 ## 2026
+
+### 30/12/2026
+
+- Widget: tamaño de los textos adaptado al ancho del mosaico (texto de base de 10 a 16 px); presión en Pa de una fuente en hPa (Netatmo, Météo) mostrada en hPa
+- Widget: presentación adaptada al ancho del mosaico (mosaico estrecho: imagen y espacios reducidos, imagen por encima de los valores si es muy estrecho); mediciones bajo el encabezado, en todo el ancho (imagen grande alineada con los valores principales)
+- Cálculos: control de los comandos de origen, un valor no actualizado desde hace más de 24 h se señala en el registro y mediante un mensaje en el centro de mensajes (retirado automáticamente cuando el valor vuelve a estar actualizado)
+- Configuración: nueva sección «Recuperar la info meteorológica», rellena los campos con los comandos de los complementos Metar, Météo, weatherForecast o de las sondas Netatmo, una fuente por medición (modificable)
+- Widget: dirección del viento del complemento Metar en viento variable (VRB) mostrada «Variable» sin flecha, como el widget Metar (en lugar de N 0°)
+- Corrección: comandos bloqueados en un valor fijo en los dispositivos creados con versiones antiguas: fórmula de cálculo reducida a un número (p. ej. 360) eliminada al actualizar el complemento, se conservan las fórmulas del usuario
+- Corrección: widget congelado tras un redibujado (valores antiguos mostrados de nuevo, actualizaciones en directo ignoradas hasta la recarga de la página)
+- Seguridad: visualización del valor de los comandos de la configuración limitada a los comandos de información (un comando de acción nunca se ejecuta)
+- Widget: tamaño del icono (o de la imagen) y del valor principal adaptado al ancho del mosaico
+- Widget: imágenes animadas en el encabezado (rocío, escarcha, rocío + escarcha, humedad absoluta, temperatura percibida) y flechas de tendencia animadas, en versión clara y oscura según el tema de Jeedom
+- Nuevo icono del complemento
+- Nuevos iconos del widget Tendencia, adaptados a los temas claro y oscuro
+- Tendencia numérica: historizada en la creación, con la casilla «Mostrar las estadísticas» marcada
+- Nuevo widget universal del dispositivo (Dashboard y móvil): mediciones elegidas en la configuración, resultados de los cálculos, icono de la tendencia e historial de los comandos historizados (opción «Plantilla de widget» de la configuración avanzada del dispositivo)
+- Visualización del valor actual del comando elegido en la configuración
+- Nueva opción «Copiar el dato del parámetro en el comando» (Presión atmosférica): desactivada por defecto para los nuevos dispositivos, activada al actualizar para los dispositivos que ya tienen el comando
+- Corrección: error si el campo Presión atmosférica está vacío
+- Optimización del código: cálculos, registros, tareas programadas y creación de los comandos (archivo de descripción de los comandos) idénticos en los complementos Rosée, Tendance Baro y Température
+- Tareas programadas: la tarea horaria se desactiva si la tarea cada 30 minutos está activa
 
 ### 19/12/2026
 
 - Configuración de la clave API: desactivación y acceso restringido
-- Core mini: 4,6
+- Core mini: 4.5
 - Debian Mini: 12
 - Eliminación de código para Core 3.x
 

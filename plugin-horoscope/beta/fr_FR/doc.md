@@ -5,8 +5,8 @@
 ## Important
 
 > **_Pour rappel_**, s'il n'y a pas d'information sur la mise à jour, c'est qu'elle concerne uniquement la documentation, les traductions ou des corrections de bugs mineurs.
-> La version minimale du core Jeedom requise passe à la 4.5.
-> La version minimale de Debian requise passe à la 12.
+> La version minimale du core Jeedom requise passe à la {{ site.data.versions.core_min }}.
+> La version minimale de Debian requise passe à la {{ site.data.versions.debian_min }}.
 
 ## Documentation BETA
 
@@ -79,12 +79,6 @@ Chaque équipement est affiché avec le widget du plugin (Dashboard et mobile), 
 Le widget est utilisé quand la case "Template de widget" est cochée dans la configuration avancée de l'équipement (onglet Affichage). Elle est cochée par défaut. Case décochée : affichage standard de Jeedom, commande par commande.
 
 > <img src="{{site.baseurl}}/plugin-horoscope/{{site.img}}/horoscope_widget.png" alt="Widget" width="700" />
-
-### Fichier CSS du widget
-
-L'apparence du widget est définie dans le fichier `plugins/horoscope/desktop/css/horoscope_widget.css`.
-
-Classes du widget et exemples de personnalisation : [Documentation CSS]({{site.baseurl}}/plugin-horoscope/fr_FR/css)
 
 ## Chance du jour
 

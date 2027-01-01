@@ -2,13 +2,9 @@
 
 <img src="{{site.baseurl}}/plugin-tendance_baro/{{site.img}}/baro_icon.png" class="pluginLogo" width="100" />
 
-## Configuration Example
+## Configuration example
 
-### View the list of devices
+### "Weather Trend" calculation
 
-![example overview](../{{site.img}}/baro_screenshot1.png)
-
-### Configuration Example
-
-![example equipment](../{{site.img}}/baro_screenshot2.png)
-![Example Commands](../{{site.img}}/baro_screenshot3.png)
+![Trend device example](../{{site.img}}/baro_screenshot1.png)
+![Trend commands example](../{{site.img}}/baro_screenshot2.png)

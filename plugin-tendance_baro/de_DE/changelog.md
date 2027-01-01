@@ -2,18 +2,42 @@
 
 <img src="{{site.baseurl}}/plugin-tendance_baro/{{site.img}}/baro_icon.png" class="pluginLogo" width="100" />
 
-## Info zum Änderungsprotokoll
-
-### Wichtig
+## Wichtig
 
 > **_Zur Erinnerung_**: Wenn keine Informationen zum Update vorliegen, bedeutet dies, dass es sich ausschließlich um Aktualisierungen der Dokumentation, Übersetzungen oder Korrekturen kleinerer Fehler handelt.
+> Die erforderliche Mindestversion des Jeedom-Core steigt auf {{ site.data.versions.core_min }}.
+> Die erforderliche Mindestversion von Debian steigt auf {{ site.data.versions.debian_min }}.
+
+## Info zum Änderungsprotokoll
 
 ## 2026
+
+### 30/12/2026
+
+- Widget: Textgröße an die Breite der Kachel angepasst (Basistext von 10 bis 16 px); Druck in Pa aus einer Quelle in hPa (Netatmo, Météo) in hPa angezeigt
+- Widget: Darstellung an die Breite der Kachel angepasst (schmale Kachel: Bild und Abstände verkleinert, Bild über den Werten, wenn sehr schmal); Messungen unter dem Kopfbereich, über die gesamte Breite (großes Bild an den Hauptwerten ausgerichtet)
+- Berechnungen: Kontrolle der Quellbefehle, ein seit mehr als 24 h nicht aktualisierter Wert wird im Log und durch eine Nachricht im Nachrichtenzentrum gemeldet (automatisch entfernt, wenn der Wert wieder aktuell ist)
+- Konfiguration: neuer Abschnitt „Wetterinfos abrufen“, füllt die Felder mit den Befehlen der Plugins Metar, Météo, weatherForecast oder der Netatmo-Sonden, eine Quelle pro Messung (änderbar)
+- Widget: Windrichtung des Metar-Plugins bei variablem Wind (VRB) als „Variabel“ ohne Pfeil angezeigt, wie das Metar-Widget (statt N 0°)
+- Korrektur: auf einen festen Wert blockierte Befehle bei Geräten, die mit alten Versionen erstellt wurden: auf eine Zahl reduzierte Berechnungsformel (z. B. 360) beim Update des Plugins entfernt, die Formeln des Benutzers bleiben erhalten
+- Korrektur: Widget nach einem Neuzeichnen eingefroren (alte Werte erneut angezeigt, Live-Aktualisierungen bis zum Neuladen der Seite ignoriert)
+- Sicherheit: Anzeige des Werts der Befehle der Konfiguration auf Info-Befehle beschränkt (ein Aktionsbefehl wird nie ausgeführt)
+- Widget: Größe des Symbols (oder des Bildes) und des Hauptwerts an die Breite der Kachel angepasst
+- Widget: animierte Bilder im Kopfbereich (Tau, Reif, Tau + Reif, absolute Feuchtigkeit, gefühlte Temperatur) und animierte Trendpfeile, in heller und dunkler Version je nach Jeedom-Thema
+- Neues Symbol des Plugins
+- Neue Symbole des Widgets Trend, an die hellen und dunklen Themen angepasst
+- Numerische Tendenz: bei der Erstellung protokolliert, mit aktiviertem Kontrollkästchen „Statistiken anzeigen“
+- Neues universelles Widget des Geräts (Dashboard und mobil): in der Konfiguration gewählte Messungen, Ergebnisse der Berechnungen, Symbol der Tendenz und Verlauf der protokollierten Befehle (Option „Widget-Vorlage“ der erweiterten Konfiguration des Geräts)
+- Anzeige des aktuellen Werts des in der Konfiguration gewählten Befehls
+- Neue Option „Die Daten des Parameters in den Befehl kopieren“ (Luftdruck): standardmäßig deaktiviert für neue Geräte, beim Update aktiviert für Geräte, die den Befehl bereits haben
+- Korrektur: Fehler, wenn das Feld Luftdruck leer ist
+- Code-Optimierung: Berechnungen, Logs, geplante Aufgaben und Erstellung der Befehle (Beschreibungsdatei der Befehle) identisch in den Plugins Rosée, Tendance Baro und Température
+- Geplante Aufgaben: die stündliche Aufgabe wird deaktiviert, wenn die Aufgabe alle 30 Minuten aktiv ist
 
 ### 19/12/2026
 
 - API-Schlüssel-Konfiguration: Deaktivierung und eingeschränkter Zugriff
-- Core mini: 4,6
+- Core mini: 4.5
 - Debian Mini: 12
 - Entfernung von Code für Core 3.x
 

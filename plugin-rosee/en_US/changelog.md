@@ -2,18 +2,48 @@
 
 <img src="{{site.baseurl}}/plugin-rosee/{{site.img}}/rosee_icon.png" class="pluginLogo" width="100" />
 
+## Important
+
+> **_Reminder_**: if there is no information about an update, it means it only concerns the documentation, translations, or minor bug fixes.
+> The minimum required Jeedom core version is now {{ site.data.versions.core_min }}.
+> The minimum required Debian version is now {{ site.data.versions.debian_min }}.
+
 ## Changelog Info
 
-### Important
-
-> **_Please note_**: If there is no information about the update, it means that the update consists solely of documentation updates, translations, or minor bug fixes.
-
 ## 2026
+
+### 30/12/2026
+
+- Widget: text size adapted to the tile width (base text from 10 to 16 px); pressure in Pa from an hPa source (Netatmo, Météo) displayed in hPa
+- Widget: layout adapted to the tile width (narrow tile: image and spacing reduced, image above the values if very narrow); measurements under the header, across the full width (large image aligned with the main values)
+- Fix: spelling mistakes in the messages, "Pré Alerte Humidex" command renamed "Préalerte Humidex" on update (same id, scenarios and history kept), unless its name has been modified
+- Calculations: control of the source commands, a value not updated for more than 24 h is reported in the log and by a message in the message center (removed automatically when the value is up to date again)
+- Configuration: "Wind Direction" parameter, used only by the widget, moved to the new "Additional parameters for the widget" section
+- Configuration: new "Retrieve weather info" section, fills the fields with commands from the Metar, Météo, weatherForecast plugins or Netatmo sensors, one source per measurement (editable)
+- Widget: wind direction from the Metar plugin with a variable wind (VRB) displayed as "Variable" without an arrow, like the Metar widget (instead of N 0°)
+- Fix: commands stuck on a fixed value on devices created with older versions: calculation formula reduced to a number (e.g. 360) removed on plugin update, the user's formulas are kept
+- Fix: widget frozen after a redraw (old values shown again, live updates ignored until the page is reloaded)
+- Security: display of the value of the configuration commands limited to info commands (an action command is never executed)
+- Widget: size of the icon (or the image) and the main value adapted to the tile width
+- Widget: animated images in the header (dew, frost, dew + frost, absolute humidity, feels-like temperature) and animated trend arrows, in light and dark versions according to the Jeedom theme
+- Optimization of the calculations (absolute humidity, dew point, frost point, trend, feels-like temperature)
+- Optimization of the logs
+- New icons for the Trend widget, adapted to the light and dark themes
+- New universal device widget (Dashboard and mobile): measurements chosen in the configuration, calculation results, trend icon, and history of the history-enabled commands ("Widget template" option of the device's advanced configuration)
+- Feels-like temperature: new optional "Wind Direction" parameter, used only by the widget (compass)
+- New "Copy the parameter data into the commands" option (Temperature, Relative Humidity, Atmospheric Pressure, Wind Speed): disabled by default for new devices, enabled on update for devices that already have these commands
+- Creation of the commands from a description file (core/config/json/cmd/rosee.json)
+- Numeric trend: history-enabled on creation, with the "Show statistics" checkbox checked
+- Fix: error if a source command (temperature, humidity, pressure, wind) does not return a number
+- Fix: a device in error no longer prevents the other devices from being updated by the cron
+- Fix: control of orphan commands (temperature, humidity, pressure, wind of the device)
+- Fix: the plugin update creates the new commands of the devices
+- Fix: the pressure history alert now only concerns the trend
 
 ### 19/12/2026
 
 - API Key Configuration: Deactivation and Restricted Access
-- Core mini: 4.6
+- Core mini: 4.5
 - Debian Mini: 12
 - Code removal for Core 3.x
 

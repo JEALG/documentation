@@ -2,13 +2,16 @@
 
 <img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/Freebox_OS_icon.png" class="pluginLogo" width="100" />
 
-## Información sobre el historial de cambios de la versión BETA
-
-### Importante
+## Importante
 
 > **_Recordatorio_**: si no hay información sobre la actualización, es porque esta se refiere únicamente a la actualización de la documentación, a traducciones o a correcciones de errores menores.
+> La versión mínima del core de Jeedom requerida pasa a ser la {{ site.data.versions.core_min }}.
+> La versión mínima de Debian requerida pasa a ser la {{ site.data.versions.debian_min }}.
+> La versión mínima del Freebox Server requerida pasa a ser la {{ site.data.versions.freebox_firmware_min }}.
 >
-> **Atención: Es necesario disponer de la Freebox Server en la versión {{ site.data.freebox_os.firmware_min }} para que el complemento funcione.**
+> **Atención: Es necesario disponer de la Freebox Server en la versión {{ site.data.versions.freebox_firmware_min }} para que el complemento funcione.**
+
+## Información sobre el historial de cambios de la versión BETA
 
 ### Noticias
 
@@ -22,7 +25,7 @@ EN CURSO
 > **ATENCIÓN: HAY QUE VOLVER A REALIZAR UNA BÚSQUEDA DE LOS EQUIPOS ESTÁNDAR Y DEL CONTROL PARENTAL**
 
 - **Información importante**
-  - Core mínimo: 4.6
+  - Core mínimo: 4.5
   - Debian mínimo: 12 (PHP 8.2)
   - Paso a la API Freebox v16
 

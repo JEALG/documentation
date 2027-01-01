@@ -2,12 +2,12 @@
 
 <img src="{{site.baseurl}}/plugin-tendance_baro/{{site.img}}/baro_icon.png" class="pluginLogo" width="100" />
 
-## Häufig gestellte Fragen
+## FAQ
 
-- Basiert das Plugin auf APIs von Drittanbietern?
+- **Stützt sich das Plugin auf Drittanbieter-APIs?**
 
-  > Nein, das Plugin führt die Berechnung intern anhand des Luftdrucks durch.
+> Nein, das Plugin führt die Berechnung intern auf der Grundlage des Luftdrucks durch.
 
-- Wozu dient das Plugin?
+- **Wozu dient das Plugin?**
 
-  > Das Plugin berechnet eine Wetterprognose auf der Grundlage der Entwicklung des Luftdrucks in den letzten Stunden
+> Das Plugin berechnet einen Wettertrend auf der Grundlage der Entwicklung des Luftdrucks der letzten Stunden.

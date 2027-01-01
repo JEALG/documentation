@@ -4,11 +4,7 @@
 
 ## Konfigurationsbeispiel
 
-### Übersicht über die Geräteliste
+### Berechnung „Wettertrend“
 
-![Beispiel: Übersicht](../{{site.img}}/baro_screenshot1.png)
-
-### Konfigurationsbeispiel
-
-![Beispiel für eine Ausstattung](../{{site.img}}/baro_screenshot2.png)
-![Beispielbefehle](../{{site.img}}/baro_screenshot3.png)
+![Beispiel Gerät Trend](../{{site.img}}/baro_screenshot1.png)
+![Beispiel Befehle Trend](../{{site.img}}/baro_screenshot2.png)

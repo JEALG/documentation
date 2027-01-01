@@ -5,9 +5,9 @@
 ## Important
 
 > **_Pour rappel_**, s'il n'y a pas d'information sur la mise à jour, c'est qu'elle concerne uniquement la documentation, les traductions ou des corrections de bugs mineurs.
-> La version minimale du core Jeedom requise passe à la 4.5.
-> La version minimale de Debian requise passe à la 12.
-> La version minimale du Freebox Server requise passe à la {{ site.data.freebox_os.firmware_min }}.
+> La version minimale du core Jeedom requise passe à la {{ site.data.versions.core_min }}.
+> La version minimale de Debian requise passe à la {{ site.data.versions.debian_min }}.
+> La version minimale du Freebox Server requise passe à la {{ site.data.versions.freebox_firmware_min }}.
 
 ## Documentation BETA
 
@@ -16,7 +16,7 @@
 Ce plugin permet de récupérer les informations de votre Freebox OS (Freebox Server Révolution, 4K, Delta, Pop ou Ultra) et d'interagir avec elle via des widgets ou des scénarios reprenant les commandes créées.
 
 >
-> **Il est nécessaire d'avoir la Freebox Serveur en version {{ site.data.freebox_os.firmware_min }} pour que le plugin fonctionne**
+> **Il est nécessaire d'avoir la Freebox Serveur en version {{ site.data.versions.freebox_firmware_min }} pour que le plugin fonctionne**
 
 Les informations et les commandes disponibles de votre Freebox Server dans Jeedom sont (le détail des commandes de chaque équipement est dans la partie **Les équipements standards**) :
 
@@ -62,6 +62,8 @@ Les équipements suivants vont être créés. Pour chaque équipement, le tablea
 
 <img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/eq_lcd.png" alt="LCD" width="40" />
 
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/widget_eq_LCD.png" alt="Widget Afficheur LCD" width="200" /></p>
+
 Toujours créé.
 
 | Commande | Type | Visible | Création |
@@ -82,6 +84,8 @@ Toujours créé.
 
 <img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/eq_airmedia.png" alt="airmedia" width="40" />
 
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/widget_eq_airmedia.png" alt="Widget Air Média" width="200" /></p>
+
 Box en mode routeur, et seulement si l'option **Créer l'équipement Air Média** est cochée dans les réglages.
 
 | Commande | Type | Visible | Création |
@@ -95,9 +99,23 @@ Box en mode routeur, et seulement si l'option **Créer l'équipement Air Média*
 | Serveur AirMedia<br>Activer / Désactiver Serveur AirMedia | Info (binaire)<br>Action (bouton) | `Non`<br>`Oui` | Toujours |
 | Mot de passe Serveur AirMedia | Action (message) | `Oui` | Toujours |
 
+#### La fenêtre d'envoi Air Média
+
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/modal_airmedia.png" alt="Fenêtre Air Média" width="800" /></p>
+
+Pour diffuser un média sur un Player, une fenêtre permet de choisir le fichier :
+
+- **Disque de la Freebox** : parcourir les dossiers et fichiers du disque de la box (bouton **Dossier parent** pour remonter), puis **Choisir un fichier**.
+- **Depuis cet appareil** : envoyer un fichier depuis l'appareil courant, dans la limite de la **taille maximale** indiquée.
+- Bouton **Envoyer** pour lancer la diffusion.
+
+> Un fichier trop volumineux ou d'un type non compatible est refusé (message "Fichier trop volumineux" ou "Envoi impossible").
+
 ### Appareils connectés et Appareils connectés Wifi Invité
 
 <img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/eq_network.png" alt="network" width="40" /> <img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/eq_networkwifiguest.png" alt="networkwifiguest" width="40" />
+
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/widget_eq_network.png" alt="Widget Appareils connectés" width="200" /></p>
 
 Box en mode routeur. Une commande par appareil : voir la partie **Le widget des appareils connectés** plus bas.
 
@@ -109,6 +127,8 @@ Box en mode routeur. Une commande par appareil : voir la partie **Le widget des 
 ### Disque Dur
 
 <img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/eq_disk.png" alt="disk" width="40" />
+
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/widget_eq_disk.png" alt="Widget Disque Dur" width="200" /></p>
 
 Seulement si un disque est présent et actif.
 
@@ -125,6 +145,8 @@ Seulement si un disque est présent et actif.
 ### Freebox débits
 
 <img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/eq_connexion.png" alt="connexion" width="40" />
+
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/widget_eq_connexion.png" alt="Widget Freebox débits" width="200" /></p>
 
 Toujours créé.
 
@@ -157,6 +179,8 @@ Toujours créé.
 ### Freeplug
 
 <img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/eq_freeplug.png" alt="freeplug" width="40" />
+
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/widget_eq_freeplug.png" alt="Widget Freeplug" width="200" /></p>
 
 Un équipement par Freeplug.
 
@@ -209,6 +233,8 @@ Box en mode routeur. Voir la partie **Gestion réseau** plus bas.
 
 <img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/eq_netshare.png" alt="netshare" width="40" />
 
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/widget_eq_netshare.png" alt="Widget Partages réseau" width="200" /></p>
+
 Toujours créé.
 
 | Commande | Type | Visible | Création |
@@ -229,6 +255,8 @@ Toujours créé.
 ### Player
 
 <img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/eq_player.png" alt="player" width="40" />
+
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/widget_eq_player.png" alt="Widget Player" width="200" /></p>
 
 Un équipement par Player.
 
@@ -285,6 +313,8 @@ La méthode utilisée est visible dans le log du plugin (niveau Debug), à chaqu
 
 <img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/eq_system.png" alt="system" width="40" />
 
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/widget_eq_system.png" alt="Widget Système" width="200" /></p>
+
 Toujours créé.
 
 | Commande | Type | Visible | Création |
@@ -321,6 +351,8 @@ Toujours créé.
 
 <img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/eq_downloads.png" alt="downloads" width="40" />
 
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/widget_eq_downloads.png" alt="Widget Téléchargements" width="200" /></p>
+
 Box en mode routeur, et seulement si un disque est présent et actif.
 
 | Commande | Type | Visible | Création |
@@ -348,6 +380,8 @@ Box en mode routeur, et seulement si un disque est présent et actif.
 ### Téléphone
 
 <img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/eq_phone.png" alt="phone" width="40" />
+
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/widget_eq_phone.png" alt="Widget Téléphone" width="200" /></p>
 
 Toujours créé. Les appels sont ceux des dernières 24 h.
 
@@ -386,6 +420,8 @@ Les contacts sont ceux du répertoire de la Freebox (celui des téléphones de l
 
 <img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/eq_vm.png" alt="VM" width="40" />
 
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/widget_eq_VM.png" alt="Widget VM" width="200" /></p>
+
 Un équipement par VM, seulement si la box est compatible.
 
 | Commande | Type | Visible | Création |
@@ -419,6 +455,8 @@ Un équipement par VM, seulement si la box est compatible.
 
 <img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/eq_vpn_client.png" alt="vpn_client" width="40" />
 
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/widget_eq_vpn_client.png" alt="Widget VPN Client" width="200" /></p>
+
 Créé en mode routeur, seulement si la box répond à l'API du client VPN. Connexion de la box à un VPN externe (réglage **Client VPN** de Freebox OS).
 
 | Commande | Type | Visible | Création |
@@ -440,6 +478,8 @@ Créé en mode routeur, seulement si la box répond à l'API du client VPN. Conn
 
 <img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/eq_vpn_server.png" alt="vpn_server" width="40" />
 
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/widget_eq_vpn_server.png" alt="Widget VPN Serveur" width="200" /></p>
+
 Créé en mode routeur, seulement si la box répond à l'API du serveur VPN (réglage **Serveur VPN** de Freebox OS).
 
 | Commande | Type | Visible | Création |
@@ -457,6 +497,8 @@ Créé en mode routeur, seulement si la box répond à l'API du serveur VPN (ré
 ### Wifi
 
 <img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/eq_wifi.png" alt="wifi" width="40" />
+
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/widget_eq_wifi.png" alt="Widget Wifi" width="200" /></p>
 
 Box en mode routeur.
 
@@ -484,9 +526,22 @@ Pour ajouter les nouvelles commandes d'un équipement (nouvel appareil connecté
 
 > Pour les équipements **Appareils connectés**, **Appareils connectés Wifi Invité** et **Disque Dur**, cette recherche est aussi faite automatiquement chaque nuit (1 h 02).
 
+### La fenêtre "Planning"
+
+<!-- <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/modal_planning.png" alt="Fenêtre Planning" width="600" /></p> -->
+
+Plusieurs équipements disposent d'un planning hebdomadaire, ouvert par un bouton dédié sur leur widget : **Système** (mode de veille), **Wifi**, **Téléchargements** et **Afficheur LCD** (bandeau LED). La fenêtre **Planning** présente une grille de 7 jours (du lundi au dimanche) où l'on active les créneaux :
+
+- Case **Planning activé** : un planning désactivé n'est pris en compte qu'une fois activé.
+- Boutons **Annuler** et **Appliquer** pour enregistrer la grille.
+
+> Lecture seule : les modifications sont réservées aux administrateurs.
+
 ## Le contrôle parental
 
 <img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/eq_parental.png" alt="parental" width="40" />
+
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/widget_eq_parental.png" alt="Widget Contrôle parental" width="200" /></p>
 
 Cliquer sur le bouton **Scan - Contrôle parental**, le plugin va créer les équipements des profils du contrôle parental de la Freebox.
 
@@ -502,6 +557,15 @@ Un équipement est créé par profil, avec les commandes suivantes :
 | Pauses planifiées | Info (texte) | `Oui` | Toujours |
 | Fin du mode temporaire | Info (numérique) | `Oui` | Toujours |
 | Icône du profil | Action (liste) | `Oui` | Toujours |
+
+### La fenêtre "Planning du contrôle parental"
+
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/modal_parental_planning.png" alt="Fenêtre Planning du contrôle parental" width="600" /></p>
+
+Depuis l'équipement d'un profil, une fenêtre permet de gérer son planning :
+
+- **Vacances associées au profil** : planning appliqué pendant les vacances scolaires, sur une grille de 7 jours.
+- **Pauses planifiées** : liste des pauses (nom, horaires, jours, activée). Le bouton **Ajouter une pause** crée une pause (nom, horaires, jours), avec les raccourcis **Tous les jours**, **Du lundi au vendredi** et **Le week-end**.
 
 ### Le widget des appareils connectés
 
@@ -526,6 +590,8 @@ Cet équipement permet, pour chaque appareil du réseau, de :
 
 ### Le widget
 
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/widget_eq_management.png" alt="Widget Gestion réseau" width="280" /></p>
+
 Un widget dédié est disponible sur le Dashboard et sur le mobile. Il est activé par défaut et peut être désactivé avec la case **"Template de widget"** de la configuration avancée de l'équipement.
 
 - **Appareil** : rechercher l'appareil par son nom, son adresse MAC ou son adresse IP, puis le choisir dans la liste
@@ -536,6 +602,7 @@ Un widget dédié est disponible sur le Dashboard et sur le mobile. Il est activ
 - **Options DHCP** : un interrupteur par option
 - **Connexions entrantes** : sur le Dashboard, un bouton affiche le nombre de services actifs et ouvre la fenêtre "Connexions entrantes" ; sur l'application mobile, un interrupteur par service de la box (nom, protocole et port)
 - **Trafic des appareils** (Dashboard) : un bouton ouvre la fenêtre "Trafic des appareils" (voir plus bas)
+- **Mode réseau** (Dashboard) : un bouton **mode réseau** ouvre la fenêtre "Mode réseau" (voir plus bas)
 
 Les interrupteurs basculent dès que la commande est exécutée, puis suivent l'état relu sur la box.
 
@@ -586,6 +653,8 @@ La commande **Rafraîchir** met à jour l'équipement : listes, IP fixes, profil
 
 ### Le trafic des appareils
 
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/modal_management_trafic.png" alt="Fenêtre Trafic des appareils" width="800" /></p>
+
 Sur le Dashboard, le bouton **Voir le trafic des appareils** du widget **Gestion réseau** ouvre une fenêtre avec tous les appareils du réseau local et du Wifi invité :
 
 | Colonne | Contenu |
@@ -600,6 +669,8 @@ La liste est triée par données reçues (de la plus grande à la plus petite). 
 > Ce sont les compteurs de la box : ils repartent de zéro quand un appareil se reconnecte ou change de point d'accès. La fenêtre n'enregistre rien (pas de commande ni d'historique).
 
 ### La configuration IPv6
+
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/modal_management_IPV6.png" alt="Fenêtre Configuration IPv6" width="800" /></p>
 
 Sur le Dashboard, le bouton **Voir et modifier la configuration IPv6** du widget **Gestion réseau** ouvre la fenêtre **Connexion Internet / Configuration IPv6**, avec les mêmes onglets que Freebox OS :
 
@@ -616,6 +687,23 @@ Les modifications sont réservées aux administrateurs. Un interrupteur est envo
 > - Les adresses saisies (Next Hop, serveurs DNS) doivent être des adresses IPv6 valides, ou rester vides.
 
 La commande **État Firewall IPv6** est mise à jour par la commande **Rafraîchir** et après chaque modification dans la fenêtre.
+
+### La fenêtre "Mode réseau"
+
+<!-- <p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/modal_management_lan.png" alt="Fenêtre Mode réseau" width="600" /></p> -->
+
+Sur le Dashboard, le bouton **mode réseau** du widget **Gestion réseau** ouvre une fenêtre qui récapitule la configuration réseau de la box, regroupée comme dans Freebox OS :
+
+| Partie | Contenu |
+| --- | --- |
+| **Mode réseau** | Mode (routeur ou bridge), adresse IP du Freebox Server, domaine local |
+| **Nom d'hôte** | Nom du Freebox Server, nom DNS, nom mDNS, nom Netbios |
+| **Serveur DHCP** | Activer le serveur DHCP, assignation fixe par machine, forcer la réponse en broadcast, ignorer les requêtes hors de la plage, début et fin de la plage d'adresses |
+| **DNS** | Serveur(s) DNS |
+| **Démarrage par TFTP** | Serveur TFTP, fichier de démarrage |
+| **Liste des options DHCP** | Tableau Option / Valeur (ou "Aucune option") |
+
+> Les réglages modifiables sont réservés aux administrateurs.
 
 ### Les redirections de ports
 
@@ -678,6 +766,8 @@ Dans un scénario, comme pour les redirections : choisir la commande **Activer c
 > La liste est mise à jour à chaque actualisation de l'équipement **Gestion réseau**. Le plugin doit avoir le droit **"Modification des réglages de la Freebox"**. Après la mise à jour du plugin, relancer la recherche des équipements standards pour créer ces commandes.
 
 ### La fenêtre "Outils réseau"
+
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/modal_network_outil.png" alt="Fenêtre Outils réseau" width="800" /></p>
 
 Depuis le widget d'un appareil connecté, la fenêtre "Outils réseau" permet aussi de modifier le type, l'IP fixe, les listes blanche et noire, le profil du contrôle parental et de réveiller l'appareil. Ces modifications passent par l'équipement "Gestion réseau" : mêmes règles et mêmes confirmations que le widget.
 

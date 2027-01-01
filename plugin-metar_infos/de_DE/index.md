@@ -4,7 +4,11 @@
 
 ## Wichtig
 
-> Diese Dokumentation wird vorübergehend hier gehostet, bis die offizielle Website wieder in Betrieb genommen wird.
+> **_Zur Erinnerung_**: Wenn keine Informationen zum Update vorliegen, bedeutet dies, dass es sich ausschließlich um Aktualisierungen der Dokumentation, Übersetzungen oder Korrekturen kleinerer Fehler handelt.
+> Die mindestens erforderliche Version des Jeedom-Cores ist nun {{ site.data.versions.core_min }}.
+> Die mindestens erforderliche Debian-Version ist nun {{ site.data.versions.debian_min }}.
+
+> **_Weitere Infos_**: Dieses Changelog wird vorübergehend hier gehostet, bis die offizielle Website wieder in Betrieb genommen wird.
 
 ## Beschreibung
 

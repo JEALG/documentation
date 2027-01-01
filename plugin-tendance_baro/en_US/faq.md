@@ -4,10 +4,10 @@
 
 ## FAQ
 
-- Does the plugin rely on third-party APIs?
+- **Does the plugin rely on third-party APIs?**
 
-  > No, the plugin performs the calculation internally based on atmospheric pressure.
+> No, the plugin performs the calculation internally based on the atmospheric pressure.
 
-- What is the plugin used for?
+- **What is the plugin used for?**
 
-  > The plugin calculates a weather trend based on changes in atmospheric pressure over the past few hours
+> The plugin calculates a weather trend based on changes in atmospheric pressure over the past few hours.

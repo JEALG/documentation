@@ -2,6 +2,15 @@
 
 <img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/Freebox_OS_icon.png" class="pluginLogo" width="100" />
 
+## Importante
+
+> **_Recordatorio_**: si no hay información sobre la actualización, es porque esta se refiere únicamente a la actualización de la documentación, a traducciones o a correcciones de errores menores.
+> La versión mínima del core de Jeedom requerida pasa a ser la {{ site.data.versions.core_min }}.
+> La versión mínima de Debian requerida pasa a ser la {{ site.data.versions.debian_min }}.
+> La versión mínima del Freebox Server requerida pasa a ser la {{ site.data.versions.freebox_firmware_min }}.
+>
+> **Atención: Es necesario disponer de la Freebox Server en la versión {{ site.data.versions.freebox_firmware_min }} para que el complemento funcione.**
+
 ## Documentación
 
 ## Descripción
@@ -9,7 +18,7 @@
 Este plugin permite recuperar la información de su FreeboxOS (Freebox Server Révolution, 4K, DELTA, POP o Ultra) e interactuar con ella mediante widgets o escenarios que utilizan los comandos creados.
 
 >
-> **El Freebox Server debe tener la versión {{ site.data.freebox_os.firmware_min }} para que el plugin funcione**
+> **El Freebox Server debe tener la versión {{ site.data.versions.freebox_firmware_min }} para que el plugin funcione**
 
 La información y los comandos disponibles de su Freebox Server en Jeedom son (el detalle de los comandos de cada equipo está en la parte **Equipos estándar**):
 
@@ -40,7 +49,7 @@ El emparejamiento solo hay que hacerlo una vez, después de instalar el plugin (
 
 > **Requisitos previos**
 >
-> - El Freebox Server debe tener la versión **{{ site.data.freebox_os.firmware_min }}** como mínimo.
+> - El Freebox Server debe tener la versión **{{ site.data.versions.freebox_firmware_min }}** como mínimo.
 > - Jeedom debe tener un nombre (**Ajustes → Sistema → Configuración**, pestaña **General**): sin nombre, el emparejamiento no puede continuar.
 > - Hay que poder acceder a la Freebox durante el emparejamiento: la solicitud de autorización se valida en la pantalla de la Freebox, en un plazo corto.
 
@@ -77,7 +86,7 @@ Botones:
 
 ### Autenticación
 
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_04_authentification.png" alt="Autenticación" width="600" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_03.png" alt="Autenticación" width="600" /></p>
 
 Si la Freebox todavía no está unida a Jeedom:
 
@@ -153,7 +162,7 @@ La aplicación del plugin necesita derechos de acceso, que se ajustan directamen
 
 ### Escaneo de equipos
 
-<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_07_scan.png" alt="Escaneo de equipos" width="600" /></p>
+<p><img src="{{site.baseurl}}/plugin-freebox_os/{{site.img}}/appairage_07.png" alt="Escaneo de equipos" width="600" /></p>
 
 - **Escaneo de equipos estándar**: equipos del sistema de la Freebox (sistema, Wifi, red, discos, teléfono, players...).
 - **Escaneo de control parental**: un equipo por perfil del control parental.
