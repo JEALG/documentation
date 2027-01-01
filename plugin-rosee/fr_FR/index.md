@@ -8,8 +8,6 @@
 > La version minimale du core Jeedom requise passe à la 4.5.
 > La version minimale de Debian requise passe à la 12.
 
-> **_Autres infos_** : ce changelog est hébergé provisoirement en attendant la remise en service du site officiel.
-
 ## Description
 
 Ce plugin permet d'obtenir le point de rosée pour savoir si l'herbe sera mouillée le matin, ou bien en hiver savoir s'il va falloir gratter le pare-brise.
@@ -80,7 +78,7 @@ Exemple avec le type de calcul Température ressentie : la direction du vent, ut
 Remarques :
 
 - Netatmo : les sondes proposées en premier sont le module extérieur pour la température et l'humidité, la station (module intérieur) pour la pression et l'anémomètre pour le vent. Sans anémomètre, choisir une autre source pour le vent (Metar par exemple).
-- Une pression en Pa (valeur supérieure à 2000) n'est pas proposée : le calcul attend des hPa. Les plugins Netatmo et Météo affichent l'unité Pa mais renvoient des hPa : leur pression est bien proposée.
+- Une pression en Pa est automatiquement convertie en hPa (le calcul attend des hPa) : toute valeur supérieure à 2000 est divisée par 100, à l'affichage comme au calcul. Les plugins Netatmo et Météo affichent l'unité Pa mais renvoient déjà des hPa (valeur inférieure à 2000) : leur valeur est conservée telle quelle.
 - La direction du vent, qui sert uniquement au widget, est proposée à part, sous "Paramètres supplémentaires pour le widget".
 - Les équipements des plugins non installés ne sont pas proposés. Pour Netatmo, seuls les modules météo sont proposés (pas les caméras, détecteurs ou thermostats).
 

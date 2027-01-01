@@ -8,8 +8,6 @@
 > La version minimale du core Jeedom requise passe à la 4.5.
 > La version minimale de Debian requise passe à la 12.
 
-> **_Autres infos_** : ce changelog est hébergé provisoirement en attendant la remise en service du site officiel.
-
 ## Documentation BETA
 
 ## Description
@@ -18,21 +16,22 @@ Ce plugin permet de calculer l'effet du vent sur la température ressentie, wind
 
 ## Configuration
 
-Le plugin ne comporte pas de configuration générale. La page de chaque équipement est organisée en trois parties :
+Le plugin ne comporte pas de configuration générale. La page de chaque équipement est organisée en deux parties :
 
-- **Paramètres spécifiques** (partie gauche) : les paramètres utilisés par les calculs ;
-- **Paramètres supplémentaires pour le widget** (en bas de la partie gauche) : les paramètres utilisés uniquement par le widget ;
-- **Récupérer les infos météo** (partie droite, sous l'icône) : aide pour remplir les champs avec les commandes d'autres plugins météo.
+> - **Paramètres spécifiques** (partie gauche) : le paramètre utilisé par le calcul.
+> - **Récupérer les infos météo** (partie droite, sous l'icône) : aide pour remplir les champs avec les commandes d'autres plugins météo.
+>- **Paramètres supplémentaires pour le widget** (en bas de la partie gauche) : les paramètres utilisés uniquement par le widget,
+
 
 ### Paramètres spécifiques
 
-Partie gauche de la page : les paramètres utilisés par le calcul de la température ressentie.
+Partie gauche de la page : le paramètre utilisé par le calcul de la tendance.
 
-- **Recopie des mesures** (case "Recopier les données des paramètres dans les commandes") :
+- **Recopie de la mesure** (case "Recopier la donnée du paramètre dans la commande") :
 
-  - Cochée : recopie les mesures choisies (température, humidité, vitesse du vent) dans des commandes info de l'équipement.
-  - Décochée (par défaut pour un nouvel équipement) : ces commandes ne sont pas créées, et celles déjà créées ne sont plus mises à jour (elles peuvent être supprimées). La valeur reste disponible dans la commande choisie.
-  - À la mise à jour du plugin, la case est cochée pour les équipements qui avaient déjà ces commandes.
+  > - Cochée : recopie la pression atmosphérique choisie dans une commande info de l'équipement.
+  > - Décochée (par défaut pour un nouvel équipement) : cette commande n'est pas créée, et celle déjà créée n'est plus mise à jour (elle peut être supprimée). La valeur reste disponible dans la commande choisie.
+  > - À la mise à jour du plugin, la case est cochée pour les équipements qui avaient déjà cette commande.
 
 - La valeur actuelle de chaque commande choisie est affichée à droite du champ.
 
@@ -68,17 +67,16 @@ Dans la partie droite, sous l'icône, cette rubrique aide à remplir les champs 
 
 Remarques :
 
-- Netatmo : les sondes proposées en premier sont le module extérieur pour la température et l'humidité et l'anémomètre pour le vent. Sans anémomètre, choisir une autre source pour le vent (Metar par exemple).
-- La direction du vent, qui sert uniquement au widget, est proposée à part, sous "Paramètres supplémentaires pour le widget".
+- Netatmo : la station (module intérieur) est proposée en premier.
 - Les équipements des plugins non installés ne sont pas proposés. Pour Netatmo, seuls les modules météo sont proposés (pas les caméras, détecteurs ou thermostats).
 
 ### Contrôle des commandes sources
 
 À chaque calcul, la date de mise à jour de chaque commande source utilisée par le calcul est contrôlée. Si une valeur n'a pas été mise à jour depuis plus de 24 h :
 
-- le calcul est fait avec la dernière valeur connue ;
-- un avertissement est ajouté au log ;
-- un message est envoyé dans le centre de messages de Jeedom (un seul message par équipement et par champ, mis à jour s'il se répète).
+> - le calcul est fait avec la dernière valeur connue ;
+> - un avertissement est ajouté au log ;
+> - un message est envoyé dans le centre de messages de Jeedom (un seul message par équipement et par champ, mis à jour s'il se répète).
 
 Le message est retiré automatiquement dès que la valeur est de nouveau à jour.
 
@@ -130,21 +128,14 @@ Une commande existante n'est jamais modifiée par le plugin : vos réglages (nom
 
 Chaque équipement est affiché avec le widget du plugin (Dashboard et mobile). Ce widget est le même dans les plugins Rosée, Tendance Baro et Température : grande icône du type de calcul, valeurs principales et message, mesures choisies dans la configuration (sauf les seuils et l'offset), alertes et résultats.
 
-- Le widget est utilisé quand la case "Template de widget" est cochée dans la configuration avancée de l'équipement (onglet Affichage). Elle est cochée par défaut. Case décochée : affichage standard de Jeedom.
-- Commande historisée : un clic sur sa valeur ouvre l'historique, et une petite flèche indique la tendance (hausse, baisse ou stable).
-- Les statistiques (minimum | moyenne | maximum) sont affichées si l'option "Afficher statistiques sur les widgets" de Jeedom est active et si la case "Afficher les statistiques" de la commande est cochée.
-- Un point d'interrogation gris remplace l'icône tant qu'il n'y a pas de donnée.
-
-### Fichier CSS du widget
-
-L'apparence du widget est définie dans le fichier `plugins/temperature/desktop/css/meteo_widget.css` (fichier identique dans les 3 plugins).
-
-Classes du widget et exemples de personnalisation : [Documentation CSS]({{site.baseurl}}/plugin-temperature/fr_FR/css)
+> - Le widget est utilisé quand la case "Template de widget" est cochée dans la configuration avancée de l'équipement (onglet Affichage). Elle est cochée par défaut. Case décochée : affichage standard de Jeedom.
+> - Commande historisée : un clic sur sa valeur ouvre l'historique, et une petite flèche indique la tendance (hausse, baisse ou stable).
+> - Un point d'interrogation gris remplace l'icône tant qu'il n'y a pas de donnée.
 
 ## Fréquence des calculs
 
 La fréquence des calculs se règle dans la page de configuration du plugin (partie Fonctionnalités) : toutes les 5, 10, 15 ou 30 minutes, ou toutes les heures. Par défaut : toutes les 30 minutes.
 
-- Seuls les équipements actifs sont calculés ; l'erreur d'un équipement (réglage vide par exemple) n'empêche pas le calcul des suivants.
-- La tâche horaire est désactivée automatiquement si la tâche toutes les 30 minutes est active.
-- La commande Rafraichir de l'équipement lance le calcul immédiatement.
+> - Seuls les équipements actifs sont calculés ; l'erreur d'un équipement (réglage vide par exemple) n'empêche pas le calcul des suivants.
+> - La tâche horaire est désactivée automatiquement si la tâche toutes les 30 minutes est active.
+> - La commande Rafraichir de l'équipement lance le calcul immédiatement.

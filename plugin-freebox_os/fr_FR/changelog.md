@@ -11,8 +11,6 @@
 >
 > **Attention : Il est nécessaire d'avoir la Freebox serveur en version {{ site.data.freebox_os.firmware_min }} pour que le plugin fonctionne.**
 
-> **_Autres infos_** : ce changelog est hébergé provisoirement en attendant la remise en service du site officiel.
-
 ## Info Changelog
 
 ### Fil d'actualité

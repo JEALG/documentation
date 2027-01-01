@@ -4,11 +4,7 @@
 
 ## Exemple de configuration
 
-### Vue de la liste des équipements
+### Calcul "Températures ressenties"
 
-![exemple vue d'ensemble](../{{site.img}}/temperature_screenshot1.png)
-
-### Exemple de configuration
-
-![exemple équipement](../{{site.img}}/temperature_screenshot2.png)
-![exemple commandes](../{{site.img}}/temperature_screenshot3.png)
+![exemple équipement Températures ressenties](../{{site.img}}/temperature_screenshot1.png)
+![exemple commandes Températures ressenties](../{{site.img}}/temperature_screenshot2.png)

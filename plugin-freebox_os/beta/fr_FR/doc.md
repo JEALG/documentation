@@ -9,8 +9,6 @@
 > La version minimale de Debian requise passe à la 12.
 > La version minimale du Freebox Server requise passe à la {{ site.data.freebox_os.firmware_min }}.
 
-> **_Autres infos_** : ce changelog est hébergé provisoirement en attendant la remise en service du site officiel.
-
 ## Documentation BETA
 
 ## Description

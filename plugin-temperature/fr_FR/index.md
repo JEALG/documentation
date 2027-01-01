@@ -8,8 +8,6 @@
 > La version minimale du core Jeedom requise passe à la 4.5.
 > La version minimale de Debian requise passe à la 12.
 
-> **_Autres infos_** : ce changelog est hébergé provisoirement en attendant la remise en service du site officiel.
-
 ## Description
 
 Ce plugin permet de calculer l'effet du vent sur la température ressentie, windchill (plutôt lorsque les températures sont basses), ainsi que l'effet d'inconfort provoqué par le taux d'humidité lorsque les températures sont élevées (humidex).

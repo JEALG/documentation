@@ -8,8 +8,6 @@
 > La version minimale du core Jeedom requise passe à la 4.5.
 > La version minimale de Debian requise passe à la 12.
 
-> **_Autres infos_** : ce changelog est hébergé provisoirement en attendant la remise en service du site officiel.
-
 ## Documentation BETA
 
 ## Description
@@ -20,25 +18,30 @@ Il est aussi possible de calculer la tendance météo à venir en se basant sur 
 
 ## Configuration
 
-Le plugin ne comporte pas de configuration générale. La page de chaque équipement est organisée en trois parties :
+Le plugin ne comporte pas de configuration générale. La page de chaque équipement est organisée en deux parties.
 
-- **Paramètres spécifiques** (partie gauche) : les paramètres utilisés par les calculs ;
-- **Paramètres supplémentaires pour le widget** (en bas de la partie gauche) : les paramètres utilisés uniquement par le widget ;
-- **Récupérer les infos météo** (partie droite, sous l'icône) : aide pour remplir les champs avec les commandes d'autres plugins météo.
+> - **Paramètres spécifiques** (partie gauche) : le paramètre utilisé par le calcul.
+> - **Récupérer les infos météo** (partie droite, sous l'icône) : aide pour remplir les champs avec les commandes d'autres plugins météo.
+>- **Paramètres supplémentaires pour le widget** (en bas de la partie gauche) : les paramètres utilisés uniquement par le widget.
 
 ### Paramètres spécifiques
 
 Partie gauche de la page : les paramètres utilisés par les calculs.
 
-- **Type de Calcul** : Humidité absolue, Point de Givre, Point de Rosée, Point de Rosée et Point de Givre (fait tous les calculs), Tendance Météo ou Température ressentie. Seuls les champs utiles au calcul choisi sont affichés.
-- **Recopie des mesures** (case "Recopier les données des paramètres dans les commandes") :
+- **Type de Calcul** : 
+   > - Humidité absolue, Point de Givre, Point de Rosée, Point de Rosée et Point de Givre (fait tous les calculs) 
+   > -Tendance Météo
+   > - Température ressentie. 
+   > - Seuls les champs utiles au calcul choisi sont affichés.
 
-  - Cochée : recopie les mesures choisies (température, humidité, pression, vitesse du vent) dans des commandes info de l'équipement.
-  - Décochée (par défaut pour un nouvel équipement) : ces commandes ne sont pas créées, et celles déjà créées ne sont plus mises à jour (elles peuvent être supprimées). La valeur reste disponible dans la commande choisie.
-  - À la mise à jour du plugin, la case est cochée pour les équipements qui avaient déjà ces commandes.
+- **Recopie de la mesure** (case "Recopier la donnée du paramètre dans la commande") :
+
+  > - Cochée : recopie la pression atmosphérique choisie dans une commande info de l'équipement.
+  > - Décochée (par défaut pour un nouvel équipement) : cette commande n'est pas créée, et celle déjà créée n'est plus mise à jour (elle peut être supprimée). La valeur reste disponible dans la commande choisie.
+  > - À la mise à jour du plugin, la case est cochée pour les équipements qui avaient déjà cette commande.
 
 - La valeur actuelle de chaque commande choisie est affichée à droite du champ.
-- Pour la pression atmosphérique (calcul Tendance Météo), une coche verte indique que l'historique de la commande est actif, une croix rouge qu'il ne l'est pas : la tendance a besoin de l'historique.
+- Pour la pression atmosphérique, une coche verte indique que l'historique de la commande est actif, une croix rouge qu'il ne l'est pas : la tendance a besoin de l'historique.
 
 Paramètres utilisés selon le type de calcul :
 
@@ -69,9 +72,9 @@ En bas de la partie gauche (type de calcul Température ressentie) : les paramè
 Dans la partie droite, sous l'icône, cette rubrique aide à remplir les champs de la configuration avec les commandes des plugins Metar, Météo, weatherForecast ou Netatmo :
 
 1. Choisir la **Source** : un équipement Metar, Météo, weatherForecast, ou "Netatmo : choisir les sondes".
-2. Une liste s'affiche pour chaque mesure utilisée par le type de calcul (température, humidité, pression, vitesse du vent), avec la commande de la source choisie déjà sélectionnée. Chaque mesure peut être prise d'une autre source (par exemple la vitesse du vent du plugin Metar avec la température d'une sonde Netatmo), ou laissée sur "Ne pas remplir".
-3. Cliquer sur **Valider** : les champs de la configuration sont remplis.
-4. Vérifier les champs, qui restent modifiables, puis sauvegarder l'équipement.
+2. Une liste s'affiche pour la pression atmosphérique, avec la commande de la source choisie déjà sélectionnée. Elle peut être remplacée par celle d'une autre source.
+3. Cliquer sur **Valider** : le champ Pression Atmosphérique est rempli.
+4. Vérifier le champ, qui reste modifiable, puis sauvegarder l'équipement.
 
 <img src="{{site.baseurl}}/plugin-rosee/{{site.img}}/rosee_config_recuperer.png" alt="Récupérer les infos météo" width="700" />
 
@@ -81,18 +84,16 @@ Exemple avec le type de calcul Température ressentie : la direction du vent, ut
 
 Remarques :
 
-- Netatmo : les sondes proposées en premier sont le module extérieur pour la température et l'humidité, la station (module intérieur) pour la pression et l'anémomètre pour le vent. Sans anémomètre, choisir une autre source pour le vent (Metar par exemple).
-- Une pression en Pa (valeur supérieure à 2000) n'est pas proposée : le calcul attend des hPa. Les plugins Netatmo et Météo affichent l'unité Pa mais renvoient des hPa : leur pression est bien proposée.
-- La direction du vent, qui sert uniquement au widget, est proposée à part, sous "Paramètres supplémentaires pour le widget".
+- Netatmo : la station (module intérieur) est proposée en premier.
 - Les équipements des plugins non installés ne sont pas proposés. Pour Netatmo, seuls les modules météo sont proposés (pas les caméras, détecteurs ou thermostats).
 
 ### Contrôle des commandes sources
 
 À chaque calcul, la date de mise à jour de chaque commande source utilisée par le calcul est contrôlée. Si une valeur n'a pas été mise à jour depuis plus de 24 h :
 
-- le calcul est fait avec la dernière valeur connue ;
-- un avertissement est ajouté au log ;
-- un message est envoyé dans le centre de messages de Jeedom (un seul message par équipement et par champ, mis à jour s'il se répète).
+> - le calcul est fait avec la dernière valeur connue ;
+> - un avertissement est ajouté au log ;
+> - un message est envoyé dans le centre de messages de Jeedom (un seul message par équipement et par champ, mis à jour s'il se répète).
 
 Le message est retiré automatiquement dès que la valeur est de nouveau à jour.
 
@@ -254,16 +255,9 @@ Le plugin met à disposition deux widgets de commande pour la tendance numériqu
 
 Chaque équipement est affiché avec le widget du plugin (Dashboard et mobile). Ce widget est le même dans les plugins Rosée, Tendance Baro et Température : grande icône du type de calcul, valeurs principales et message, mesures choisies dans la configuration (sauf les seuils et l'offset), alertes et résultats.
 
-- Le widget est utilisé quand la case "Template de widget" est cochée dans la configuration avancée de l'équipement (onglet Affichage). Elle est cochée par défaut. Case décochée : affichage standard de Jeedom.
-- Commande historisée : un clic sur sa valeur ouvre l'historique, et une petite flèche indique la tendance (hausse, baisse ou stable).
-- Les statistiques (minimum | moyenne | maximum) sont affichées si l'option "Afficher statistiques sur les widgets" de Jeedom est active et si la case "Afficher les statistiques" de la commande est cochée.
-- Un point d'interrogation gris remplace l'icône tant qu'il n'y a pas de donnée.
-
-### Fichier CSS du widget
-
-L'apparence du widget est définie dans le fichier `plugins/rosee/desktop/css/meteo_widget.css` (fichier identique dans les 3 plugins).
-
-Classes du widget et exemples de personnalisation : [Documentation CSS]({{site.baseurl}}/plugin-rosee/fr_FR/css)
+> - Le widget est utilisé quand la case "Template de widget" est cochée dans la configuration avancée de l'équipement (onglet Affichage). Elle est cochée par défaut. Case décochée : affichage standard de Jeedom.
+> - Commande historisée : un clic sur sa valeur ouvre l'historique, et une petite flèche indique la tendance (hausse, baisse ou stable).
+> - Un point d'interrogation gris remplace l'icône tant qu'il n'y a pas de donnée.
 
 ## Fréquence des calculs
 
@@ -273,33 +267,4 @@ La fréquence des calculs se règle dans la page de configuration du plugin (par
 - La tâche horaire est désactivée automatiquement si la tâche toutes les 30 minutes est active.
 - La commande Rafraichir de l'équipement lance le calcul immédiatement.
 
-## Autres infos
 
-- **Est-ce que le plugin s'appuie sur des API tierces ?**
-
-> Non, le plugin fait le calcul en interne par rapport à la température, l'humidité et la vitesse du vent.
-
-- **Refroidissement éolien (ou indice Windchill), kesako ?**
-
-> Le refroidissement éolien, parfois aussi appelé facteur vent ou windchill, désigne la sensation de froid produite par le vent, alors que la température réelle de l'air ambiant ne s'abaisse pas.
-
-- **Et l'indice de chaleur ou humidex ?**
-
-> L'indice de chaleur (nom original en anglais Heat Index (HI) ou humiture) est un indice développé aux États-Unis.
->
-> Il combine la température de l'air ambiant et l'humidité relative, dans des zones ombragées, pour tenter de déterminer la perception de la température que ressent le corps humain, c'est-à-dire de combien il ressentirait la chaleur si l'hygrométrie était à une autre valeur à l'ombre.
->
-> Le résultat est également connu comme la _"température ressentie à l'air"_ ou _"la température apparente"_.
->
-> Par exemple, quand la température est de 32 °C (ou 90 °F) avec 70 % d'humidité relative :
->
-> - L'index de chaleur est alors de 41 °C (ou 106 °F).
-> - Cette température d'index de chaleur a une humidité implicite (non spécifiée) de 20 %.
-> - C'est la valeur de l'humidité relative pour laquelle la formule d'index de chaleur indique que 41 °C est ressentie comme 41 °C.
-> - Une température d'index de chaleur de 32 °C a une humidité relative implicite de 38 %.
->
-> L'indice de chaleur est basé sur la capacité du corps humain à refroidir la peau par la production de sueur.
->
-> Celle-ci s'évapore dans l'air, ce qui nécessite de l'énergie qui est prise au milieu et baisse la température de la couche limite touchant à la peau, donnant une sensation de fraîcheur.
->
-> Quand l'humidité relative de l'air augmente, l'évaporation se fait moins bien et donne une sensation subjective de chaleur accrue. Cet indice ne doit pas être confondu avec le facteur humidex canadien qui utilise une autre formule pour quantifier le même effet.

@@ -8,8 +8,6 @@
 > La version minimale du core Jeedom requise passe à la 4.5.
 > La version minimale de Debian requise passe à la 12.
 
-> **_Autres infos_** : ce changelog est hébergé provisoirement en attendant la remise en service du site officiel.
-
 ## Description
 
 Ce plugin permet de calculer la tendance météo à venir en se basant sur les évolutions de la pression atmosphérique des dernières heures.
@@ -52,7 +50,7 @@ Dans la partie droite, sous l'icône, cette rubrique aide à remplir les champs 
 Remarques :
 
 - Netatmo : la station (module intérieur) est proposée en premier.
-- Une pression en Pa (valeur supérieure à 2000) n'est pas proposée : le calcul attend des hPa. Les plugins Netatmo et Météo affichent l'unité Pa mais renvoient des hPa : leur pression est bien proposée.
+- Une pression en Pa est automatiquement convertie en hPa (le calcul attend des hPa) : toute valeur supérieure à 2000 est divisée par 100, à l'affichage comme au calcul. Les plugins Netatmo et Météo affichent l'unité Pa mais renvoient déjà des hPa (valeur inférieure à 2000) : leur valeur est conservée telle quelle.
 - Les équipements des plugins non installés ne sont pas proposés. Pour Netatmo, seuls les modules météo sont proposés (pas les caméras, détecteurs ou thermostats).
 
 ### Contrôle des commandes sources
