@@ -15,11 +15,18 @@
 
 > [Voir le fil d'actualité du plugin sur Community](https://community.jeedom.com/t/info-plugin-freebox-mise-a-jour-des-composants-de-la-delta-tiles-systeme/30673)
 
+## 2027
+
+### 02/01/2027
+
+> **⚠️ Mise à jour Freebox OS — un nouvel appairage sera nécessaire**
+
+- Reprise de l'appairage avec ajout page de sécurité
+
 ## 2026
 
-### xx/12/2026
+### 30/12/2026
 
-EN COURS
 > **ATTENTION : IL FAUT RELANCER UNE RECHERCHE DES EQUIPEMENTS STANDARDS ET DU CONTRÔLE PARENTAL**
 
 - **Info importante**
@@ -148,16 +155,3 @@ EN COURS
   - Nouvelles commandes "Etat Mode filtrage MAC" et "Choix Mode filtrage MAC", dans la partie Filtrage MAC du widget. Le filtrage n'est jamais activé si l'adresse MAC de Jeedom n'est pas trouvée, si Jeedom n'est pas dans la liste blanche ou s'il est dans la liste noire
   - Une commande WPS par réseau Wifi (comme dans Freebox OS), anciennes commandes WPS supprimées
   - Correction : l'arrêt du WPS ne fermait que la première session
-
-### 01/11/2026
-
-- Amélioration log et Démon
-
-### 19/10/2026
-
-- Correction variable "Mode réseau" : Router ou bridge
-
-### 29/08/2026
-
-- Déplacement documentation beta
-- Correction erreur php 8.4
